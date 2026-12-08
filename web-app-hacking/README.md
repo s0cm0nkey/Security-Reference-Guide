@@ -27,6 +27,7 @@ Web App Hacking covers methodology, web technologies, web-specific tooling, and 
 * [Mindmap](https://github.com/KathanP19/HowToHunt/blob/master/CheckList/mindmap.png)
 * [Web Penetration Testing Methodology Diagram](https://github.com/KathanP19/HowToHunt/blob/master/CheckList/Web\_Penetration\_Testing\_Methodology%402x.png)
 * [Web Pentest Study Plan](https://github.com/jassics/security-study-plan/blob/main/web-pentest-study-plan.md)
+* [Web Application Attacks: A Complete Guide to Vulnerabilities and Exploits](https://en.hackita.it/articoli/attacchi-applicazioni-web/) - A structured reference to common web application attack classes, including SQL injection, XSS, SSRF, IDOR, CSRF, SSTI, and API abuse, with testing context and defensive considerations.
 {% endtab %}
 
 {% tab title="Resources" %}
