@@ -258,7 +258,7 @@ Command line packet analysis tool which enables users to search for words and ph
 ### Online Packet Capture Analyzers
 
 * [APackets](https://apackets.com/) -  Web utility that can analyze pcap files to view HTTP headers and data, extract transferred binaries, files, office documents, pictures.
-* [PacketTotal](https://packettotal.com/) - PacketTotal is an engine for analyzing, categorizing, and sharing .pcap files. The tool was built with the InfoSec community in mind and has applications in malware analysis and network forensics.
+* [LocalSecTools PCAP and HAR Analyzer](https://localsectools.com/tools/pcap-har-analyzer/) - Browser-based analyzer for PCAP, PCAPNG, HAR, and Windows EVTX files.
 
 ## Powershell Packet Capture
 

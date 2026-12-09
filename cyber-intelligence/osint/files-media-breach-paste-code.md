@@ -71,6 +71,7 @@ Michael Bazzell's **Images.html** and **Videos.html** tools help search for visu
 * [CameraTrace](http://www.cameratrace.com/trace)  - Trace the location a camera has been by the metadata it embeds in photos that end up on the internet.
 * [ExifTool](https://exiftool.org/) - Platform-independent library and command-line application for reading, writing and editing metadata in a wide variety of files.
 * [Jeffrey's Image Metadata Viewer](http://exif.regex.info/exif.cgi) - Online tool for viewing and analyzing image metadata.
+* [Metadata Remover Image Metadata Viewer](https://metadataremover.ai/metadata-viewer) - Browser-based viewer for EXIF, GPS, XMP, IPTC, and supported image provenance metadata.
 * [InVID/WeVerify](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) - Browser plugin for video and image verification, useful for detecting manipulated media.
 
 </details>
@@ -135,6 +136,7 @@ Paste sites like Pastebin have recently restricted their search capabilities. Pa
 
 * [DeHashed](https://www.dehashed.com/) - Premium breach search engine (paid subscription required). Search by email, username, IP address, physical address, phone, domain, VIN, and more. One of the most comprehensive breach databases available.
 * [Have I Been Pwned](https://haveibeenpwned.com/) - Free service to check if your email or phone has been compromised in a data breach. Created by Troy Hunt. Includes Pwned Passwords API.&#x20;
+* [Hudson Rock Free Cybercrime Intelligence Tools](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Check domains and authorized account identifiers for exposure reported in Hudson Rock's infostealer dataset.
 * [Scylla](https://scylla.so/) - Community-driven breach data search platform. Free to use with registration.
 * [https://leak-lookup.com/](https://leak-lookup.com/) - Leak-Lookup allows you to search across thousands of data breaches to stay on top of credentials that may have been compromised, allowing you to proactively stay on top of the latest data leaks with ease. AKA Citadel&#x20;
 * [https://breachdirectory.org](https://breachdirectory.org) - Search via email address, username or phone number to see censored passwords. They also provide the full password as a SHA-1 hash, which can easily be cracked.

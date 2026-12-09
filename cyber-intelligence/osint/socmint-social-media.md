@@ -232,14 +232,12 @@ Local helper copy: [Instagram.html](../../.gitbook/assets/Instagram.html)
 <summary>X (Twitter)</summary>
 
 * Advanced Search - [https://twitter.com/search-advanced](https://twitter.com/search-advanced) - X's native advanced search interface.
-* Toolsets
-  * [https://tweetbeaver.com](https://tweetbeaver.com) - Comprehensive collection of tools for conducting X/Twitter account OSINT. Requires authentication with your account. **Note:** Some features may be limited due to API restrictions.
 * User Reports
   * [https://tinfoleak.com/](https://tinfoleak.com/) - Tool for discovering X/Twitter user information leaks and metadata analysis. **Note:** Limited functionality due to API changes.
 * Analytics and Statistics
-  * [https://socialbearing.com/](https://socialbearing.com/) - X/Twitter analytics and search platform for analyzing users, posts, and trends. **Note:** Functionality limited by API restrictions.
   * [https://botsentinel.com](https://botsentinel.com) - Platform for classifying and tracking inauthentic X/Twitter accounts, bots, and toxic trolls using machine learning.
   * [https://twiangulate.com/search/](https://twiangulate.com/search/) - Cross-reference tool for analyzing relationships between multiple X/Twitter accounts.
+  * [twtData X Trends Archive](https://twtdata.com/twitter-trends/) - Browse current and historical X trends by location and date. The public archive shows peak ranks and time on the trends list where available.
 * Geolocation
   * [https://onemilliontweetmap.com/](https://onemilliontweetmap.com/) - Interactive map visualizing geotagged posts from around the world in real-time. **Note:** Limited by reduced geolocation data availability.
 
@@ -362,7 +360,9 @@ For Tor, VPN, privacy, and persona OPSEC guidance, use the privacy section.
   * [twint](https://github.com/twintproject/twint) - Advanced Twitter scraping tool. **Status:** No longer functional due to Twitter/X API changes and site structure updates. Last maintained 2021.
   * [https://nitter.net](https://nitter.net) - Privacy-focused Twitter front-end. **Status:** Most public instances are non-functional due to Twitter/X blocking. Self-hosted instances may still work with limitations.
   * [https://foller.me/](https://foller.me/) - Twitter analytics tool. **Status:** Non-functional due to API restrictions.
-  * [https://analytics.mentionmapp.com/](https://analytics.mentionmapp.com/) - Twitter network visualizer. **Status:** Limited functionality due to API changes.
+  * **TweetBeaver** - Former Twitter account research toolkit. The old domain redirects to an unrelated site.
+  * **Social Bearing** - Former Twitter search and analytics tool. See the [developer's shutdown notice](https://tomelliott.com/social-media/twitter-search-analytics-tool).
+  * **Mentionmapp** - Former Twitter network visualizer. Its analytics hostname no longer resolves.
   * [https://spoonbill.io/](https://spoonbill.io/) - Profile change tracker. **Status:** No longer functional due to API restrictions.
   * [Snap Bird](https://snapbird.org/) - Twitter archive search. **Status:** Discontinued due to Twitter API changes.
 

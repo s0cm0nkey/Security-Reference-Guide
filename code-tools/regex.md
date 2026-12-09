@@ -8,6 +8,7 @@ Regular expressions search for text patterns. They are useful for log analysis, 
 
 * [Regex101](https://regex101.com/) - Regex tester and debugger for PCRE, PHP, Python, Go, JavaScript, and more.
 * [RegExr](https://regexr.com/) - Interactive regex builder and tester.
+* [Pyrexp](https://pythonium.net/regex) - Python regex tester that highlights matches and visualizes the pattern structure.
 * [RegEx Testing](https://www.regextester.com/) - Online regex testing tool.
 * [RegEx Pal](https://www.regexpal.com/) - Online regex testing tool.
 * [CyberChef](https://gchq.github.io/CyberChef/) - Includes regex operations alongside encoding, decoding, and data transformation tools.

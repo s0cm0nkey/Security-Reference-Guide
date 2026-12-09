@@ -12,7 +12,6 @@
 * [https://csmr.umich.edu/projects/iffy-quotient/](https://csmr.umich.edu/projects/iffy-quotient/) - The Iffy Quotient is a metric for how much content from "Iffy" sites has been amplified on Facebook and Twitter/X.
 * [https://www.io-archive.org/#/](https://www.io-archive.org/#/) - The Information Operation Archive hosts publicly available and rigorously attributed datapoints from known Information Operations on social media platforms.
 * [https://botscout.com/search.htm](https://botscout.com/search.htm) - Search for bot names, email addresses, or IP addresses to retrieve intelligence related to bot activity.
-* [https://accountanalysis.app/](https://accountanalysis.app/) - Analyzes Twitter/X accounts for bot-like behavior with detailed metrics.
 
 </details>
 
@@ -127,7 +126,7 @@ Local helper copy: [Location.html](../../.gitbook/assets/Location.html)
 The following tools are listed for historical reference but are no longer operational or maintained. They may still provide value through archived documentation or alternative implementations.
 
 * [http://twittertrails.com/](http://twittertrails.com/) - **[INACTIVE]** Allowed members of the media to track the trustworthiness of stories shared on Twitter/X. Service is no longer operational.
-* [https://socialbearing.com/](https://socialbearing.com/) - **[SHUT DOWN]** Twitter analytics and bot detection tool. Service has been discontinued.
+* **accountanalysis** - Former Twitter account analysis tool. Its domain no longer resolves.
 * [goKML.net](http://gokml.net/) - **[OFFLINE]** KML content embedding service for geolocation data. No longer accessible.
 * [wificafespots.com](http://www.wificafespots.com/) - **[INACTIVE]** Directory of free WiFi cafe locations. Site is no longer maintained.
 * [wifispc.com](https://wifispc.com/) - **[INACTIVE]** WiFi password mapping service. No longer actively maintained.
