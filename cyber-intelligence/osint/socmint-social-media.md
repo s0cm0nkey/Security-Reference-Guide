@@ -243,7 +243,7 @@ Local helper copy: [Instagram.html](../../.gitbook/assets/Instagram.html)
 
 </details>
 
-Local helper copy: [Twitter.html](../../.gitbook/assets/Twitter.html)
+Local helper copy: [Twitter.html on GitHub](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/.gitbook/assets/Twitter.html)
 
 <details>
 
