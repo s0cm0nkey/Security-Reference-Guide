@@ -26,7 +26,7 @@ Current useful lookup categories include:
 * **Cyber search** - Shodan, ZoomEye, and similar indexed scan data.
 * **Public records** - Identity or breach pivots where legally appropriate.
 
-Local helper copy: [IP.html](../../.gitbook/assets/IP.html)
+Local helper copy: [IP.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/IP.html)
 
 ## WHOIS vs. RDAP
 

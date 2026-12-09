@@ -22,7 +22,7 @@ Documents.html is a tool that enables you to search for various file types assoc
 
 </details>
 
-Local helper copy: [Documents.html](../../.gitbook/assets/Documents.html)
+Local helper copy: [Documents.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Documents.html)
 
 <details>
 
@@ -118,9 +118,9 @@ Clothing/Shopping
 
 </details>
 
-Local helper copy: [Images.html](../../.gitbook/assets/Images.html)
+Local helper copy: [Images.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Images.html)
 
-Local helper copy: [Videos.html](../../.gitbook/assets/Videos.html)
+Local helper copy: [Videos.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Videos.html)
 
 ## **Breach/Leak/Paste data**&#x20;
 
@@ -150,7 +150,7 @@ Paste sites like Pastebin have recently restricted their search capabilities. Pa
 
 </details>
 
-Local helper copy: [Breaches.html](../../.gitbook/assets/Breaches.html)
+Local helper copy: [Breaches.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Breaches.html)
 
 <details>
 

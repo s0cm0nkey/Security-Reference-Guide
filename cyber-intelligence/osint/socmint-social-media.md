@@ -28,7 +28,7 @@ General username enumeration tools such as Sherlock, WhatsMyName, Maigret, and B
 [username-email.md](username-email.md)
 {% endcontent-ref %}
 
-Local helper copy: [Communities.html](../../.gitbook/assets/Communities.html)
+Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Communities.html)
 
 <details>
 
@@ -104,7 +104,7 @@ Local helper copy: [Communities.html](../../.gitbook/assets/Communities.html)
 
 </details>
 
-Local helper copy: [Instagram.html](../../.gitbook/assets/Instagram.html)
+Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Instagram.html)
 
 <details>
 

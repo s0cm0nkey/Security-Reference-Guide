@@ -33,7 +33,7 @@
 
 </details>
 
-Local helper copy: [License.html](../../.gitbook/assets/License.html)
+Local helper copy: [License.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/License.html)
 
 ## **Cryptocurrencies**
 
@@ -61,7 +61,7 @@ Core blockchain explorers are also listed on Threat Data. This page keeps invest
 
 </details>
 
-Local helper copy: [Currencies.html](../../.gitbook/assets/Currencies.html)
+Local helper copy: [Currencies.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Currencies.html)
 
 ## **Location**
 
@@ -77,7 +77,7 @@ Local helper copy: [Currencies.html](../../.gitbook/assets/Currencies.html)
 
 </details>
 
-Local helper copy: [Location.html](../../.gitbook/assets/Location.html)
+Local helper copy: [Location.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Location.html)
 
 ![](<../../.gitbook/assets/image (35).png>)
 
