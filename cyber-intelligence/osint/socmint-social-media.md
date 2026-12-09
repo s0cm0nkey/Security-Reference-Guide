@@ -243,7 +243,7 @@ Local helper copy: [Instagram.html](../../.gitbook/assets/Instagram.html)
 
 </details>
 
-Use the [updated Twitter helper source on GitHub](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/twitter.html). Older copies in the repository still include forms for retired services.
+Local helper copies on GitHub are available for the [current layout](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/twitter.html) and the [legacy layout](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/twitter-legacy.html).
 
 <details>
 

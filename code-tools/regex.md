@@ -7,10 +7,7 @@ Regular expressions search for text patterns. They are useful for log analysis, 
 ### Testers
 
 * [Regex101](https://regex101.com/) - Regex tester and debugger for PCRE, PHP, Python, Go, JavaScript, and more.
-* [RegExr](https://regexr.com/) - Interactive regex builder and tester.
 * [Pyrexp](https://pythonium.net/regex) - Python regex tester that highlights matches and visualizes the pattern structure.
-* [RegEx Testing](https://www.regextester.com/) - Online regex testing tool.
-* [RegEx Pal](https://www.regexpal.com/) - Online regex testing tool.
 * [CyberChef](https://gchq.github.io/CyberChef/) - Includes regex operations alongside encoding, decoding, and data transformation tools.
 
 ### Training
@@ -18,7 +15,6 @@ Regular expressions search for text patterns. They are useful for log analysis, 
 * [RegexOne](https://regexone.com/) - Introductory regular expression lessons.
 * [RexEgg](https://www.rexegg.com/) - Detailed regex reference and tutorial site.
 * [Regex Crossword](https://regexcrossword.com/) - Regex practice through puzzles.
-* [The 30 Minute Regex Tutorial](https://www.codeproject.com/Articles/9099/The-30-Minute-Regex-Tutorial) - Jim Hollenhorst.
 * [TryHackMe: Cat Regex](https://tryhackme.com/room/catregex)
 
 ### Cheatsheets and Books
