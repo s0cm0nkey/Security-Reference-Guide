@@ -135,7 +135,7 @@ swapfile.sys (Used by Windows Store (UWP) apps for swapping)
 * [https://github.com/jschicht/RawCopy](https://github.com/jschicht/RawCopy) - Commandline low level file extractor for NTFS
 * [Belkasoft Live RAM Capture Tool](https://belkasoft.com/get?product=ram) - Belkasoft Live RAM Capturer is a tiny free forensic tool that allows to reliably extract the entire contents of computer’s volatile memory—even if protected by an active anti-debugging or anti-dumping system.
 * **Redline** - Legacy FireEye/Mandiant host investigation tool. Original FireEye freeware links may no longer be maintained.
-  * [Memory Analysis Using Redline](https://resources.infosecinstitute.com/topic/memory-analysis-using-redline/)
+  * [Memory Analysis Using Redline](https://www.infosecinstitute.com/resources/malware-analysis/memory-analysis-using-redline/)
 * **Memoryze** - Legacy Mandiant memory forensic software. Original FireEye freeware links may no longer be maintained.
 * [MAGNET RAM Capture](https://www.magnetforensics.com/resources/magnet-ram-capture/) - MAGNET RAM Capture is a free imaging tool designed to capture the physical memory of a suspect’s computer, allowing investigators to recover and analyze valuable artifacts that are often only found in memory.
 * [Volexity Surge](https://www.volexity.com/products-overview/surge/) - Volexity’s Surge Collect offers flexible storage options and an intuitive interface that any responder can run to eliminate the issues associated with the corrupt data samples, crashed target computers, and ultimately, unusable data that commonly results from using other tools.

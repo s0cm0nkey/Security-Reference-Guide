@@ -826,7 +826,7 @@ We are going to be following the instructions from the verifying signatures page
 \
 hxxps://www.torproject.org/docs/verifying­signatures.html.en\
 \
-In order to import keys, we need to first add an online directory where they are stored. So let us first add the online directory where the PGP public keys are stored according to the TOR website. Click Settings then Configure Kleopatra. Next, click New and we are going to enter the following URL which I took right from the page above. pool.sks­keyservers.net, and leave everything else as default and click OK.\
+In order to import keys, we need to first add an online directory where they are stored. So let us first add the online directory where the PGP public keys are stored according to the TOR website. Click Settings then Configure Kleopatra. Next, click New and we are going to enter the following URL which I took right from the page above. `pool.sks­keyservers.net`, and leave everything else as default and click OK.\
 \
 Finally, click the button that says Lookup Certificates On Server and we will be searching for Errin Clark's PGP public key by searching for her fingerprint provided on the TOR website page called Verifying Signatures above, remember, she is the developer who signs the Tor Browser Bundle. The fingerprint we are entering is 0x416F061063FEE659, does this number look familiar? It should, it is the number we got back the first time we tried verifying but without the actual PGP public key. if you get any warnings that pop up when searching just click OK and it should bring up Errin Clark's key, select it and click Import. You should now have her key listed under Imported Certificates.\
 \

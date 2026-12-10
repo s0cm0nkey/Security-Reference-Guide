@@ -223,7 +223,6 @@ These sections have guides on how to practice offensive and defensive skills in 
 * [https://www.netspi.com/training/](https://www.netspi.com/training/) - Training provider with both public and private offensive focused courses
 * [Nightmare by GuyInAuxedo](https://guyinatuxedo.github.io/) - Nightmare is an intro to binary exploitation / reverse engineering course based around ctf challenges.
 * [https://hackersploit.org/](https://hackersploit.org/) - Blog posts and guides to different offensive tactics.
-* [https://pentesting.cloud/](https://pentesting.cloud/) - A Free Pen Testing Learning Platform
 
 ### Web Application Testing Training
 

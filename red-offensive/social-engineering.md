@@ -67,7 +67,7 @@
 {% endtab %}
 
 {% tab title="Guides and Methodology" %}
-* [https://book.hacktricks.xyz/phishing-methodology](https://book.hacktricks.xyz/phishing-methodology)
+* [HackTricks Phishing Methodology](https://hacktricks.wiki/en/generic-methodologies-and-resources/phishing-methodology/index.html)
 * [https://www.blackhillsinfosec.com/how-to-phish-for-geniuses/](https://www.blackhillsinfosec.com/how-to-phish-for-geniuses/)
 * [https://sidb.in/2021/08/03/Phishing-0-to-100.html](https://sidb.in/2021/08/03/Phishing-0-to-100.html)
 * [https://xapax.github.io/security/#initial\_access/social\_engineering\_-\_phishing/](https://xapax.github.io/security/#initial\_access/social\_engineering\_-\_phishing/)

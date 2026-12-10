@@ -45,7 +45,7 @@
 
 * [WebSploit - Web Penetration Testing Ethical Hacking Learning Environment](https://websploit.org/)&#x20;
 * [GitHub - WebGoat/WebGoat: WebGoat is a deliberately insecure application](https://github.com/WebGoat/WebGoat)&#x20;
-* [DVWA - Damn Vulnerable Web Application](http://www.dvwa.co.uk/)
+* [DVWA - Damn Vulnerable Web Application](https://github.com/digininja/DVWA)
 * [https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application](https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application)
 * [OWASP Broken Web Applications Project download | SourceForge.net](https://sourceforge.net/projects/owaspbwa/)&#x20;
 * [Juice Shop - Insecure Web Application for Training | OWASP](https://owasp.org/www-project-juice-shop/)&#x20;

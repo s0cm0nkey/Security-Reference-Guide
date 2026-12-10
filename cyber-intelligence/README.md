@@ -67,7 +67,6 @@ The cycle is iterative. Analysis often exposes new collection gaps, and feedback
 * [Getting Started with ATT&CK: Threat Intelligence](https://medium.com/mitre-attack/getting-started-with-attack-cti-4eb205be4b2f)
 * [Using ATT&CK to Advance Cyber Threat Intelligence - Part 1](https://medium.com/mitre-attack/using-att-ck-to-advance-cyber-threat-intelligence-part-1-c5ad14d59724)
 * [Using ATT&CK to Advance Cyber Threat Intelligence - Part 2](https://www.mitre.org/capabilities/cybersecurity/overview/cybersecurity-blog/using-attck-to-advance-cyber-threat-0)
-* [SANS: ATT&CKing the Status Quo](https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1536260992.pdf)
 
 CTI and OSINT training resources have been moved to Training.
 

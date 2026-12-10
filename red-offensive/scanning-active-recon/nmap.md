@@ -212,7 +212,7 @@ $ nmap -sS -sV --script=/usr/share/nmap/scripts/vulnscan/vulscan.nse $ip
 
 ## IDS and IPS Evasion
 
-****[**https://book.hacktricks.xyz/pentesting/pentesting-network/ids-evasion**](https://book.hacktricks.xyz/pentesting/pentesting-network/ids-evasion)****
+****[**HackTricks IDS and IPS Evasion**](https://hacktricks.wiki/en/generic-methodologies-and-resources/pentesting-network/ids-evasion.html)****
 
 {% tabs %}
 {% tab title="TTL Manipulation" %}

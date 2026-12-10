@@ -61,8 +61,8 @@ Practice labs and generated SOC datasets are maintained in Training and Blue Def
 * [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis#readme)
 * [Incremental Machine Learning by Example: Zeek, River, and JA3](https://www.nccgroup.com/research/incremental-machine-learning-by-example-detecting-suspicious-activity-with-zeek-data-streams-river-and-ja3-hashes/)
 * [Applying Machine Learning to Network Anomalies](https://www.youtube.com/watch?v=qOfgNd-qijI)
-* [IT Security From The Eyes Of Data Scientists](https://www.darkreading.com/it-security-from-the-eyes-of-data-scientists/d/d-id/1140831) - Historical context.
-* [How Enterprises Can Use Big Data To Improve Security](https://www.darkreading.com/how-enterprises-can-use-big-data-to-improve-security/d/d-id/1140059) - Historical context.
+* [IT Security From The Eyes Of Data Scientists](https://www.darkreading.com/cybersecurity-analytics/it-security-from-the-eyes-of-data-scientists) - Historical context.
+* [How Enterprises Can Use Big Data To Improve Security](https://www.darkreading.com/cybersecurity-analytics/how-enterprises-can-use-big-data-to-improve-security) - Historical context.
 
 ## Machine Learning Books
 
@@ -75,8 +75,8 @@ Practice labs and generated SOC datasets are maintained in Training and Blue Def
 * [A Course in Machine Learning](http://ciml.info/dl/v0_9/ciml-v0_9-all.pdf)
 * [A Selective Overview of Deep Learning](https://arxiv.org/abs/1904.05526) - Fan, Ma, and Zhong.
 * [Algorithms for Reinforcement Learning](https://sites.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf) - Csaba Szepesvari.
-* [An Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) - Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani.
-* [Bayesian Reasoning and Machine Learning](http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=Brml.HomePage)
+* [An Introduction to Statistical Learning](https://www.statlearning.com/) - Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani.
+* [Bayesian Reasoning and Machine Learning](https://www.cambridge.org/highereducation/books/bayesian-reasoning-andmachine-learning/37DAFA214EEE41064543384033D2ECF0)
 * [Deep Learning](http://www.deeplearningbook.org) - Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
 * [Deep Learning for Coders with fastai and PyTorch](https://github.com/fastai/fastbook)
 * [Dive into Deep Learning](http://d2l.ai)

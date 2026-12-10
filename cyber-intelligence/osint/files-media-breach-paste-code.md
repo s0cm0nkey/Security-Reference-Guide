@@ -92,7 +92,6 @@ Michael Bazzell's **Images.html** and **Videos.html** tools help search for visu
 <summary>Facial Recognition</summary>
 
 * [PimEyes](https://pimeyes.com/en) - Powerful facial recognition and reverse image search engine. Requires paid subscription for detailed results and alerts.
-* [FindFace](https://findface.pro/) - Russian face search engine. Searches VK and other Russian social networks.
 * [Face Recognition](https://github.com/ageitgey/face\_recognition) — facial recognition api for Python and the command line
 * [Search4faces.com](https://search4faces.com/) — search people in VK, Odnoklassniki, TikTok and ClubHouse by photo or identikit
 

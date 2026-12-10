@@ -19,7 +19,7 @@ Threat maps can help with situational awareness, but they should not be treated 
 * [Mandiant Cyber Threat Map](https://www.mandiant.com/resources/cyber-threat-map)
 * [Checkpoint Threat Map](https://threatmap.checkpoint.com)
 * [FortiGuard Threat Map](https://threatmap.fortiguard.com)
-* [Sophos Threat Center](https://www.sophos.com/en-us/threat-center)
+* [Sophos Threat Center](https://www.sophos.com/en-us/threat-profiles)
 * [NETSCOUT Horizon](https://horizon.netscout.com)
 * [SonicWall Worldwide Attacks](https://securitycenter.sonicwall.com/m/page/worldwide-attacks)
 * [Spamhaus Threat Map](https://www.spamhaus.com/threat-map/)

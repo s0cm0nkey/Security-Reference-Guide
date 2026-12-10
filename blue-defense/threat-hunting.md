@@ -25,7 +25,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 {% tab title="Hunting with MITRE ATTACK" %}
 * [MITRE ATT\&CKcon 2018: Hunters ATT\&CKing with the Data, Roberto Rodriguez, SpecterOps and Jose Luis Rodriguez, Student](https://www.slideshare.net/attackcon2018/mitre-attckcon-2018-hunters-attcking-with-the-data-robert-rodriguez-specterops-and-jose-luis-rodriguez-student)
 * [Ten Ways Zeek Can Help You Detect the TTPs of MITRE ATT\&CK](https://m.youtube.com/watch?v=DfTbSc\_q2F8)
-* [Post-Exploitation Hunting with ATT\&CK & Elastic](https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1533071345.pdf)
+* [Post-Exploitation Hunting with ATT\&CK & Elastic](https://www.youtube.com/watch?v=PdCQChYrxXg)
 * [How MITRE ATT\&CK helps security operations](https://www.slideshare.net/votadlos/how-mitre-attck-helps-security-operations)
 * [MITRE Cyber Analytics Repository](https://car.mitre.org/)
 * [MITRE ATT\&CK Windows Logging Cheat Sheets](https://github.com/MalwareArchaeology/ATTACK)
@@ -168,7 +168,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 * [Detecting malware beacons using Splunk | geekery](https://pleasefeedthegeek.wordpress.com/2012/12/20/detecting-malware-beacons-using-splunk/)&#x20;
 * [red|blue: Automating APT Scanning with Loki Scanner and Splunk](https://www.redblue.team/2017/04/automating-apt-scanning-with-loki.html?m=1)&#x20;
 * [Detecting dynamic DNS domains in Splunk | Splunk](https://www.splunk.com/en_us/blog/security/detecting-dynamic-dns-domains-in-splunk.html)&#x20;
-* [Hunting The Known Unknowns with DNS (PDF)](https://www.splunk.com/pdfs/events/govsummit/hunting_the_known_unknowns_with_DNS.pdf)
+* [Hunting The Known Unknowns with DNS (PDF)](https://conf.splunk.com/files/2015/conf2015_SBrant_RKovar_Splunk_SecurityCompliance_HuntingKnownUnkownsWith.pdf)
 * [Threat Hunting in Splunk](https://www.deepwatch.com/blog/threat-hunting-in-splunk/)
 * [Cops and Robbers: Simulating the Adversary to Test Your Splunk Security Analytics (PDF)](https://static.rainfocus.com/splunk/splunkconf18/sess/1522696002986001hj1a/finalPDF/Simulating-the-Adversary-Test-1244_1538791048709001YJnK.pdf)
 
@@ -239,7 +239,7 @@ Preparing for CJA requires organizations to do the following:
 ### Misc
 
 * [Finding the Elusive Active Directory Threat Hunting (PDF)](https://adsecurity.org/wp-content/uploads/2017/04/2017-BSidesCharm-DetectingtheElusive-ActiveDirectoryThreatHunting-Final.pdf)&#x20;
-* [Quantify Your Hunt: Not Your Parent’s Red Teaming Redux](https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1536351477.pdf)
+* [Quantify Your Hunt: Not Your Parent’s Red Teaming Redux](https://www.youtube.com/watch?v=u_RaWTzB1wA)
 * [2019 Threat Detection Report](https://redcanary.com/resources/guides/threat-detection-report/)
 * [A Process is No One : Hunting for Token Manipulation](https://specterops.io/assets/resources/A_Process_is_No_One.pdf)
 * [Linux Threat Hunting for Persistence with Sysmon, Auditd, and Webshells](https://pberba.github.io/security/2021/11/22/linux-threat-hunting-for-persistence-sysmon-auditd-webshell/)

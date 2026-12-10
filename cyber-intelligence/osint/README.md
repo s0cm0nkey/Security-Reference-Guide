@@ -123,7 +123,7 @@ These projects use OSINT skills for public-interest investigations. Review each 
 
 ## OSINT Virtual Machines and Frameworks
 
-* [Trace Labs OSINT VM](https://www.tracelabs.org/initiatives/osint-vm) - OSINT virtual machine for investigations.
+* [Trace Labs OSINT VM](https://docs.tracelabs.org/vm/vm-introduction) - OSINT virtual machine for investigations.
 * [Tsurugi Linux](https://tsurugi-linux.org/) - DFIR-focused Linux distribution that also includes OSINT tools.
   * [Tsurugi Tools Listing](https://tsurugi-linux.org/documentation_tsurugi_linux_tools_listing_2021.php)
 * [iHunt](https://nitinpandey.in/ihunt/) - OSINT framework grouped by investigation purpose.

@@ -17,7 +17,7 @@ This page is for the fundamentals behind security work: networking, protocols, o
 * [Computer Networks: A Systems Approach](https://book.systemsapproach.org) - Larry Peterson and Bruce Davie.
 * [The System Design Primer](https://github.com/donnemartin/system-design-primer)
 * [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability)
-* [Web Architecture 101](https://engineering.videoblocks.com/web-architecture-101-a3224e126947?gi=a896808d22a)
+* [Web Architecture 101](https://medium.com/storyblocks-engineering/web-architecture-101-a3224e126947)
 
 ### IP Addressing and Protocols
 

@@ -52,7 +52,7 @@ Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-
 
 * [MXToolBox](https://mxtoolbox.com/) - Comprehensive suite of tools for gathering data about email addresses and domains
 * [Seon Email Analysis](https://seon.io/intelligence-tool/#email-analysis-module) - Enrich user profiles and gather intelligence based on a single email address
-* [Epieos Tools](https://tools.epieos.com/) - Suite of tools for email address investigation including account discovery and Google ID lookup
+* [Epieos Tools](https://epieos.com/) - Suite of tools for email address investigation including account discovery and Google ID lookup
   * [Holehe GitHub](https://github.com/megadose/holehe) - CLI tool for checking email registration across 120+ platforms
 * [EmailRep.io](https://emailrep.io/) - Query email reputation and registration data across multiple platforms
 * [OSINT Industries](https://osint.industries/) - Email and username lookup across breaches and online accounts

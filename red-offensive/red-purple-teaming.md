@@ -43,7 +43,7 @@ Training rooms are maintained in Training.
   * [PurpleSharp](https://github.com/mvelazc0/PurpleSharp) - PurpleSharp is a C# adversary simulation tool that executes adversary techniques with the purpose of generating attack telemetry in monitored Windows environments
 * #### Resources
   * [Adversary Emulation Plans](https://attack.mitre.org/resources/adversary-emulation-plans/)
-  * [The Threat Emulation Problem](https://blog.cobaltstrike.com/2016/02/17/the-threat-emulation-problem/)
+  * [The Threat Emulation Problem](https://www.cobaltstrike.com/blog/the-threat-emulation-problem)
   * [Why we love threat emulation exercises (and how to get started with one of your own)](https://expel.io/blog/why-we-love-threat-emulation-exercises/)
   * [MITRE ATT\&CKcon 2018: From Automation to Analytics: Simulating the Adversary to Create Better Detections, David Herrald and Ryan Kovar, Splunk](https://www.slideshare.net/attackcon2018/mitre-attckcon-2018-from-automation-to-analytics-simulating-the-adversary-to-create-better-detections-david-herrald-and-ryan-kovar-splunk)
   * [Living Off The Land Binaries and Scripts (and also Libraries)](https://lolbas-project.github.io/)

@@ -9,7 +9,7 @@ This page tracks security notes and tools for common web platforms, frameworks, 
 * [aem-hacker](https://github.com/0ang3el/aem-hacker) - Tools to identify vulnerable Adobe Experience Manager (AEM) webapps.
 * [aemscan](https://github.com/Raz0r/aemscan) - Adobe Experience Manager Vulnerability Scanner
 * [https://github.com/emadshanab/Adobe-Experience-Manager/blob/main/aem-paths.txt](https://github.com/emadshanab/Adobe-Experience-Manager/blob/main/aem-paths.txt)
-* [https://resources.infosecinstitute.com/topic/adobe-cq-pentesting-guide-part-1/](https://resources.infosecinstitute.com/topic/adobe-cq-pentesting-guide-part-1/)
+* [Adobe CQ Pentesting Guide, Part 1](https://www.infosecinstitute.com/resources/penetration-testing/adobe-cq-pentesting-guide-part-1/)
 * [https://www.slideshare.net/0ang3el/hacking-aem-sites](https://www.slideshare.net/0ang3el/hacking-aem-sites)
 * [https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/previous-updates/aem-previous-versions.html](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/previous-updates/aem-previous-versions.html)
 

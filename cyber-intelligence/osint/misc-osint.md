@@ -126,7 +126,6 @@ The following tools are listed for historical reference but are no longer operat
 
 * [http://twittertrails.com/](http://twittertrails.com/) - **[INACTIVE]** Allowed members of the media to track the trustworthiness of stories shared on Twitter/X. Service is no longer operational.
 * **accountanalysis** - Former Twitter account analysis tool. Its domain no longer resolves.
-* [goKML.net](http://gokml.net/) - **[OFFLINE]** KML content embedding service for geolocation data. No longer accessible.
 * [wificafespots.com](http://www.wificafespots.com/) - **[INACTIVE]** Directory of free WiFi cafe locations. Site is no longer maintained.
 * [wifispc.com](https://wifispc.com/) - **[INACTIVE]** WiFi password mapping service. No longer actively maintained.
 * [Creepy source repository](https://github.com/ilektrojohn/creepy) - **[OUTDATED]** Geolocation OSINT tool. No longer actively maintained and may not work with modern social media platforms due to API changes.

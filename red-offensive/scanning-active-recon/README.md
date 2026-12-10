@@ -50,7 +50,7 @@ Attack surface mapping identifies exposed assets, services, and technologies tha
 
 Host discovery identifies live systems and services before deeper enumeration or exploitation.
 
-* [HackTricks: Discovering Hosts](https://book.hacktricks.xyz/pentesting/pentesting-network#discovering-hosts)
+* [HackTricks: Discovering Hosts](https://hacktricks.wiki/en/generic-methodologies-and-resources/pentesting-network/index.html)
 * [fierce](https://www.kali.org/tools/fierce/) - Locates non-contiguous IP space and hostnames before running heavier scanners.
 * [hosthunter](https://www.kali.org/tools/hosthunter/) - Maps IP addresses to virtual hostnames using OSINT-style techniques.
 * [arp-scan](https://www.kali.org/tools/arp-scan/) - Sends ARP requests on local networks.

@@ -86,7 +86,7 @@ When writing rules, look for unique artifacts that are unlikely to change or dis
 *   [Valhalla](https://www.nextron-systems.com/valhalla/) - A massive database of curated YARA rules by Nextron Systems.
 
 **Tutorials & Guides**
-*   [YARA - A Simple and Effective Way of Dissecting Malware](https://resources.infosecinstitute.com/yara-simple-effective-way-dissecting-malware/)
+*   [YARA - A Simple and Effective Way of Dissecting Malware](https://www.infosecinstitute.com/resources/malware-analysis/yara-simple-effective-way-dissecting-malware/)
 *   [How to Write Simple but Sound YARA Rules (Part 1)](https://www.nextron-systems.com/2015/02/16/write-simple-sound-yara-rules/)
 *   [How to Write Simple but Sound YARA Rules (Part 2)](https://www.nextron-systems.com/2015/10/17/how-to-write-simple-but-sound-yara-rules-part-2/)
 *   [How to Write Simple but Sound YARA Rules (Part 3)](https://www.nextron-systems.com/2016/04/15/how-to-write-simple-but-sound-yara-rules-part-3/)

@@ -158,7 +158,6 @@ The Active Directory Mapping tool. Used by Red and Blue teamers to map out their
 * [BloodHound Power Usage - Google Slides](https://docs.google.com/presentation/d/1-fJooJ\_ehGnyrJUHj8G2sGMmSNuYs60P2JWEKnspxng/mobilepresent#slide=id.g35f391192\_00)&#x20;
 * [CptJesus | BloodHound: Intro to Cypher](https://blog.cptjesus.com/posts/introtocypher)&#x20;
 * [AD Resilience - Oslo 2019 - Google Slides](https://docs.google.com/presentation/d/1RmewetR6mp4ZzDlgPL4wRUmePmEtXUXOWw7ArJ5JGOY/mobilepresent#slide=id.g35f391192\_00)
-* [Attack Mapping With Bloodhound](https://blog.stealthbits.com/local-admin-mapping-bloodhound)
 * [Hidden Administrative Accounts: BloodHound to the Rescue](https://www.crowdstrike.com/blog/hidden-administrative-accounts-bloodhound-to-the-rescue/)
 * [Bloodhound walkthrough. A Tool for Many Tradecrafts](https://www.pentestpartners.com/security-blog/bloodhound-walkthrough-a-tool-for-many-tradecrafts/)
 * [Conda's Bloodhound Setup Video](https://www.youtube.com/watch?v=aJqjH3MsbLM\&list=PLDrNMcTNhhYqZj7WZt2GfNhBDqBnhW6AT\&index=3)
@@ -479,7 +478,6 @@ Overpass the Hash
 
 * [Active Directory Security Risk #101: Kerberos Unconstrained Delegation (or How Compromise of a Single Server Can Compromise the Domain)](https://adsecurity.org/?p=1667)
 * [Domain Controller Print Server + Unconstrained Kerberos Delegation = Pwned Active Directory Forest](https://adsecurity.org/?p=4056)
-* [Unconstrained Delegation Permissions](https://blog.stealthbits.com/unconstrained-delegation-permissions/)
 * [Hunting in Active Directory: Unconstrained Delegation & Forests Trusts](https://posts.specterops.io/hunting-in-active-directory-unconstrained-delegation-forests-trusts-71f2b33688e1)
 * [https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/](https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/)
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/)
@@ -563,7 +561,6 @@ Overpass the Hash
 {% endtab %}
 
 {% tab title="LAPS" %}
-* [Exploiting Weak Active Directory Permissions With Powersploit](https://blog.stealthbits.com/exploiting-weak-active-directory-permissions-with-powersploit/)
 * [Escalating privileges with ACLs in Active Directory](https://www.fox-it.com/be-en/research/escalating-privileges-with-acls-in-active-directory/)
 * [BloodHound 1.3 – The ACL Attack Path Update](https://wald0.com/?p=112)
 * [Scanning for Active Directory Privileges & Privileged Accounts](https://adsecurity.org/?p=3658)
@@ -635,7 +632,6 @@ Overpass the Hash
 ### Microsoft SQL Server
 
 * [How to get SQL Server Sysadmin Privileges as a Local Admin with PowerUpSQL](https://blog.netspi.com/get-sql-server-sysadmin-privileges-local-admin-powerupsql/)
-* [Compromise With Powerupsql – Sql Attacks](https://blog.stealthbits.com/compromise-with-powerupsql-sql-attacks/)
 
 ### Red Forest
 

@@ -36,7 +36,6 @@ Deep security tool categories live in their own sections. Code scanning and depe
 
 ## CLI Assistance Tools
 
-* [commandlinefu](https://www.commandlinefu.com/) - Repository of useful command-line snippets.
 * [explainshell](https://explainshell.com/) - Explains command-line arguments from man page text.
 * [cheat.sh](https://github.com/chubin/cheat.sh) - Community-driven command-line cheatsheet tool.
 * [tldr](https://tldr.sh/) - Simplified, example-focused man pages.

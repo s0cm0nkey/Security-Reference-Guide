@@ -1,6 +1,5 @@
 # Utility Commands
 
-There are far too many command options to list here. However there is a handy resource when looking for the command syntax for what you are trying to accomplish. [Commandlinefu](https://www.commandlinefu.com/commands/browse) is an amazing repository of command strings accomplishing different tasks. Simply search the task and see what commands have worked for others.
 
 * [https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltea7de5267932e94b/5eb08aafcf88d36e47cf0644/Cheatsheet\_SEC301-401\_R7.pdf](https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltea7de5267932e94b/5eb08aafcf88d36e47cf0644/Cheatsheet\_SEC301-401\_R7.pdf)
 * [https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltf146e4f361db3938/5e34a7bc946d717e2eab6139/power-shell-cheat-sheet-v41.pdf](https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltf146e4f361db3938/5e34a7bc946d717e2eab6139/power-shell-cheat-sheet-v41.pdf)

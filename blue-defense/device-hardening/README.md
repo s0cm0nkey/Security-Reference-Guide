@@ -64,7 +64,7 @@ The best way to understand device hardening and how to perform it is to follow [
 
 ### AD hardening
 
-* [Active Directory Security Assessment Checklist](https://www.cert.ssi.gouv.fr/uploads/guide-ad.html) - CERT.FR
+* [Active Directory Security Assessment Checklist](https://www.cert.ssi.gouv.fr/uploads/guide-ad.html) - CERT-FR
 * [Active Directory Certificate Services](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831740\(v=ws.11\)) -  An often overlooked tool that should come with most Microsoft licenses; use AD certificates to sign scripts and docs made in your environment to easily detect what is foreign.
   * [Locksmith](https://github.com/TrimarcJake/Locksmith) - A tool to identify and remediate common misconfigurations in Active Directory Certificate Services
     * [Trimarc Security: Locksmith Talk](https://www.hub.trimarcsecurity.com/post/wild-west-hackin-fest-toolshed-talk-locksmith)

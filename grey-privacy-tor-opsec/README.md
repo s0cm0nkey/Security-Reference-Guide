@@ -38,7 +38,6 @@ The Jolly Roger page is preserved as a historical archive and should not be mode
 * [Privacy Guides](https://www.privacyguides.org/) - Successor community to the old privacytools.io project.
 * [Electronic Frontier Foundation](https://www.eff.org/)
 * [EFF Surveillance Self-Defense](https://ssd.eff.org/)
-* [Crash Override DIY Security Guides](https://www.crashoverridenetwork.com/resources.html)
 * [Security-in-a-Box](https://securityinabox.org/en/)
 * [Exposing the Invisible: Watching Out for Yourself](https://exposingtheinvisible.org/resources/watching-out-yourself/) - Personal security guide for investigators.
 * [SafetyDetectives VPN list](https://www.safetydetectives.com/best-vpns/) - Commercial review list; verify recommendations independently before trusting them.
@@ -86,7 +85,6 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [Burner](https://www.burnerapp.com/) - Temporary phone numbers.
 * [Syncthing](https://syncthing.net/) - Open source file synchronization.
 * [Tails](https://tails.net/) - Portable privacy-focused live OS.
-* [Anonymouse.org](http://anonymouse.org/anonwww.html) - Legacy anonymous proxy; not recommended for serious privacy.
 * [Privoxy](https://www.privoxy.org/) - Filtering web proxy.
 * [Kali Anonsurf](https://github.com/Und3rf10w/kali-anonsurf) - Kali port of ParrotSec Anonsurf.
   * [ParrotSec Anonsurf](https://github.com/ParrotSec/anonsurf)
