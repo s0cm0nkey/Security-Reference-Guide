@@ -264,6 +264,7 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 
 #### Defensive, DFIR, and Hunting
 
+* [AWS Security Incident Response Playbooks](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/sec_incident_response_playbooks.html) - Guidance for documenting and exercising response steps for common incident scenarios.
 * [Arsenal of AWS Tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools)
   * [aws-security-toolbox](https://github.com/toniblyx/aws-security-toolbox)
   * [aws-forensic-tools](https://github.com/toniblyx/aws-forensic-tools)

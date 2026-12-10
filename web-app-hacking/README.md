@@ -11,6 +11,7 @@ Web App Hacking covers methodology, web technologies, web-specific tooling, and 
 {% tabs %}
 {% tab title="Guides" %}
 * [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - Comprehensive guide to testing the security of web applications and web services created by the OWASP foundation.
+  * [OWASP Application Security Verification Standard (ASVS) 5.0.0](https://asvs.owasp.org/) - Versioned requirements for planning application security tests and referencing specific controls in findings.
   * [OWASP Top Ten](https://owasp.org/www-project-top-ten/) - Guide to the top ten most common vulnerabilities encountered in web app pentesting.
   * [OWASP API Security Top 10](https://api-security.owasp.org/) - Focuses on the top ten vulnerabilities in API security.
   * [OWASP Cryptographic Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) - Guidance for protecting stored secrets and sensitive data.

@@ -73,6 +73,7 @@ Collection depends on the source.
 * **Service logs** - DNS, HTTP, SMTP, VPN, proxy, firewall, and other service-specific records.
 * **Network-derived logs** - Zeek, Corelight, flow exporters, packet sensors, and cloud flow logs.
 * **Cloud logs** - Provider audit logs, identity logs, API activity, flow logs, and SaaS audit exports.
+* [Best Practices for Event Logging and Threat Detection](https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection) - Joint guidance on event selection, centralized collection, and protecting log integrity.
 
 Endpoint, network, and cloud logging each have their own pages in this section.
 

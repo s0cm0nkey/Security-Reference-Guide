@@ -49,6 +49,7 @@
 * [https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application](https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application)
 * [OWASP Broken Web Applications Project download | SourceForge.net](https://sourceforge.net/projects/owaspbwa/)&#x20;
 * [Juice Shop - Insecure Web Application for Training | OWASP](https://owasp.org/www-project-juice-shop/)&#x20;
+* [OWASP WrongSecrets](https://owasp.org/projects/wrongsecrets) - Hands-on exercises for finding insecure ways applications store secrets.
 * [rapid7/hackazon: A modern vulnerable web app](https://github.com/rapid7/hackazon)&#x20;
 * [vegabird/xvna: Extreme Vulnerable Node Application](https://github.com/vegabird/xvna)
 * &#x20;[itsecgames.com](http://www.itsecgames.com/) - bwapp, Buggy Web Application
@@ -60,6 +61,10 @@
 
 * [https://metasploit.help.rapid7.com/docs/metasploitable-2](https://metasploit.help.rapid7.com/docs/metasploitable-2)&#x20;
   * [https://metasploit.help.rapid7.com/docs/metasploitable-2-exploitability-guide](https://metasploit.help.rapid7.com/docs/metasploitable-2-exploitability-guide)&#x20;
+
+### Digital Forensics
+
+* [Digital Corpora M57-Patents Scenario](https://digitalcorpora.org/corpora/scenarios/m57-patents-scenario/) - Simulated corporate investigation with disk images, memory captures, and network traffic.
 
 ### Cloud
 

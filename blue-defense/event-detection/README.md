@@ -13,6 +13,8 @@ This page is the hub for detection engineering resources in the Blue section. De
 ## Detection Engineering and Standards
 
 * [Sigma](https://github.com/SigmaHQ/sigma) - Open rule format for log-based detections that can be converted into many SIEM query languages.
+  * [Sigma CLI](https://github.com/SigmaHQ/sigma-cli) - Converts Sigma rules to SIEM query formats using a backend and processing pipeline.
+* [MITRE ATT&CK Detection Strategies](https://attack.mitre.org/detectionstrategies/) - Find analytics for individual ATT&CK techniques and inspect the data components they use.
 * [Elastic Common Schema (ECS)](https://www.elastic.co/guide/en/ecs/current/index.html) - Common field schema for Elasticsearch data.
 * [Splunk Common Information Model (CIM)](https://docs.splunk.com/Documentation/CIM/latest/User/Overview) - Splunk's data normalization model for writing searches across similar data sources.
 * [MITRE D3FEND](https://d3fend.mitre.org/) - Defensive countermeasure knowledge base that can help structure detection coverage.

@@ -70,6 +70,10 @@ Common collection patterns:
 * [GitGuardian Docker security cheat sheet](https://blog.gitguardian.com/how-to-improve-your-docker-containers-security-cheat-sheet/)
 * [OWASP Docker Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html)
 
+### Image Provenance
+
+* [Sigstore Cosign Attestation Verification](https://docs.sigstore.dev/cosign/verifying/attestation/) - Verify signed statements about container images, such as build provenance.
+
 ### DFIR and Investigation
 
 * [sysdig-inspect](https://github.com/draios/sysdig-inspect) - Interface for container troubleshooting and security investigation.
@@ -136,6 +140,8 @@ Use these references only for environments where you have explicit authorization
 
 ### Security Auditing
 
+* [Official Kubernetes Security Checklist](https://kubernetes.io/docs/concepts/security/security-checklist/) - Review cluster controls for access, networking, workloads, and other security settings.
+* [Kyverno Policy Library](https://kyverno.io/policies/) - Find reusable policy examples for enforcing Kubernetes workload requirements.
 * [kubesec](https://github.com/controlplaneio/kubesec) - Kubernetes resource security risk analysis.
 * [netassert](https://github.com/controlplaneio/netassert) - Tests Kubernetes NetworkPolicy and related network controls.
 * [KubiScan](https://github.com/cyberark/KubiScan) - Scans Kubernetes clusters for risky permissions.

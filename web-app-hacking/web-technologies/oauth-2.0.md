@@ -4,6 +4,9 @@
 
 [https://oauth.net/2/](https://oauth.net/2/)
 
+* [RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700.html) - Security guidance for OAuth clients and authorization servers, including PKCE, redirect validation, and refresh token protection.
+* [RFC 10017: OAuth 2.0 for Browser-Based Applications](https://www.rfc-editor.org/info/rfc10017/) - Compares browser-based client architectures and explains how each handles tokens.
+
 {% tabs %}
 {% tab title="Definitions" %}
 * &#x20;**Client application** - The website or web application that wants to access the user's data.

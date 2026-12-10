@@ -70,6 +70,7 @@ Local helper copy: [Currencies.html](https://github.com/s0cm0nkey/Security-Refer
 
 * [https://www.sentinel-hub.com/](https://www.sentinel-hub.com/) - Cloud API for satellite imagery.
 * [SunCalc](https://www.suncalc.org/) - Calculate sun position, shadow length, and time of day for geolocation verification.
+* [Bellingcat ShadowFinder](https://github.com/bellingcat/ShadowFinder) - Narrow possible locations from the capture time and shadow measurements in public imagery.
 * [What3Words](https://what3words.com/) - Convert coordinates to/from 3-word addresses for precise location identification.
 * [Overpass Turbo](https://overpass-turbo.eu/) - Query and extract OpenStreetMap data for specific locations.
 * [Google Earth Pro](https://www.google.com/earth/versions/) - Advanced satellite imagery with historical imagery features for geolocation analysis.

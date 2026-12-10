@@ -129,7 +129,7 @@ These sections have guides on how to practice offensive and defensive skills in 
   * [TryHackMe | CC Stego](https://tryhackme.com/room/ccstego)
 * [Applied Network Defense](https://www.networkdefense.io/library/) - Fantastic sets of courses by some of the best defenders in the industry.
 * [https://letsdefend.io/](https://letsdefend.io/) - Practical Blue team training.
-* [Boss of the SOC (BOTS)](https://github.com/splunk/security-content) - Splunk's public security datasets and CTF-style material for practicing investigations in Splunk.
+* [Boss of the SOC v3 (BOTS)](https://github.com/splunk/botsv3) - Splunk's public CTF dataset for practicing investigations.
 * [Hack The Box Academy: Introduction to Network Traffic Analysis](https://academy.hackthebox.com/course/preview/intro-to-network-traffic-analysis) - Packet analysis training.
 * [Katie Nickels's Cyber Threat Intelligence Self-Study Plan](https://medium.com/katies-five-cents/a-cyber-threat-intelligence-self-study-plan-part-1-968b5a8daf9a) - Self-study plan for building CTI fundamentals.
 * [MITRE ATT&CK CTI Training](https://attack.mitre.org/resources/training/cti/) - Training on applying ATT&CK to cyber threat intelligence.

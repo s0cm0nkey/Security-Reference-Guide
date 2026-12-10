@@ -150,6 +150,7 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
   * [bento](https://tsurugi-linux.org/bento.php)
   * [Tsurugi Tools Listing](https://tsurugi-linux.org/documentation_tsurugi_linux_tools_listing_2021.php)
 * [Autopsy](https://www.autopsy.com/community/) - Open-source forensic platform.
+* [Dissect](https://docs.dissect.tools/en/latest/overview/) - Fox-IT's DFIR framework for examining forensic artifacts across disk images and file formats.
 * [X-Ways Forensics](https://www.x-ways.net/forensics/) - Commercial forensic suite.
   * [X-Ways X-Tensions](https://www.x-ways.net/forensics/x-tensions/)
   * [CrowdStrike X-Ways YARA Scanner](https://github.com/CrowdStrike/xwf-yara-scanner)

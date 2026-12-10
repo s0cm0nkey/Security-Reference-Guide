@@ -27,6 +27,13 @@ Regular expressions search for text patterns. They are useful for log analysis, 
 * [Ruby Regexp](https://learnbyexample.github.io/Ruby_Regexp/) - Sundeep Agarwal.
 * [The Bastards Book of Regular Expressions](https://leanpub.com/bastards-regexes) - Dan Nguyen.
 
+### Engine Differences and Backtracking
+
+Check patterns in the engine that will run them. Regex engines differ in which constructs they support and how they match input.
+
+* [RE2 Syntax](https://github.com/google/re2/wiki/Syntax) - Check support for constructs such as lookarounds and backreferences before porting a pattern to RE2.
+* [OWASP Regular Expression Denial of Service](https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS) - Explains how backtracking can make vulnerable patterns slow on certain inputs.
+
 ## Basics
 
 ### Common Character Classes

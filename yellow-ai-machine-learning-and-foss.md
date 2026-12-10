@@ -24,6 +24,11 @@ Use this page for AI/ML learning, security research datasets, and free/open sour
 ### Prompt Crafting
 
 
+## AI Security
+
+* [MITRE ATLAS](https://github.com/mitre-atlas/atlas-data) - Tactics, techniques, and case studies for threats to AI systems.
+* [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) - Application risk categories for reviewing LLM integrations, including prompt injection and improper output handling.
+
 ## FOSS - Free and Open Source Software
 
 * [Open Source Alternative To](https://www.opensourcealternative.to/) - Directory of open source alternatives to commercial tools.

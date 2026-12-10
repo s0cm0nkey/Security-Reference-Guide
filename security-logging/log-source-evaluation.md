@@ -21,7 +21,7 @@ Not all log sources are equal. Evaluation should answer whether a source is pres
 
 * Splunk Common Information Model (CIM)
 * Elastic Common Schema (ECS)
-* Open Cybersecurity Schema Framework (OCSF)
+* [Open Cybersecurity Schema Framework (OCSF) Schema Browser](https://schema.ocsf.io/) - Inspect event classes and attributes when mapping a log source into a common schema.
 * OSSEM Data Model
 
 ## DeTTECT
