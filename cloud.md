@@ -96,7 +96,7 @@ Cloud training and certification resources belong in Training.
 * [Awesome Azure Learning](https://github.com/ddneves/awesome-azure-learning) - Azure learning and certification resources.
 * [Azure AZ-500 Study Guide](https://github.com/AzureMentor/Azure-AZ-500-Study-Guide)
 * [Breaking and Pwning Apps and Servers on AWS and Azure](https://github.com/appsecco/breaking-and-pwning-apps-and-servers-aws-azure-training)
-* [Learn Azure in a Month of Lunches](https://www.manning.com/books/learn-azure-in-a-month-of-lunches)
+* [Learn Azure in a Month of Lunches](https://www.manning.com/books/learn-azure-in-a-month-of-lunches) - Iain Foulds’ introductory guide to Microsoft Azure.
 * [Azure for Architects, Third Edition](https://azure.microsoft.com/en-us/resources/azure-for-architects/) - Account may be required.
 * [Azure Functions Succinctly](https://www.syncfusion.com/ebooks/azure-functions-succinctly) - Syncfusion ebook.
 
