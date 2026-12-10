@@ -103,6 +103,7 @@ For standard YARA rule writing, use the DFIR YARA page.
 
 [Osquery](https://osquery.io/) allows you to query your endpoints (Windows, macOS, Linux) as if they were a relational database. It abstracts operating system concepts (processes, kernel modules, open network connections, etc.) into SQL tables. Queries are written in standard SQLite syntax.
 
+*   [**Osquery Table Definitions**](https://github.com/osquery/osquery/tree/master/specs) - Upstream table and column definitions.
 *   [**Osquery Documentation**](https://osquery.readthedocs.io/)
 *   [**Generic SQL for Endpoint**](https://github.com/osquery/osquery/tree/master/packs) - See example query packs.
 

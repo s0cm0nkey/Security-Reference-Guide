@@ -38,6 +38,7 @@ Passive DNS systems collect observed DNS resolution history. Use them to find pa
 
 * [SecurityTrails](https://securitytrails.com/) - Passive DNS, WHOIS history, and subdomains.
 * [Farsight DNSDB](https://www.farsightsecurity.com/solutions/dnsdb/) - Passive DNS database.
+* [Microsoft Defender Intel explorer](https://learn.microsoft.com/en-us/defender-xdr/threat-intelligence-explorer) - Microsoft's current documentation for investigating domains and related infrastructure in the Defender portal.
 * [Passive DNS Mnemonic](https://passivedns.mnemonic.no/) - Historical DNS data.
 * [Cisco Umbrella Investigate](https://umbrella.cisco.com/) - DNS security and passive DNS context.
 * [AlienVault OTX](https://otx.alienvault.com/) - Indicator relationships and passive DNS pivots.
