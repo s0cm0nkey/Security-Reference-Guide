@@ -24,7 +24,6 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 {% tab title="Hunting with MITRE ATTACK" %}
 * [MITRE ATT\&CKcon 2018: Hunters ATT\&CKing with the Data, Roberto Rodriguez, SpecterOps and Jose Luis Rodriguez, Student](https://www.slideshare.net/attackcon2018/mitre-attckcon-2018-hunters-attcking-with-the-data-robert-rodriguez-specterops-and-jose-luis-rodriguez-student)
-* [Testing the Top MITRE ATT\&CK Techniques: PowerShell, Scripting, Regsvr32](https://redcanary.com/blog/testing-the-top-mitre-attck-techniques-powershell-scripting-regsvr32/)
 * [Ten Ways Zeek Can Help You Detect the TTPs of MITRE ATT\&CK](https://m.youtube.com/watch?v=DfTbSc\_q2F8)
 * [Post-Exploitation Hunting with ATT\&CK & Elastic](https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1533071345.pdf)
 * [How MITRE ATT\&CK helps security operations](https://www.slideshare.net/votadlos/how-mitre-attck-helps-security-operations)
@@ -80,8 +79,8 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 * [CloudTrail: Digital Breadcrumbs for AWS](https://www.splunk.com/en_us/blog/security/cloudtrail-digital-breadcrumbs-for-aws.html)
 * [Go With the Flow: Network Telemetry & VPC Data in AWS](https://www.splunk.com/en_us/blog/security/go-with-the-flow-network-telemetry-vpc-data-in-aws.html)
-* [Privilege Escalation in AWS](https://labs.bishopfox.com/tech-blog/privilege-escalation-in-aws)
-* [5 Privilege Escalation Attack Vectors in AWS](https://labs.bishopfox.com/tech-blog/5-privesc-attack-vectors-in-aws)
+* [Privilege Escalation in AWS](https://bishopfox.com/blog/privilege-escalation-in-aws)
+* [5 Privilege Escalation Attack Vectors in AWS](https://bishopfox.com/blog/5-privesc-attack-vectors-in-aws)
 * [Detecting Obfuscated Attacker IP in AWS](https://www.hunters.ai/blog/hunters-research-detecting-obfuscated-attacker-ip-in-aws)
 * [How to Build a Threat Hunting Capability in AWS (PDF)](https://pages.awscloud.com/rs/112-TZM-766/images/How-to-Build-a-Threat-Hunting-Capability-in-AWS_Slides.pdf)
 * [AWS Security Reference Architecture](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/architecture.html)

@@ -37,7 +37,6 @@ Ways that OAuth can be implemented.
 * [https://hackerone.com/reports/244958](https://hackerone.com/reports/244958)
 * [https://hackerone.com/reports/405100](https://hackerone.com/reports/405100)
 * [https://ysamm.com/?p=379](https://ysamm.com/?p=379)
-* [https://www.amolbaikar.com/facebook-oauth-framework-vulnerability/](https://www.amolbaikar.com/facebook-oauth-framework-vulnerability/)
 * [http://blog.intothesymmetry.com/2014/02/oauth-2-attacks-and-bug-bounties.html](http://blog.intothesymmetry.com/2014/02/oauth-2-attacks-and-bug-bounties.html)
 * [https://xploitprotocol.medium.com/exploiting-oauth-2-0-authorization-code-grants-379798888893](https://xploitprotocol.medium.com/exploiting-oauth-2-0-authorization-code-grants-379798888893)
 * [https://blog.dixitaditya.com/2021/11/19/account-takeover-chain.html](https://blog.dixitaditya.com/2021/11/19/account-takeover-chain.html)

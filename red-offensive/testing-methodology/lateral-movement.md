@@ -153,7 +153,7 @@ Plink.exe&#x20;
   * Pass the hash toolkit - modified winexe, performs auth using SMB
   * \# pth-winexe -U \[NTLM hash] \[SMB share] \[command to execute
   * \# pth-winexe -U offsec%aad3b435b51404eeaad3b435b51404ee:2892d26cdf84d7a70e2eb3b9f05c425e //10.11.0.22 cmd
-* [Performing Pass-the-hash Attacks With Mimikatz](https://blog.stealthbits.com/passing-the-hash-with-mimikatz)
+* [Performing Pass-the-hash Attacks With Mimikatz](https://netwrix.com/en/resources/blog/passing-the-hash-with-mimikatz/)
 * [How to Pass-the-Hash with Mimikatz](https://blog.cobaltstrike.com/2015/05/21/how-to-pass-the-hash-with-mimikatz/)
 * _PTFM: Metasploit/Empire Pass-the-hash - pg. 52_
 {% endtab %}
@@ -180,7 +180,6 @@ Plink.exe&#x20;
   * Inject a new agent into a running process owned by a different user
     * PSInject - inject agent into processes using ReflectivePick to load up the .NET clanguage runtime into a process and execute a Powershell command without a new powershell.exe process
     * This will start a new agent running as a process owned by the new target.
-    * [http://bit.ly/2HDxj6x](http://bit.ly/2HDxj6x)
 {% endtab %}
 
 {% tab title="Linux Port Fwd" %}

@@ -50,7 +50,6 @@ Autonomous System Numbers (ASNs) help identify who controls routed IP space and 
 
 ## BGP and Routing Information
 
-* [BGPView](https://bgpview.io/) - ASN details, prefixes, peers, and routing data.
 * [RIPE RIS](https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris) - Real-time BGP routing data.
 * [Route Views](https://www.routeviews.org/) - BGP route archives.
 * [bgp.tools](https://bgp.tools/) - Modern BGP and ASN analysis.

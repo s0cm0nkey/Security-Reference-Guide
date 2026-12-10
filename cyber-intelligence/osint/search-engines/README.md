@@ -129,7 +129,6 @@ Additional specialized search engines and utilities for comprehensive OSINT rese
   * Additional resources - [OH SHINT! Search Engine List](https://ohshint.gitbook.io/oh-shint-its-a-blog/osint-web-resources/search-engines) - Extensive compilation of international and specialized search engines
 
 **Specialized Content Search**
-* [Blog Search Engine](https://www.blogsearchengine.org/) - Dedicated blog search platform with options to search, submit, and subscribe to RSS feeds by topic
 * [Boardreader](https://boardreader.com/) - Multi-forum search engine indexing discussions across thousands of forums and message boards
 * [Firebounty](https://firebounty.com) - Search engine specifically for bug bounty programs and vulnerability disclosure information
 

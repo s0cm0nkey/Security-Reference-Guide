@@ -162,7 +162,6 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
 * [linux-explorer](https://github.com/intezer/linux-explorer) - Live forensics toolbox for Linux endpoints.
   * [Installation and Configuration Video](https://youtu.be/NAOtGYBG-QY)
 * [Eric Zimmerman's Tools](https://ericzimmerman.github.io/#!index.md) - Windows forensic artifact tools.
-  * [Eric Zimmerman Tool Guide](https://cyberforensicator.com/2017/04/04/a-guide-to-eric-zimmermans-command-line-tools/)
   * [KAPE](https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape)
   * [KAPE Docs](https://ericzimmerman.github.io/KapeDocs/#!index.md)
 
@@ -214,8 +213,6 @@ sudo dd if=/dev/<OSDrive> of=/mnt/<name>.ddimg bs=1M conv=noerror,sync
 
 Windows, Linux, and macOS command references are linked above. macOS artifact resources:
 
-* [Mac OS X 10.9 Forensics Wiki](https://forensicswiki.org/wiki/Mac_OS_X_10.9_-_Artifacts_Location) - Legacy macOS artifact reference.
-* [Mac OS X 10.11 Forensics Wiki](https://forensicswiki.org/wiki/Mac_OS_X_10.11_\(ElCapitan\)_-_Artifacts_Location) - Legacy macOS artifact reference.
 * [macOS Forensics Artifacts Spreadsheet](https://docs.google.com/spreadsheets/d/1X2Hu0NE2ptdRj023OVWIGp5dqZOw-CfxHLOW_GNGpX8/edit#gid=1317205466)
 * [osxcollector](https://github.com/Yelp/osxcollector)
 * [Mac4n6](https://www.mac4n6.com/)

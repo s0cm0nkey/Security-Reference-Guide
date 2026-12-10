@@ -59,7 +59,7 @@ Practice labs and generated SOC datasets are maintained in Training and Blue Def
 * [MITRE CAR](https://car.mitre.org/) - MITRE Cyber Analytics Repository. CAR has seen limited updates compared with newer ATT&CK-adjacent projects, so treat it as a useful reference rather than a complete current coverage map.
 * [soc-faker](https://github.com/swimlane/soc-faker) - Generates fake SOC and security automation data.
 * [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis#readme)
-* [Incremental Machine Learning by Example: Zeek, River, and JA3](https://research.nccgroup.com/2021/06/14/incremental-machine-leaning-by-example-detecting-suspicious-activity-with-zeek-data-streams-river-and-ja3-hashes/)
+* [Incremental Machine Learning by Example: Zeek, River, and JA3](https://www.nccgroup.com/research/incremental-machine-learning-by-example-detecting-suspicious-activity-with-zeek-data-streams-river-and-ja3-hashes/)
 * [Applying Machine Learning to Network Anomalies](https://www.youtube.com/watch?v=qOfgNd-qijI)
 * [IT Security From The Eyes Of Data Scientists](https://www.darkreading.com/it-security-from-the-eyes-of-data-scientists/d/d-id/1140831) - Historical context.
 * [How Enterprises Can Use Big Data To Improve Security](https://www.darkreading.com/how-enterprises-can-use-big-data-to-improve-security/d/d-id/1140059) - Historical context.
@@ -100,7 +100,6 @@ Practice labs and generated SOC datasets are maintained in Training and Blue Def
 * [Speech and Language Processing, 3rd Edition Draft](https://web.stanford.edu/~jurafsky/slp3/ed3book.pdf)
 * [The Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/)
 * [The LION Way: Machine Learning plus Intelligent Optimization](https://intelligent-optimization.org/LIONbook/lionbook_3v0.pdf)
-* [Top 10 Machine Learning Algorithms Every Engineer Should Know](https://www.dezyre.com/article/top-10-machine-learning-algorithms/202)
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning)
 
 </details>

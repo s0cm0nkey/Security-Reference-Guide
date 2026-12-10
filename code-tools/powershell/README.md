@@ -13,8 +13,6 @@ Use this page for PowerShell quick references and security analyst command examp
 {% embed url="https://wiki.sans.blue/Tools/pdfs/PowerShell.pdf" %}
 
 * [SANS Get-WinEvent Cheatsheet](https://wiki.sans.blue/Tools/pdfs/Get-WinEvent.pdf)
-* [SOC Analyst Scrolls: PowerShell](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/powershell)
-* [SOC Analyst Scrolls: One-Liners](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/one-liners)
 
 ## Pages in This Section
 

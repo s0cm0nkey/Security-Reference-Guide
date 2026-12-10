@@ -17,7 +17,6 @@ description: Password1234!
 {% endtab %}
 
 {% tab title="Default Passwords" %}
-* [http://critifence.com/default-password-database/](http://critifence.com/default-password-database/)
 * [https://default-password.info/](https://default-password.info/)
 * [https://www.routerpasswords.com](https://www.routerpasswords.com)
 * [http://www.phenoelit.org/dpl/dpl.html](http://www.phenoelit.org/dpl/dpl.html)

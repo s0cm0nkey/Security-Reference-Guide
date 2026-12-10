@@ -331,7 +331,6 @@ Security misconfigurations include:\
 * [Ground Control ](https://github.com/jobertabma/ground-control)- This is a collection of scripts used to debug Server Side Request Forgery (SSRF), blind XSS, and insecure XXE processing vulnerabilities.
 * [SSRFire](https://github.com/ksharinarayanan/SSRFire) - An automated SSRF finder. Just give the domain name and your server and chill! ;) Also has options to find XSS and open redirects
 * [Gopherus](https://github.com/tarunkant/Gopherus) - This tool generates gopher link for exploiting SSRF and gaining RCE in various servers
-* [https://tools.intigriti.io/redirector/](https://tools.intigriti.io/redirector/) - SSRF payload redirect generator
 * [https://pentestbook.six2dez.com/enumeration/web/ssrf](https://pentestbook.six2dez.com/enumeration/web/ssrf)
 * [PayloadsAllTheThings/ServerSideRequestForgery](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery)
 * [https://cheatsheetseries.owasp.org/cheatsheets/Server\_Side\_Request\_Forgery\_Prevention\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Server\_Side\_Request\_Forgery\_Prevention\_Cheat\_Sheet.html)

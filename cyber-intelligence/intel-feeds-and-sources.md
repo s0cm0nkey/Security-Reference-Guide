@@ -242,7 +242,6 @@ Training, YouTube channels, and labs are preserved in Training.
 
 ## Onion Feeds
 
-* [OSINT Party Fresh Onion RSS](https://osint.party/api/rss/fresh) - Fresh `.onion` RSS feed. Service status can vary, and links may be illegal or harmful; verify availability, treat links as untrusted, and follow the OPSEC section.
 
 {% content-ref url="../grey-privacy-tor-opsec/" %}
 [grey-privacy-tor-opsec](../grey-privacy-tor-opsec/)

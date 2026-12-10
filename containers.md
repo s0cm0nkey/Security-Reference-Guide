@@ -149,7 +149,7 @@ Use these references only for environments where you have explicit authorization
 * [Kubernetes production best practices](https://learnk8s.io/production-best-practices/)
 * _Operator Handbook: Kubernetes - pg. 107_
 * [NSA/CISA Kubernetes hardening guidance](https://media.defense.gov/2021/Aug/03/2002820425/-1/-1/1/CTR_KUBERNETES%20HARDENING%20GUIDANCE.PDF)
-  * [NCC Group review of the guidance](https://research.nccgroup.com/2021/09/09/nsa-cisa-kubernetes-security-guidance-a-critical-review/)
+  * [NCC Group review of the guidance](https://www.nccgroup.com/research/nsa-cisa-kubernetes-security-guidance-a-critical-review/)
 * [OWASP Kubernetes Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html)
 * [kubernetes-security-best-practice](https://github.com/freach/kubernetes-security-best-practice)
 * [k8s-security](https://github.com/kabachook/k8s-security)

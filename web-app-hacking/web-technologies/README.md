@@ -33,7 +33,6 @@ This page tracks security notes and tools for common web platforms, frameworks, 
 * [https://cheatsheetseries.owasp.org/cheatsheets/REST\_Assessment\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/REST\_Assessment\_Cheat\_Sheet.html)
 * [https://cheatsheetseries.owasp.org/cheatsheets/REST\_Security\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/REST\_Security\_Cheat\_Sheet.html)
 * [https://pentestbook.six2dez.com/enumeration/webservices/apis](https://pentestbook.six2dez.com/enumeration/webservices/apis)
-* [https://github.com/0xCGonzalo/Golden-Guide-for-Pentesting/tree/master/API%20Security](https://github.com/0xCGonzalo/Golden-Guide-for-Pentesting/tree/master/API%20Security)
 * [https://infosecwriteups.com/31-tips-api-security-pentesting-480b5998b765?gi=4d455b3b778f](https://infosecwriteups.com/31-tips-api-security-pentesting-480b5998b765?gi=4d455b3b778f)
 * [https://github.com/dxa4481/AttackingAndDefendingTheGCPMetadataAPI/blob/master/README.md](https://github.com/dxa4481/AttackingAndDefendingTheGCPMetadataAPI/blob/master/README.md)
 * [https://github.com/streaak/keyhacks](https://github.com/streaak/keyhacks)
@@ -312,7 +311,6 @@ Microsoft 365 username enumeration, spraying, and mailbox search tooling is main
 * [http://www.blackhillsinfosec.com/?p=5089](http://www.blackhillsinfosec.com/?p=5089) - Password Spraying MFA/2FA
 * [http://www.blackhillsinfosec.com/?p=5330](http://www.blackhillsinfosec.com/?p=5330) - Password Spraying/GlobalAddressList
 * [http://www.blackhillsinfosec.com/?p=5396](http://www.blackhillsinfosec.com/?p=5396) - Outlook 2FA Bypass
-* [https://silentbreaksecurity.com/malicious-outlook-rules/](https://silentbreaksecurity.com/malicious-outlook-rules/) - Malicious Outlook Rules
 * [http://www.blackhillsinfosec.com/?p=5465](http://www.blackhillsinfosec.com/?p=5465) - Outlook Rules in Action
 
 </details>

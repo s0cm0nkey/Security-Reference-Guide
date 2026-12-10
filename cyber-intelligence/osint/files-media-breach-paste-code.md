@@ -42,8 +42,7 @@ Local helper copy: [Documents.html](https://github.com/s0cm0nkey/Security-Refere
 <summary>Article, Presentation, and Book search</summary>
 
 * [https://libgen.rs/](https://libgen.rs/) - This is the largest free library in human history. Giving the world free access to over 84 million scholarly journals, over 6.6 million academic and general-interest books, over 2.2 million comics, and over 381 thousand magazines. Commonly referred to as "Libgen" for short. Libgen has zero regard for copyright.
-* [https://the-eye.eu/public](https://the-eye.eu/public) - An open directory data archive dedicated to the long-term preservation of any and all data including websites, books, games, software, video, audio, other digital-obscura and ideas. Currently hosts over 140TB of data for free.
-  * [https://eyedex.org](https://eyedex.org) - A searchable index of the-eye.eu. Much faster than manually digging through subfolders or using Google dorks.
+* [Eyedex](https://eyedex.org) - Search for files across public open directories.
 * [https://doaj.org](https://doaj.org) - Search over 16,000 journals, over 6.5 million articles in 80 different languages from 129 different countries.
 * [https://www.slideshare.net/](https://www.slideshare.net/) - Allows users to upload content including presentations, infographics, documents, and videos. Users can upload files privately or publicly in PowerPoint, Word, PDF, or OpenDocument format. Note: SlideShare is now part of Scribd.
 
@@ -147,7 +146,6 @@ Local helper copy: [Breaches.html](https://github.com/s0cm0nkey/Security-Referen
 
 <summary>Paste Search Tools</summary>
 
-* [https://psbdmp.ws/](https://psbdmp.ws/) - Pastebin dump search and monitoring service. Indexes pastes in real-time.
 * [Pastebin.com](https://pastebin.com/) - Popular paste hosting site. Direct search functionality removed; use Google dorks with `site:pastebin.com` to search.
 * [https://redhuntlabs.com/online-ide-search](https://redhuntlabs.com/online-ide-search) - Search and find strings across multiple IDEs, code aggregators and paste sites.
 * [https://doxbin.org](https://doxbin.org) - A document sharing and publishing website which invites users to contribute personally identifiable information (PII), or a "dox" of any person of interest. It previously operated on the darknet as a TOR hidden service.

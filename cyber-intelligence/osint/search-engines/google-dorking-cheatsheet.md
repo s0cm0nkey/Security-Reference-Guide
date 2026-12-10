@@ -222,7 +222,6 @@ These operators have been officially removed by Google and will not return resul
 ---
 
 **Sources:**
-* [Bishop Fox Breaking and Entering Pocket Guide](https://know.bishopfox.com/hubfs/mkt-coll/Bishop-Fox-Breaking-and-Entering-Pocket-Guide.pdf)
 * [Google Search Operators Documentation](https://support.google.com/websearch/)
 * Community-contributed techniques and best practices
 

@@ -58,8 +58,6 @@
 * [PowerHub](https://github.com/AdrianVollmer/PowerHub) - PowerHub is a convenient post exploitation tool for PowerShell which aids a pentester in transferring data, in particular code which may get flagged by endpoint protection
 * [https://www.infosecmatter.com/powershell-commands-for-pentesters/](https://www.infosecmatter.com/powershell-commands-for-pentesters/)
 * [http://windowsitpro.com/powershell/running-powershell-scripts-easy-1-2-3](http://windowsitpro.com/powershell/running-powershell-scripts-easy-1-2-3)
-* [https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/powershell](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/powershell)
-* [https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/one-liners](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/one-liners)
 
 </details>
 

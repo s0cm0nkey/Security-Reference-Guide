@@ -88,7 +88,6 @@ There are different types of tools that can be used for this. While generalized 
 
 ## **Legacy or Deprecated Tools**
 
-* [ODA (Online Disassembler)](https://onlinedisassembler.com) - *Deprecated/Offline*. Ideally used for lightweight online disassembly.
 * [BARF](https://github.com/programa-stic/barf-project) - Open source binary analysis framework. *Last updated ~2018*.
 * [bincat](https://github.com/airbus-seclab/bincat) - Binary code static analyser. *Maintenance status unclear*.
 * [Veles](https://codisec.com/veles/) – Binary data visualization tool. *Archived/Unmaintained*.

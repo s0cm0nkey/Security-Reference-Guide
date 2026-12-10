@@ -10,7 +10,6 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 * [CTF Resources](http://ctfs.github.io/resources/) - This repository aims to be an archive of information, tools, and references regarding CTF competitions.
 * [Rawsec Inventory](https://inventory.raw.pm/) - Guides, tools, and challenge writeups.
 * [home - 0xRick](https://0xrick.github.io/) - Detailed challenge writeups.
-* Bishop Fox Pocket CTF Guide - [https://know.bishopfox.com/hubfs/mkt-coll/Bishop-Fox-Breaking-and-Entering-Pocket-Guide.pdf](https://know.bishopfox.com/hubfs/mkt-coll/Bishop-Fox-Breaking-and-Entering-Pocket-Guide.pdf)
 * [https://bitsdeep.com/posts/attacking-rsa-for-fun-and-ctf-points-part-1/](https://bitsdeep.com/posts/attacking-rsa-for-fun-and-ctf-points-part-1/)
 
 ## **CTF Tools**
@@ -35,15 +34,14 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 
 * [CTF Time Calendar](https://ctftime.org/calendar/) - Schedule of most of the major Cyber CTF events that are held throughout the year.
 * [NSA Codebreaker Challenge](https://codebreaker.ltsnet.net/challenge) - Super fun NSA CTF.
-* [TryHackMe | 25 Days of Cyber](https://tryhackme.com/christmas) - Seasonal holiday CTF.
-* [Holiday Hack Challenge](https://kringlecon.com/) - SANS Christmas themed hack challenges. Super fun.
+* [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) - Seasonal cybersecurity challenges.
+* [Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) - SANS Christmas themed hack challenges. Super fun.
 * [SANS Netwars](https://www.sans.org/cyber-ranges/netwars-tournaments/cyber-defense/) - SANS CTF that happens along with each of their in person courses. There is an offensive and defensive version.
 * [MetaCTF](https://metactf.com/) - Platform for hosting your own CTFs and joining public events.
 
 ## CTF Sites
 
 * [Hack The Box](https://www.hackthebox.com/) - Virtual machines and challenges that you can access through a VPN.
-* [CyberSecLabs](https://www.cyberseclabs.co.uk/profile) - Great platform with free and premium CTF challenges. Some are set up as labs with helpful video walk-throughs
 * [https://pwnable.kr/](https://pwnable.kr/) - 'pwnable.kr' is a non-commercial [wargame site](https://en.wikipedia.org/wiki/Wargame\_\(hacking\)) which provides various pwn challenges regarding system exploitation.
 * [Embedded Security CTF](https://microcorruption.com/login) - Grab a debugger and solve fun CTF challenges focused around the code of embedded devices.
 * [Underthewire](https://underthewire.tech/) - Powershell focused CTF challenges
@@ -57,7 +55,6 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 * [picoCTF](https://picoctf.org/) - Aimed for highschool students, this is a super easy and fun way to get into cyber ctfs.
 * [hackxor](https://hackxor.net/) - Hackxor is a realistic web application hacking game, designed to help players of all abilities develop their skills
 * [Cyber Warfare Range](https://www.azcwr.org/) - The Cyber Warfare Range is a live-fire cyber warfare range created to rapidly train/upskill cybersecurity talent with hands-on learning.
-* [ctf365](https://ctf365.com/) - Defend your servers, and launch attacks on others, all using the exact same techniques that work in the real world.
 
 ## CTF-Style Learning Platforms
 

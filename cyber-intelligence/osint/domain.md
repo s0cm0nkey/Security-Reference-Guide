@@ -37,7 +37,7 @@ Local helper copy: [Domain.html](https://github.com/s0cm0nkey/Security-Reference
 Passive DNS systems collect observed DNS resolution history. Use them to find past hosting, related subdomains, and infrastructure relationships without directly touching a target.
 
 * [SecurityTrails](https://securitytrails.com/) - Passive DNS, WHOIS history, and subdomains.
-* [Farsight DNSDB](https://www.farsightsecurity.com/solutions/dnsdb/) - Passive DNS database.
+* [Farsight DNSDB](https://docs.domaintools.com/dnsdb/scout/userguide/) - Passive DNS database.
 * [Microsoft Defender Intel explorer](https://learn.microsoft.com/en-us/defender-xdr/threat-intelligence-explorer) - Microsoft's current documentation for investigating domains and related infrastructure in the Defender portal.
 * [Passive DNS Mnemonic](https://passivedns.mnemonic.no/) - Historical DNS data.
 * [Cisco Umbrella Investigate](https://umbrella.cisco.com/) - DNS security and passive DNS context.
@@ -112,7 +112,6 @@ Email authentication records help verify legitimate sending infrastructure and c
 ## Certificate Transparency
 
 * [crt.sh](https://crt.sh) - Certificate Transparency search.
-* [Entrust CTSearch](https://ui.ctsearch.entrust.com/ui/ctsearchui)
 * [CertSpotter](https://sslmate.com/certspotter/) - Certificate monitoring.
 * [SynapsInt](https://synapsint.com/) - Unified OSINT research tool.
 * [Censys Certificates](https://search.censys.io/certificates)
@@ -178,7 +177,6 @@ Shortener preview tricks:
 * [CloudFlair](https://github.com/christophetd/CloudFlair) - Finds possible Cloudflare origin IPs from scan data.
 * [cf-check](https://github.com/dwisiswant0/cf-check) - Checks Cloudflare protection.
 * [AnalyticsRelationships](https://github.com/Josue87/AnalyticsRelationships) - Finds related domains through shared Google Analytics IDs.
-* [LOTS Project](https://lots-project.com/) - Legitimate domains commonly abused for phishing, C2, exfiltration, and malware delivery.
 
 ## Google Dorking for Domains
 

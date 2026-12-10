@@ -26,7 +26,6 @@ Threat maps can help with situational awareness, but they should not be treated 
 
 ## Threat Actor Information
 
-* [DarkFeed RansomWiki](https://darkfeed.io/ransomwiki/) - Ransomware group tracking and links.
 * [CrowdStrike Adversary Universe](https://adversary.crowdstrike.com/) - Threat actor profiles and e-crime tracking.
 * [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/) - Malware family and actor context. Malware analysis details are maintained in DFIR.
 
@@ -67,7 +66,6 @@ Threat maps can help with situational awareness, but they should not be treated 
 * [Quttera](https://quttera.com/website-malware-scanner) - Website malware scanning.
 * [Sucuri SiteCheck](https://sitecheck.sucuri.net/) - Website malware and security checks.
 * [AdGuard Reports](https://reports.adguard.com/en/welcome.html) - AdGuard block list lookup.
-* [LOTS Project](https://lots-project.com/) - Legitimate domains commonly abused for phishing, C2, exfiltration, and malware delivery.
 
 ### File Hash Reputation
 
@@ -115,7 +113,7 @@ Threat intelligence platforms and feed management tools live in Intel Feeds and 
 ## Passive DNS and Historical Data
 
 * [SecurityTrails](https://securitytrails.com/) - Historical DNS, WHOIS, subdomains, and IP history.
-* [Farsight DNSDB](https://www.farsightsecurity.com/solutions/dnsdb/) - Passive DNS database.
+* [Farsight DNSDB](https://docs.domaintools.com/dnsdb/scout/userguide/) - Passive DNS database.
 * [DNSHistory.org](https://dnshistory.org/) - Historical DNS lookup.
 * [WhoisXMLAPI](https://www.whoisxmlapi.com/) - Historical WHOIS and DNS records.
 * [ViewDNS.info](https://viewdns.info/) - DNS and network lookup tools.

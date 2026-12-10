@@ -36,7 +36,6 @@ Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Refe
 * [https://urlebird.com](https://urlebird.com) - Web-based TikTok profile and video viewer with search functionality. View content without a TikTok account. **Note:** May change domains or experience downtime.
 * [TikTok Username Search](https://tiktok.com/@username) - Direct profile access by replacing "username" with the target account name.
 * [https://www.osintcombine.com/tiktok-quick-search](https://www.osintcombine.com/tiktok-quick-search) - Quick search tools for TikTok usernames, hashtags, and sounds.
-* [TikTok Hashtag Analysis](https://tokboard.com/) - Analytics and tracking for TikTok hashtags and trending content.
 
 </details>
 
@@ -242,7 +241,6 @@ Local helper copies on GitHub are available for the [current layout](https://git
 * [YouTube Comment Finder](https://ytcomment.kmcat.uk/) - Search for comments by specific users across YouTube.
 * [YouTube Geofind](https://mattw.io/youtube-geofind/) - Discover YouTube videos by location and upload date using geographic coordinates.
 * [YouTube Metadata](https://mattw.io/youtube-metadata/) - Extract detailed metadata from YouTube videos, channels, and playlists.
-* [Montage](https://monta.ge/) - Create video timelines by searching multiple YouTube channels simultaneously. **Note:** Service may have limited functionality or availability.
 * [Hadzy](https://hadzy.com/) - YouTube comment search engine for finding specific comments or users.
 * [Deturl (PwnYouTube)](https://deturl.com/) - Download YouTube videos and extract video information.
 
@@ -253,7 +251,6 @@ Local helper copies on GitHub are available for the [current layout](https://git
 <summary>WhatsApp</summary>
 
 * [whatsanalyze.com](https://whatsanalyze.com) - Analyzes exported WhatsApp chat files for statistics including word clouds, timelines, and message frequency. **Note:** Requires chat export file.
-* [chatvisualizer.com](https://chatvisualizer.com) - WhatsApp chat analyzer with visualization features. **Note:** Requires exported chat data.
 * [Watools.io](https://watools.io/download-profile-picture) - Tool for downloading WhatsApp profile pictures. **Note:** Limited by WhatsApp privacy settings.
 * [WAGSCRAPER](https://github.com/riz4d/WaGpScraper) - Scrapes WhatsApp group links from Google search results and provides working links with group names and images.
 

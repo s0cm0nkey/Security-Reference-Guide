@@ -33,7 +33,7 @@ Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-
 * [UserSearch.org](https://usersearch.org/) - Dedicated search engine for username discovery
 * [NameChk](https://namechk.com/) - Check username availability across multiple platforms simultaneously
 * [Namecheckr](https://www.namecheckr.com/) - Check username and domain availability across social media and web
-* [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across [400+ social networks](https://github.com/sherlock-project/sherlock/blob/master/sites.md)
+* [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across [supported sites](https://sherlockproject.xyz/sites/)
   * [Kali Tools Documentation](https://www.kali.org/tools/sherlock/)
 * [Maigret](https://github.com/soxoj/maigret) - Collect information about username across 2500+ sites, improved fork of Sherlock
 * [Consensus OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) - Open-source username, email, and phone lookup tool that combines results from multiple source projects and can export evidence graphs.

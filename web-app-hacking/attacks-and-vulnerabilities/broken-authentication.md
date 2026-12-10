@@ -79,7 +79,7 @@ Mind Map: [https://www.mindmeister.com/1736437018?t=SEeZOmvt01](https://www.mind
 
 * [https://mrd0x.com/bypass-2fa-using-novnc/](https://mrd0x.com/bypass-2fa-using-novnc/) - Steal credentials and bypass 2FA by giving users remote access to your server via an HTML5 VNC client that has a browser running in kiosk mode.
 * [https://infosecwriteups.com/methods-to-bypass-two-factor-authentication-bc2bd35bd44e?source=rss----7b722bfd1b8d---4\&gi=d1d4b1015e30](https://infosecwriteups.com/methods-to-bypass-two-factor-authentication-bc2bd35bd44e?source=rss----7b722bfd1b8d---4\&gi=d1d4b1015e30)
-* [https://research.nccgroup.com/2021/06/10/testing-two-factor-authentication/](https://research.nccgroup.com/2021/06/10/testing-two-factor-authentication/)
+* [Testing Two-Factor Authentication](https://www.nccgroup.com/research/testing-two-factor-authentication/)
 
 {% tabs %}
 {% tab title="Response manipulation" %}
@@ -195,7 +195,7 @@ Source: [Harsh Bothra](https://twitter.com/harshbothra\_) and [https://github.co
 * Reference
   * [https://www.perfecto.io/blog/two-factor-authentication](https://www.perfecto.io/blog/two-factor-authentication)
   * [https://cheatsheetseries.owasp.org/cheatsheets/Logging\_Vocabulary\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Logging\_Vocabulary\_Cheat\_Sheet.html)
-  * [https://research.nccgroup.com/2021/06/10/testing-two-factor-authentication/](https://research.nccgroup.com/2021/06/10/testing-two-factor-authentication/)
+  * [Testing Two-Factor Authentication](https://www.nccgroup.com/research/testing-two-factor-authentication/)
 
 </details>
 

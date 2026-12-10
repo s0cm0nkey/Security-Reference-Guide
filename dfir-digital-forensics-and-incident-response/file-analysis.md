@@ -145,7 +145,6 @@ Use these for protected evidence, encrypted malware samples, password-protected 
 * [Hashcat](https://hashcat.net/hashcat/) - World's fastest and most advanced password recovery utility.
 * [John the Ripper](https://www.openwall.com/john/) - Fast password cracker, currently available for many flavors of Unix, Windows, DOS, and OpenVMS.
 * [CyberChef](https://gchq.github.io/CyberChef/) - "The Cyber Swiss Army Knife". A web app for encryption, encoding, compression and data analysis.
-* [HashCalc](https://www.slavasoft.com/hashcalc/) - File hash, checksum, and HMAC calculator.
 * [Pem File Cracking](https://github.com/robertdavidgraham/pemcrack) - Cracks SSL PEM files that hold encrypted private keys. Brute forces or dictionary cracks.
 * [PKZip File Cracking (pkcrack)](https://github.com/keyunluo/pkcrack) - Breaking Pkzip encryption. This package implements an algorithm that was developed by Eli Biham and Paul Kocher.
     The attack is a _known plaintext attack_, which means you have to know part of the encrypted data in order to break the cipher.
@@ -162,13 +161,12 @@ Use these for protected evidence, encrypted malware samples, password-protected 
 
 ## File Artifact Reference
 
-* [https://filesec.io/](https://filesec.io/) - Resource for seeing which file extensions are used in different types of malware
 * [Strontic xCyclopedia](https://strontic.github.io/xcyclopedia/) - Huge encyclopedia of executables, dll files, scripts, even the file paths they are supposed to be under. Contains tons of metadata, file hashes, reputation scores, handles, and so much more!
 * [Winbindex](https://winbindex.m417z.com/) - Index of windows binaries with file hash, size, what update it was created with, and many more. Perfect for understanding more on a file.
 
 ### [Forensics Artifact Project](https://www.kali.org/tools/forensic-artifacts/)
 
-[https://github.com/ForensicArtifacts/artifacts/](https://github.com/ForensicArtifacts/artifacts/tree/main/data) - A free, community-sourced, machine-readable knowledge base of digital forensic artifacts that the world can use both as an information source and within other tools.
+[Digital Forensics Artifacts Repository](https://github.com/ForensicArtifacts/artifacts/tree/main/artifacts/data) - A free, community-sourced, machine-readable knowledge base of digital forensic artifacts that the world can use both as an information source and within other tools.
 
 #### Get an object of forensic artifacts <a href="#get-an-object-of-forensic-artifacts" id="get-an-object-of-forensic-artifacts"></a>
 

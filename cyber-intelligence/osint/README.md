@@ -79,7 +79,6 @@ YouTube and webcast resources:
 ## Forums and Chat
 
 * [OSINT Matrix Room](https://app.element.io/#/room/#osint-chat:matrix.org)
-* [OSINT Team](https://osint.team/home)
 * [Websleuths](https://www.websleuths.com/forums/)
 * [r/OSINT](https://www.reddit.com/r/OSINT/)
 * [r/RBI](https://www.reddit.com/r/RBI/)

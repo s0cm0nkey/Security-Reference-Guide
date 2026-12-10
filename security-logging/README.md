@@ -79,7 +79,7 @@ Collectors gather events from endpoints, servers, network devices, cloud platfor
 
 * **Log agents** - Installed on devices to collect, filter, buffer, parse, encrypt, and forward logs.
   * [Splunk Universal Forwarder](https://www.splunk.com/en_us/download/universal-forwarder.html)
-  * [ArcSight Connectors](https://www.ndm.net/siem/arcsight/arcsight-connectors)
+  * [ArcSight Connectors](https://www.microfocus.com/documentation/arcsight/)
   * [QRadar WinCollect](https://www.ibm.com/docs/en/qradar-on-cloud?topic=wincollect-overview)
   * [LogRhythm System Monitor Service](https://logrhythm.com/products/features/collection-technology/)
   * [Elastic Beats](https://www.elastic.co/beats/)

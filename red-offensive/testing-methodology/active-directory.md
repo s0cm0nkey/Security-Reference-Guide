@@ -17,7 +17,6 @@ description: Where can we go, once we are in?
 [https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)&#x20;
 
 * [https://adsecurity.org/](https://adsecurity.org/)
-* [https://kvenkatraman10.gitbook.io/ad101/](https://kvenkatraman10.gitbook.io/ad101/)
 * [https://activedirectorypro.com/glossary/](https://activedirectorypro.com/glossary/)
 * [Infosec\_Reference/Active\_Directory](https://github.com/rmusser01/Infosec\_Reference/blob/master/Draft/Active\_Directory.md)
 * [https://github.com/infosecn1nja/AD-Attack-Defense](https://github.com/infosecn1nja/AD-Attack-Defense)
@@ -180,7 +179,6 @@ __
   * BloodHound - Powershell based older module&#x20;
   * Sharphound - C# verision that is much faster and stable. Standalone binary or imported as a Powershell script.
     * Script version wil use reflection and assembly.load to load the compiled ingestor into memory
-    * &#x20;[https://github.com/BloodhoundAD/BloodHound/tree/master/ingestors](https://github.com/BloodhoundAD/BloodHound/tree/master/ingestors)
 * Multiple connection Methods you might need to specify
   * Group - group membership info
   * LocalGroup - Collect local admin info
@@ -258,7 +256,7 @@ __
 {% tab title="SPN Scanning" %}
 * [SPN Scanning – Service Discovery without Network Port Scanning](https://adsecurity.org/?p=1508)
 * [Active Directory: PowerShell script to list all SPNs used](https://social.technet.microsoft.com/wiki/contents/articles/18996.active-directory-powershell-script-to-list-all-spns-used.aspx)
-* [Discovering Service Accounts Without Using Privile](https://blog.stealthbits.com/discovering-service-accounts-without-using-privileges/)
+* [LDAP Reconnaissance Basics with PowerShell](https://netwrix.com/en/resources/blog/discovering-service-accounts-without-using-privileges/)
 {% endtab %}
 
 {% tab title="Data Mining" %}
@@ -336,7 +334,7 @@ Impacket scripts
 * [https://www.pentestpartners.com/security-blog/how-to-kerberoast-like-a-boss/](https://www.pentestpartners.com/security-blog/how-to-kerberoast-like-a-boss/)
 * [https://cobalt.io/blog/kerberoast-attack-techniques](https://cobalt.io/blog/kerberoast-attack-techniques)
 * [Cracking Kerberos TGS Tickets Using Kerberoast – Exploiting Kerberos to Compromise the Active Directory Domain](https://adsecurity.org/?p=2293)
-* [Extracting Service Account Passwords With Kerberoasting](https://blog.stealthbits.com/extracting-service-account-passwords-with-kerberoasting/)
+* [Extracting Service Account Passwords with Kerberoasting](https://netwrix.com/en/resources/blog/extracting-service-account-passwords-with-kerberoasting/)
 * [Cracking Service Account Passwords with Kerberoasting](https://www.cyberark.com/blog/cracking-service-account-passwords-kerberoasting/)
 * [Kerberoast PW list for cracking passwords with complexity requirements](https://gist.github.com/edermi/f8b143b11dc020b854178d3809cf91b5)
 * [DerbyCon 2019 - Kerberoasting Revisited](https://www.slideshare.net/harmj0y/derbycon-2019-kerberoasting-revisited)
@@ -468,7 +466,7 @@ Overpass the Hash
 
 * [https://shenaniganslabs.io/2019/01/28/Wagging-the-Dog.html](https://shenaniganslabs.io/2019/01/28/Wagging-the-Dog.html)
 * [Kerberos Resource-based Constrained Delegation: Computer Object Take Over](https://ired.team/offensive-security-experiments/active-directory-kerberos-abuse/resource-based-constrained-delegation-ad-computer-object-take-over-and-privilged-code-execution)
-* [Resource Based Constrained Delegation](https://blog.stealthbits.com/resource-based-constrained-delegation-abuse/)
+* [Resource Based Constrained Delegation](https://netwrix.com/en/resources/blog/resource-based-constrained-delegation-abuse/)
 * [BloodHound 2.1's New Computer Takeover Attack](https://www.youtube.com/watch?v=RUbADHcBLKg)
 * [No Shells Required - a Walkthrough on Using Impacket and Kerberos to Delegate Your Way to DA](http://blog.redxorblue.com/2019/12/no-shells-required-using-impacket-to.html)
 * [Constructing Kerberos Attacks with Delegation Primitives](https://shenaniganslabs.io/media/Constructing%20Kerberos%20Attacks%20with%20Delegation%20Primitives.pdf)
@@ -482,7 +480,6 @@ Overpass the Hash
 * [Active Directory Security Risk #101: Kerberos Unconstrained Delegation (or How Compromise of a Single Server Can Compromise the Domain)](https://adsecurity.org/?p=1667)
 * [Domain Controller Print Server + Unconstrained Kerberos Delegation = Pwned Active Directory Forest](https://adsecurity.org/?p=4056)
 * [Unconstrained Delegation Permissions](https://blog.stealthbits.com/unconstrained-delegation-permissions/)
-* [Trust? Years to earn, seconds to break](https://labs.mwrinfosecurity.com/blog/trust-years-to-earn-seconds-to-break/)
 * [Hunting in Active Directory: Unconstrained Delegation & Forests Trusts](https://posts.specterops.io/hunting-in-active-directory-unconstrained-delegation-forests-trusts-71f2b33688e1)
 * [https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/](https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/)
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/)
@@ -533,7 +530,7 @@ Overpass the Hash
 
 ### RID
 
-* [Rid Hijacking: When Guests Become Admins](https://blog.stealthbits.com/rid-hijacking-when-guests-become-admins/)
+* [Rid Hijacking: When Guests Become Admins](https://netwrix.com/en/resources/blog/rid-hijacking/)
 
 </details>
 
@@ -586,7 +583,7 @@ Overpass the Hash
 
 <summary>DCShadow</summary>
 
-* [Privilege Escalation With DCShadow](https://blog.stealthbits.com/privilege-escalation-with-dcshadow/)
+* [Privilege Escalation With DCShadow](https://netwrix.com/en/resources/blog/privilege-escalation-with-dcshadow/)
 * [DCShadow](https://pentestlab.blog/2018/04/16/dcshadow/)
 * [DCShadow - Silently turn off Active Directory Auditing](http://www.labofapenetrationtester.com/2018/05/dcshadow-sacl.html)
 * [DCShadow - Minimal permissions, Active Directory Deception, Shadowception and more](http://www.labofapenetrationtester.com/2018/04/dcshadow.html)
@@ -626,7 +623,6 @@ Overpass the Hash
 ### MS14-068 Kerberos Vulnerability
 
 * [MS14-068: Vulnerability in (Active Directory) Kerberos Could Allow Elevation of Privilege](https://adsecurity.org/?p=525)
-* [Digging into MS14-068, Exploitation and Defence](https://labs.mwrinfosecurity.com/blog/digging-into-ms14-068-exploitation-and-defence/)
 
 </details>
 

@@ -22,7 +22,6 @@ Use this page as the canonical learning index for programming and scripting reso
 * [Bash Programming HOWTO](https://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html) - Introductory Bash programming guide.
 * [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html) - Official Bash reference.
 * [BashGuide](https://mywiki.wooledge.org/BashGuide) - Practical Bash guide.
-* [Conquering the Command Line](https://conqueringthecommandline.com/book/frontmatter) - Command-line basics.
 * [GNU Bash Manual (PDF)](https://www.gnu.org/software/bash/manual/bash.pdf) - Official Bash manual.
 * [Google Shell Style Guide](https://google.github.io/styleguide/shellguide.html) - Shell scripting style guide.
 * [Introduction to Bash Scripting](https://github.com/bobbyiliev/introduction-to-bash-scripting) - Markdown/PDF Bash scripting book.
@@ -32,7 +31,6 @@ Use this page as the canonical learning index for programming and scripting reso
 * [Writing Shell Scripts](https://linuxcommand.org/lc3_writing_shell_scripts.php) - Shell scripting tutorial.
 * [SANS Linux CLI 101](https://wiki.sans.blue/Tools/pdfs/LinuxCLI101.pdf) - Introductory Linux CLI cheatsheet.
 * [SANS Linux CLI](https://wiki.sans.blue/Tools/pdfs/LinuxCLI.pdf) - Linux CLI reference.
-* [SOC Analyst Scrolls: Linux Commands](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/linux-commands) - Security analyst command reference.
 
 ## PowerShell
 
@@ -49,8 +47,6 @@ Use this page as the canonical learning index for programming and scripting reso
 * [The Big Book of PowerShell Error Handling](https://leanpub.com/thebigbookofpowershellerrorhandling) - Error handling guide.
 * [The Big Book of PowerShell Gotchas](https://leanpub.com/thebigbookofpowershellgotchas) - Common pitfalls.
 * [The Monad Manifesto - Annotated](https://leanpub.com/themonadmanifestoannotated) - Historical design context.
-* [SOC Analyst Scrolls: PowerShell](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/powershell) - Security analyst PowerShell reference.
-* [SOC Analyst Scrolls: One-Liners](https://docs.quasarops.com/en/public/the-soc-analyst-scrolls/one-liners) - Useful PowerShell one-liners.
 * [xapax PowerShell](https://xapax.github.io/security/#basics_of_windows/powershell/) - Security-oriented PowerShell notes.
 * [xapax PowerShell Scripting](https://xapax.github.io/security/#basics_of_windows/powershell_scripting2/) - PowerShell scripting notes.
 * [xapax Windows CMD](https://xapax.github.io/security/#basics_of_windows/cmd/) - Windows command prompt basics.

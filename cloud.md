@@ -96,7 +96,7 @@ Cloud training and certification resources belong in Training.
 * [Awesome Azure Learning](https://github.com/ddneves/awesome-azure-learning) - Azure learning and certification resources.
 * [Azure AZ-500 Study Guide](https://github.com/AzureMentor/Azure-AZ-500-Study-Guide)
 * [Breaking and Pwning Apps and Servers on AWS and Azure](https://github.com/appsecco/breaking-and-pwning-apps-and-servers-aws-azure-training)
-* [Learn Azure in a Month of Lunches](https://azure.microsoft.com/mediahandler/files/resourcefiles/learn-azure-in-a-month-of-lunches/Learn_Azure_in_a_Month_of_Lunches.pdf)
+* [Learn Azure in a Month of Lunches](https://www.manning.com/books/learn-azure-in-a-month-of-lunches)
 * [Azure for Architects, Third Edition](https://azure.microsoft.com/en-us/resources/azure-for-architects/) - Account may be required.
 * [Azure Functions Succinctly](https://www.syncfusion.com/ebooks/azure-functions-succinctly) - Syncfusion ebook.
 
@@ -144,9 +144,7 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 * [Blue Cloud of Death: Red Teaming Azure](https://speakerdeck.com/tweekfawkes/blue-cloud-of-death-red-teaming-azure-1)
 * [Azure AD Connect for Red Teamers](https://blog.xpnsec.com/azuread-connect-for-redteam/)
 * [Red Teaming Microsoft: AD leaks via Azure](https://www.blackhillsinfosec.com/red-teaming-microsoft-part-1-active-directory-leaks-via-azure/)
-* [How to create a backdoor to Azure AD](https://o365blog.com/post/aadbackdoor/)
 * [AzureHound Cypher Cheatsheet](https://hausec.com/2020/11/23/azurehound-cypher-cheatsheet/)
-* [Keys of the Kingdom: Playing God as Global Admin](https://o365blog.com/post/admin/)
 * [The Attacker's Guide to Azure AD Conditional Access](https://danielchronlund.com/2022/01/07/the-attackers-guide-to-azure-ad-conditional-access/)
 * [Check for Azure blobs](https://xapax.github.io/security/#attacking_cloud_environment/attacking_azure/check_for_blobs/)
   * [Video walkthrough](https://www.youtube.com/watch?v=AWhag2K3AS8)

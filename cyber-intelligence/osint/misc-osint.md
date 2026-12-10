@@ -27,7 +27,6 @@
 * [AutoCheck.com](https://www.autocheck.com/vehiclehistory/?siteID=0) - Search VIN or license plate for vehicle history.
 * [License Plate Lookup Online - Car Plate Search](https://recordsfinder.com/plate/) - Lookup vehicle information by license plate.
 * [SearchQuarry - Background Checks, License Plate Searches, & More](https://www.searchquarry.com/) - Comprehensive background check and license plate search service.
-* [Check Any VIN Title By License Plate](https://www.vehiclehistory.com/license-plate-search) - Verify VIN and title information using license plate numbers.
 * [VINCheck.info](https://www.nicb.org/vincheck) - NICB's free VIN check service for theft and salvage records.
 * [EpicVIN](https://www.epicvin.com/) - Free VIN decoder with vehicle history summaries.
 

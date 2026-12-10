@@ -6,7 +6,7 @@ Use this page as the Blue section's canonical home for Snort, Suricata, Zeek, Se
 
 Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) are critical components of network defense. They analyze network traffic and logs to deny or alert on potential threats based on defined rule sets. Open-source IDS solutions are widely respected for their detection capabilities, often rivaling premium products due to active community support and publicly shared detection rules.
 
-## [Suricata](https://suricata-ids.org/)
+## [Suricata](https://suricata.io/)
 
 Suricata is a high-performance, open-source network analysis and threat detection software. It combines intrusion detection (IDS), intrusion prevention (IPS), network security monitoring (NSM), and PCAP processing. Suricata is capable of identifying, stopping, and assessing sophisticated attacks. It is widely adopted and often integrated into other security products.
 

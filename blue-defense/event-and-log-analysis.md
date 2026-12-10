@@ -63,7 +63,6 @@ For SIEM search languages and detection rule syntax, use the Query Languages pag
   * [Strontic xCyclopedia](https://strontic.github.io/xcyclopedia/) - Huge encyclopedia of executables, dll files, scripts, even the file paths they are supposed to be under. Contains tons of metadata, file hashes, reputation scores, handles, and so much more!
   * [Winbindex](https://winbindex.m417z.com/) - Index of windows binaries with file hash, size, what update it was created with, and many more. Perfect for understanding more on a file.
   * [Echotrail.io](https://www.echotrail.io) - A super handy tool that maps Windows filenames to hashes, parent/child process, and much more. Great for determining if a file really is a Windows file, or is behaving in a way that it should.
-  * [FileSec.io](https://filesec.io/) - Stay up-to-date with the latest file extensions being used by attackers.
 * Misc
   * [CyberChef](https://gchq.github.io/CyberChef/) - The "Swiss Army Knife" for decoding and manipulating data. Essential for decoding Base64 strings, URL encoding, or hex dumps found in logs.
   * [jq](https://jqlang.github.io/jq/) - A lightweight and flexible command-line JSON processor. Critical for parsing and filtering modern structured logs (like AWS CloudTrail or JSON-formatted syslog) in the terminal.

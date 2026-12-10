@@ -19,7 +19,7 @@
 * [https://www.cisco.com/](https://www.cisco.com/)
 * [https://www.sans.org/](https://www.sans.org/)
 * [https://securityblue.team](https://securityblue.team)
-* [https://elearnsecurity.com/](https://elearnsecurity.com/)
+* [INE Security](https://learn.ine.com/ine-security)
 * [https://www.offensive-security.com/courses-and-certifications/](https://www.offensive-security.com/courses-and-certifications/)
 * [https://learn.microsoft.com/en-us/credentials/](https://learn.microsoft.com/en-us/credentials/)
 * [https://aws.amazon.com/certification/](https://aws.amazon.com/certification/)
@@ -99,7 +99,6 @@
   * [Course Syllabus](https://securityblue.team/why-btl1/)
 * [Blue Team Level 2](https://securityblue.team/btl2/) - BLT2 is the next step for security training from the Security Blue Team.  This certification course will teach how to: Identify, analyze, prioritize, and remediate vulnerabilities to effectively reduce risk, Conduct static and dynamic malware analysis to gather indicators of compromise and document details of the malware’s purpose and utilized techniques, Writing SIEM detection rules and tuning them to ensure they’re as efficient as possible by conducting adversary emulation activities, and Perform threat hunts to detect adversaries that have already breached the perimeter.
 * [Offensive Security Defense Analyst: OSDA](https://www.offensive-security.com/soc200-osda/) - Learn the foundations of cybersecurity defense with Offensive Security’s new Security Operations and Defensive Analysis (SOC-200) course designed for job roles such as Security Operations Center (SOC) Junior Analysts and Threat Hunters.
-* [eLearn Security Web Defense Professional (eWDP)](https://elearnsecurity.com/product/ewdp-certification/) - The eLearnSecurity Web Defense Professional (eWDP) is a senior-level, practical web defense certification that proves a cyber security professional’s defense domain capabilities.
 
 ### Security Architecture/Engineering
 
@@ -107,7 +106,6 @@
 * [GIAC Defensible Security Architecture (GDSA)](https://www.giac.org/certifications/defensible-security-architecture-gdsa/) - The GDSA certification proves that practitioners can design and implement an effective combination of network-centric and data-centric controls to balance prevention, detection, and response.
 * [GIAC Certified Intrusion Analyst (GCIA)](https://www.giac.org/certifications/certified-intrusion-analyst-gcia/) - The GIAC Intrusion Analyst certification validates a practitioner's knowledge of network and host monitoring, traffic analysis, and intrusion detection. GCIA certification holders have the skills needed to configure and monitor intrusion detection systems, and to read, interpret, and analyze network traffic and related log files.
 * [GIAC Certified Detection Analyst (GCDA)](https://www.giac.org/certifications/certified-detection-analyst-gcda/) - The GCDA certification proves an individual knows how to collect, analyze, and tactically use modern network and endpoint data sources to detect malicious or unauthorized activity.
-* [eLearn Security Network Defense Professional (eNDP)](https://elearnsecurity.com/product/endp-certification/) - The eLearn Security Network Defense Professional (eNDP) certification is issued to security engineers that provide proof of their hands-on skills through a comprehensive practical exam.
 
 ### DFIR: Digital Forensics and Incident Response
 
@@ -116,13 +114,11 @@
 * [GIAC Certified Incident Handler (GCIH)](https://www.giac.org/certifications/certified-incident-handler-gcih/) - The GIAC Incident Handler certification validates a practitioner's ability to detect, respond, and resolve computer security incidents using a wide range of essential security skills. GCIH certification holders have the knowledge needed to manage security incidents by understanding common attack techniques, vectors and tools, as well as defend against and respond to such attacks when they occur.
 * [GIAC Certified Forensic Examiner (GCFE)](https://www.giac.org/certifications/certified-forensic-examiner-gcfe/) - The GIAC Certified Forensic Examiner (GCFE) certification validates a practitioner’s knowledge of computer forensic analysis, with an emphasis on core skills required to collect and analyze data from Windows computer systems. GCFE certification holders have the knowledge, skills, and ability to conduct typical incident investigations including e-Discovery, forensic analysis and reporting, evidence acquisition, browser forensics and tracing user and application activities on Windows systems.
 * [GIAC Battlefield Forensics and Acquisition (GBFA)](https://www.giac.org/certifications/battlefield-forensics-acquisition-gbfa/) - The GBFA certification demonstrates that an individual is trained and qualified in the proper collection, acquisition, and rapid triage analysis of many forms of data storage.
-* [eLearn Security Certified Incident Responder](https://elearnsecurity.com/product/ecir-certification/) - The eLearnSecurity Certified Incident Responder (eCIR) exam challenges cyber security professionals to solve complex Incident Handling & Response scenarios in order to become certified.
-* [eLearn Security Certified Digital Forensics Professional (eCDFP)](https://elearnsecurity.com/product/ecdfp-certification/) - The eLearnSecurity Certified Digital Forensics Professional (eCDFP) is an advanced digital forensics exam meant for senior-level cyber security professionals. A successful certification allows digital forensics investigators to prove their technical digital forensics expertise.
+* [eLearn Security Certified Incident Responder](https://ine.com/security/certifications/ecir-certification) - The eLearnSecurity Certified Incident Responder (eCIR) exam challenges cyber security professionals to solve complex Incident Handling & Response scenarios in order to become certified.
+* [eLearn Security Certified Digital Forensics Professional (eCDFP)](https://ine.com/security/certifications/ecdfp-certification) - The eLearnSecurity Certified Digital Forensics Professional (eCDFP) is an advanced digital forensics exam meant for senior-level cyber security professionals. A successful certification allows digital forensics investigators to prove their technical digital forensics expertise.
 
 ### Reverse Engineering/Malware Analysis
 
-* [eLearn Security Certified Reverse Engineer (eCRE)](https://elearnsecurity.com/product/ecre-certification/) - A defensive certification focused on understanding CPU architecture, stack basics, window's APIs, and application disassembly.
-* [eLearn Security Certified Malware Analysis Professional (eCMAP)](https://elearnsecurity.com/product/ecmap-certification/) - This certification is the most practical and professionally-oriented certification you can obtain in malware analysis. Instead of putting you through a series of multiple-choice questions, you are expected to perform a full analysis on a given malware sample, show proof of what the malware does, and finally write a signature that could be used to detect the malware sample on other systems or networks.
 * [GIAC Reverse Engineering Malware (GREM)](https://www.giac.org/certifications/reverse-engineering-malware-grem/) - The GIAC Reverse Engineering Malware (GREM) certification is designed for technologists who protect the organization from malicious code. GREM-certified technologists possess the knowledge and skills to reverse-engineer malicious software (malware) that targets common platforms, such as Microsoft Windows and web browsers.
 
 ### Cyber Threat Intelligence
@@ -133,7 +129,7 @@
 
 ### Threat Hunting
 
-* [eLearn Security Certified Threat Hunting Professional (eCTHP)](https://elearnsecurity.com/product/ecthpv2-certification/) - eLearnSecurity’s Certified Threat Hunting Professional is an expert-level certification that proves your threat hunting and threat identification capabilities. Students are tested through real-world scenarios modeled after cutting-edge malware that simulates corporate network vulnerabilities.
+* [eLearn Security Certified Threat Hunting Professional (eCTHP)](https://ine.com/security/certifications/ecthp-certification) - eLearnSecurity’s Certified Threat Hunting Professional is an expert-level certification that proves your threat hunting and threat identification capabilities. Students are tested through real-world scenarios modeled after cutting-edge malware that simulates corporate network vulnerabilities.
 * [GIAC Certified Forensic Analyst (GCFA)](https://www.giac.org/certifications/certified-forensic-analyst-gcfa/) - The GCFA certifies that candidates have the knowledge, skills, and ability to conduct formal incident investigations and handle advanced incident handling scenarios, including internal and external data breach intrusions, advanced persistent threats, anti-forensic techniques used by attackers, and complex digital forensic cases.
 * [GIAC Network Forensic Analyst (GNFA)](https://www.giac.org/certifications/network-forensic-analyst-gnfa/) - The GIAC Network Forensic Analyst (GNFA) certification validates a practitioner's ability to perform examinations employing network forensic artifact analysis. GNFA certification holders have demonstrated an understanding of the fundamentals of network forensics, normal and abnormal conditions for common network protocols, processes and tools used to examine device and system logs, and wireless communication and encrypted protocols.
 
@@ -157,9 +153,8 @@
   * [https://casvancooten.com/posts/2021/03/getting-the-osep-certification-evasion-techniques-and-breaching-defenses-pen-300-course-review/](https://casvancooten.com/posts/2021/03/getting-the-osep-certification-evasion-techniques-and-breaching-defenses-pen-300-course-review/)
   * [https://github.com/chvancooten/OSEP-Code-Snippets](https://github.com/chvancooten/OSEP-Code-Snippets)
   * [https://github.com/CyberSecurityUP/OSCE-Complete-Guide](https://github.com/CyberSecurityUP/OSCE-Complete-Guide)
-* [eLearn Security Junior Pentester (eJPT)](https://elearnsecurity.com/product/ejpt-certification/) - A practical certification on penetration testing and information security essentials. Perfect for those looking to get into offensive security.
-* [eLearn Security Certified Professional Penetration Tester (eCPPT)](https://elearnsecurity.com/product/ecpptv2-certification/) - A practical certification on penetration testing that takes offensive training to the next level and includes added topics like vulnerability management and exploit development.
-* [eLearn Security Certified Penetration tester Xtreme (eCPTX)](https://elearnsecurity.com/product/ecptx-certification/) - An advanced offensive certification that gives practical experience with Active Directory exploitation and advanced exploit development.
+* [eLearn Security Junior Pentester (eJPT)](https://ine.com/security/certifications/ejpt-certification) - A practical certification on penetration testing and information security essentials. Perfect for those looking to get into offensive security.
+* [eLearn Security Certified Professional Penetration Tester (eCPPT)](https://ine.com/security/certifications/ecppt-certification) - A practical certification on penetration testing that takes offensive training to the next level and includes added topics like vulnerability management and exploit development.
 * [TCM's Practical Network Penetration Testing (PNPT)](https://certifications.tcm-sec.com/pnpt/) - The PNPT certification exam is a one-of-a-kind ethical hacking certification exam that assesses a student’s ability to perform an external and internal network penetration test at a professional level. The supporting course takes a no frills approach to penetration testing focusing on practical, hands-on training as well as an in-depth practical exam.
 
 ### Wireless Security Testing
@@ -172,7 +167,6 @@
 * [Offensive Security Exploit Developer: (OSED)](https://www.offensive-security.com/exp301-osed/) - Windows User Mode Exploit Development (EXP-301) is an intermediate-level course which teaches students the fundamentals of modern exploit development. It starts with basic buffer overflow attacks and builds into learning the skills needed to crack the critical security mitigations protecting enterprises.
 * [Offensive Security macOS Researcher: (OSMR)](https://www.offensive-security.com/exp312-osmr/) - EXP-312 is an advanced course that teaches the skills necessary to bypass security controls implemented by macOS, and exploit logic vulnerabilities to perform privilege escalation on macOS systems.
 * [Offensive Security Exploitation Expert: (OSEE)](https://www.offensive-security.com/awe-osee/) - Modern exploits for Windows-based platforms require modern bypass methods to circumvent Microsoft’s defenses. In Advanced Windows Exploitation (EXP-401), OffSec challenges students to develop creative solutions that work in today’s increasingly difficult exploitation environment.
-* [eLearn Security Certified eXploit Developer (eCXD)](https://elearnsecurity.com/product/ecxd-certification/) - The eLearnSecurity Certified eXploit Developer (eCXD) tests a student’s capabilities on Windows and Linux exploit development and software vulnerability identification in general. Exploit developers can prove their advanced skills through a challenging, scenario-based exam that requires both knowledge and critical thinking.
 
 ### Web App Testing
 
@@ -182,8 +176,8 @@
   * [https://z-r0crypt.github.io/blog/2020/01/22/oswe/awae-preparation/](https://z-r0crypt.github.io/blog/2020/01/22/oswe/awae-preparation/)
   * [https://github.com/CyberSecurityUP/OSCE-Complete-Guide](https://github.com/CyberSecurityUP/OSCE-Complete-Guide)
 * [GIAC Web Application Penetration Tester (GWAPT)](https://www.giac.org/certifications/web-application-penetration-tester-gwapt/) - The GIAC Web Application Penetration Tester (GWAPT) certification validates a practitioner's ability to better secure organizations through penetration testing and a thorough understanding of web application security issues. GWAPT certification holders have demonstrated knowledge of web application exploits and penetration testing methodology.
-* [eLearn Security Web application Penetration Tester (eWPT)](https://elearnsecurity.com/product/ewpt-certification/) - The eLearnSecurity Web Application Penetration Tester certification assesses a cyber security professional’s web application penetration testing skills. The exam is a skills-based test that requires candidates to perform a real-world web app pentesting simulation.
-* [eLearn Security Web application Penetration Tester Xtreme (eWPTX)](https://elearnsecurity.com/product/ewptxv2-certification/) - The eLearnSecurity Web Application Penetration Tester eXtreme (eWAPTX) is our most advanced web application pentesting certification. The eWPTX exam requires students to perform an expert-level penetration test that is then assessed by INE’s cyber security instructors. Students are expected to provide a complete report of their findings as they would in the corporate sector in order to pass.
+* [eLearn Security Web application Penetration Tester (eWPT)](https://ine.com/security/certifications/ewpt-certification) - The eLearnSecurity Web Application Penetration Tester certification assesses a cyber security professional’s web application penetration testing skills. The exam is a skills-based test that requires candidates to perform a real-world web app pentesting simulation.
+* [eLearn Security Web application Penetration Tester Xtreme (eWPTX)](https://ine.com/security/certifications/ewptx-certification) - The eLearnSecurity Web Application Penetration Tester eXtreme (eWAPTX) is our most advanced web application pentesting certification. The eWPTX exam requires students to perform an expert-level penetration test that is then assessed by INE’s cyber security instructors. Students are expected to provide a complete report of their findings as they would in the corporate sector in order to pass.
 
 ### Cloud Pen Testing
 

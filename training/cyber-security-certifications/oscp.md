@@ -22,7 +22,6 @@ As always, read the documentation. There are tons of helpful hints and suggestio
 
 * [OSCP Unofficial Tool List](https://falconspy.medium.com/unofficial-oscp-approved-tools-b2b4e889e707)
 * [List of Essential OSCP Reddit Topics](https://www.reddit.com/r/oscp/comments/if1q5v/ive\_made\_a\_list\_of\_reddit\_topics\_that\_you\_should/)
-* [http://0xc0ffee.io/blog/OSCP-Goldmine](http://0xc0ffee.io/blog/OSCP-Goldmine)
 * [Autorecon](https://github.com/Tib3rius/AutoRecon) - The OSCP recon phase easy button. An amazing tool written by Tiberius, this will make your initial scanning super easy, does not perform any auto-exploitation, and is 100% approved for the OSCP.
   * [https://www.hackingarticles.in/comprehensive-guide-to-autorecon/](https://www.hackingarticles.in/comprehensive-guide-to-autorecon/)
 * [21y4d - nmapAutomator](https://github.com/21y4d/nmapAutomator) - The main goal for this script is to automate the process of enumeration & recon that is run every time, and instead focus our attention on real pentesting.

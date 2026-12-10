@@ -56,7 +56,6 @@ YARAify and public YARA rule workflows are maintained on the YARA page.
 Community sandbox availability can change quickly. Verify current status before using these in a workflow.
 
 *   [https://sandbox.pikker.ee/](https://sandbox.pikker.ee/)
-*   [https://sandbox.anlyz.io/dashboard](https://sandbox.anlyz.io/dashboard)
 *   [https://iris-h.services/pages/submit](https://iris-h.services/pages/submit)
 *   [https://virusscan.jotti.org/en](https://virusscan.jotti.org/en) (Multi-engine scanner, primarily static)
 

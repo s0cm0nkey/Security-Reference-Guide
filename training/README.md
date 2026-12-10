@@ -9,7 +9,7 @@ description: Cyber security training resources, courses, certifications, books, 
 * [https://github.com/jassics/security-study-plan](https://github.com/jassics/security-study-plan) - Complete Practical Study Plan to become a successful cybersecurity engineer based on roles like Pentest, AppSec, Cloud Security, DevSecOps and so on...
   * For complete newbies, start here.
 * [SANS New to Cyber Field Manual](https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltf17c3bc431e8fef1/6193f768d193b36297ef8540/N2C\_Field\_Manual\_Update.pdf) - The Ultimate Guide to Getting into Cyber
-* [https://www.cyberaces.org/courses.html](https://www.cyberaces.org/courses.html) - Free SANS intro to security course.
+* [SANS Cyber Aces](https://www.sans.org/cyberaces) - Free introductory cybersecurity training and resources.
 * [Cisco Networking Academy: Intro to Cyber Security](https://www.netacad.com/portal/web/self-enroll/c/course-1003729) - Learn how to protect your personal data and privacy online and in social media, and why more and more IT jobs require cybersecurity awareness and understanding. Receive a certificate of completion.
 * [Cisco Networking Academy: Cyber Security Essentials](https://www.netacad.com/portal/web/self-enroll/c/course-1003733) - Foundational knowledge and essential skills for all cybersecurity domains, including info security, systems sec, network sec, ethics and laws, and defense and mitigation techniques used in protecting businesses.
 * [https://www.hoppersroppers.org/training.html](https://www.hoppersroppers.org/training.html) - The training portion of the site is designed to teach core competencies and more importantly, provide a wide base of knowledge on how to find and use the resources available.
@@ -83,7 +83,7 @@ This goes perfectly between Career resources and Training material as cyber cert
 * [https://www.thecybermentor.com/](https://www.thecybermentor.com/) - The platform of the Cyber Mentor. This site offers both free and premium training material and even their own practical penetration testing certification.
 * [https://www.udemy.com/](https://www.udemy.com/) - Video learning platform with thousands of courses on various topics. Look for security-related topics and sort by popularity.
   * [https://www.pythonstacks.com/blog/post/ethical-hacking-courses-udemy/](https://www.pythonstacks.com/blog/post/ethical-hacking-courses-udemy/)
-* [https://my.ine.com/](https://my.ine.com/) - The official training platform for [https://elearnsecurity.com/](https://elearnsecurity.com/) and their collection of certifications.
+* [https://my.ine.com/](https://my.ine.com/) - The official training platform for [INE Security](https://learn.ine.com/ine-security) certifications.
 * [https://www.cybrary.it/](https://www.cybrary.it/) - Cybrary is the fastest growing, fastest-moving catalog in the industry. By working with an elite community of instructors, experts, and thought leaders, as well as cutting edge hands-on learning providers, we deliver relevant and high-quality content that is accessible anytime, anywhere.
 * [https://www.hacksplaining.com/lessons](https://www.hacksplaining.com/lessons) - Great resource for learning the ins and outs of specific attacks or vulnerabilities.
 * [https://www.bugcrowd.com/hackers/bugcrowd-university/](https://www.bugcrowd.com/hackers/bugcrowd-university/) - Security, education, and training for the whitehat hacker community.
@@ -155,7 +155,6 @@ These sections have guides on how to practice offensive and defensive skills in 
 * [GeoGuessr](https://www.geoguessr.com/) - Geolocation practice.
 * [Hacktoria](https://hacktoria.com/) - OSINT-style investigation games.
 * [How to start RE/malware analysis](https://hshrzd.wordpress.com/how-to-start/) - Amazing free class on getting started in Reverse Engineering and Malware Analysis.
-* [https://phishing.livingsecurity.com/](https://phishing.livingsecurity.com/) - Training for analyzing phishing emails and their indicators.
 * [CNIT 129S: Securing Web Applications](https://samsclass.info/129S/129S\_F16.shtml)
 * [https://www.blueteamsacademy.com/](https://www.blueteamsacademy.com/)
 
@@ -281,7 +280,6 @@ Check these every day for new tools and tactics for offensive and defensive secu
   * [phishunt.io - ](https://phishunt.io/community/)Recommended Twitter feeds
 * Forums
   * [http://sla.ckers.org/forum/index.php](http://sla.ckers.org/forum/index.php)
-  * [http://www.ethicalhacker.net/](http://www.ethicalhacker.net/)
   * [http://www.hackthissite.org/forums/index.php](http://www.hackthissite.org/forums/index.php)
   * [http://securityoverride.com/forum/index.php](http://securityoverride.com/forum/index.php)
   * [http://www.iexploit.org/](http://www.iexploit.org/)
@@ -294,7 +292,6 @@ Check these every day for new tools and tactics for offensive and defensive secu
 ### Useful Links
 
 * [https://book.hacktricks.xyz/](https://book.hacktricks.xyz/)
-* [http://0xc0ffee.io/blog/OSCP-Goldmine](http://0xc0ffee.io/blog/OSCP-Goldmine)
 * [https://www.explainshell.com/](https://www.explainshell.com/)
 * [https://isc.sans.edu/links.html](https://isc.sans.edu/links.html)
 * [https://www.sans.org/blog/the-ultimate-list-of-sans-cheat-sheets/](https://www.sans.org/blog/the-ultimate-list-of-sans-cheat-sheets/)
@@ -315,7 +312,7 @@ Check these every day for new tools and tactics for offensive and defensive secu
 * [https://github.com/tomnomnom](https://github.com/tomnomnom)
 * [https://github.com/tjnull](https://github.com/tjnull)
 * [https://github.com/activecm](https://github.com/activecm)
-* [https://github.com/nullsecuritynet/tools/tree/master/scanner](https://github.com/nullsecuritynet/tools/tree/master/scanner)
+* [nullsecurity scanners](https://github.com/nullsecuritynet/tools/tree/main/scanner)
 * [https://github.com/fireeye](https://github.com/fireeye)
 * [https://github.com/humanetech-community/awesome-humane-tech#tracking](https://github.com/humanetech-community/awesome-humane-tech#tracking)
 

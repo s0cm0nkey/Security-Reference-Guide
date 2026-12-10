@@ -62,7 +62,6 @@ One of the best starting places for looking for logic flaws, is to navigate  thr
 
 * [https://portswigger.net/web-security/logic-flaws](https://portswigger.net/web-security/logic-flaws)
 * [https://portswigger.net/web-security/logic-flaws/examples](https://portswigger.net/web-security/logic-flaws/examples)
-* [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Business%20Logic%20Errors.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Business%20Logic%20Errors.md)
 * [@harshbothra\_](https://twitter.com/harshbothra\_)
 
 ## **Examples of Logic Vulnerabilities**

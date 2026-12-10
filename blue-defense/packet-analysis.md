@@ -79,7 +79,7 @@ The world’s foremost and widely-used network protocol analyzer. It lets you se
 
 <summary>Wireshark Resources</summary>
 
-* Filter cheatsheet - [https://packetlife.net/media/library/13/Wireshark\_Display\_Filters.pdf](https://packetlife.net/media/library/13/Wireshark\_Display\_Filters.pdf)
+* [Wireshark Display Filter Reference](https://www.wireshark.org/docs/dfref/)
 * Display guide - [https://311hrs.wordpress.com/2016/04/02/costumize-column-display-in-wireshark/](https://311hrs.wordpress.com/2016/04/02/costumize-column-display-in-wireshark/)
 * [https://hackertarget.com/wireshark-tutorial-and-cheat-sheet/](https://hackertarget.com/wireshark-tutorial-and-cheat-sheet/)
 * [https://unit42.paloaltonetworks.com/unit42-customizing-wireshark-changing-column-display/](https://unit42.paloaltonetworks.com/unit42-customizing-wireshark-changing-column-display/)
