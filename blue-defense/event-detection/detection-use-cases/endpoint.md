@@ -92,7 +92,6 @@
         * HKEY\_LOCAL\_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce
         * HKEY\_CURRENT\_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce
 * Reference
-  * [https://www.sans.org/blog/sans-dfir-windows-memory-forensics-training-for526-malware-can-hide-but-it-must-run/](https://www.sans.org/blog/sans-dfir-windows-memory-forensics-training-for526-malware-can-hide-but-it-must-run/)
 
 **Potential Pass-The-Hash Activity**
 

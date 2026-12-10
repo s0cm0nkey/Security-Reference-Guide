@@ -42,7 +42,6 @@ Attack surface mapping identifies exposed assets, services, and technologies tha
 
 ### Legacy or Caution
 
-* [Intrigue Core](https://core.intrigue.io/) - Historical attack surface discovery framework. The open source component has not been actively maintained on GitHub since 2021 and has license caveats.
 * [CloudFrontier](https://github.com/riskprofiler/CloudFrontier) - Cloud attack surface monitor with stale open issues and limited recent activity.
 * [eReKon](https://github.com/slithery0/eReKon) - Web reconnaissance tool that appears incomplete or under active development; validate before relying on it.
 * RiskIQ is now part of Microsoft. Treat older RiskIQ links as legacy branding and prefer current Microsoft Defender External Attack Surface Management references when needed.

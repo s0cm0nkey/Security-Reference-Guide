@@ -13,7 +13,6 @@ Deep security tool categories live in their own sections. Code scanning and depe
 * [DevSecOps Playbook](https://github.com/6mile/DevSecOps-Playbook)
 * [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/) - Quick reference guide for secure coding practices.
 * [CWE - Common Weakness Enumeration](https://cwe.mitre.org/) - Community-developed list of software and hardware weakness types.
-* [SANS Secure Coding Resources](https://www.sans.org/secure-coding/) - Secure coding training and resources.
 
 ## Command Shells
 
@@ -92,7 +91,6 @@ Use these tools for encoding, decoding, formatting, and quick data transformatio
 * [CyberChef](https://gchq.github.io/CyberChef/) - Encoding, decoding, compression, encryption, and data transformation workbench.
   * [CyberChef recipes](https://github.com/mattnotmax/cyberchef-recipes)
   * [Michael Der's CyberChef gists](https://gist.github.com/michaelder) - Includes Cobalt Strike decoding recipes.
-* [Hackvertor](https://hackvertor.co.uk/public) - Multi-function conversion tool.
 * [String Manipulation](https://manytools.org/http-html-text/string-manipulation/) - Text manipulation utilities.
 * [encoding.tools](https://encoding.tools/) - HTML decoding and hash conversion utilities.
 * [dCode](https://www.dcode.fr/tools-list) - Large toolkit for encoders, ciphers, puzzles, and data conversion.
@@ -151,7 +149,6 @@ Use these tools for encoding, decoding, formatting, and quick data transformatio
 
 * [FindBugs](http://findbugs.sourceforge.net/) - Legacy Java static analysis tool replaced by SpotBugs.
 * [Frhed](http://frhed.sourceforge.net/en/) - Older Windows hex editor. Consider ImHex or HexEd.it in DFIR workflows.
-* [NRE Labs](https://labs.networkreliability.engineering/) - Network automation learning platform that has been discontinued.
 * [Pythonidae](https://github.com/svaksha/pythonidae) - Archived Python resource collection.
 
 ## Honorable Mention

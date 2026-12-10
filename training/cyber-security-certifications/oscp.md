@@ -45,7 +45,6 @@ Every one that takes the exam writes up a blog post about it. Read them all. Lea
 * [https://github.com/Shiva108/CTF-notes/blob/master/how-to-oscp-final.md](https://github.com/Shiva108/CTF-notes/blob/master/how-to-oscp-final.md)
 * [https://github.com/Shiva108/CTF-notes/blob/master/Kali%20Linux%20Offensive%20Security%20Certified%20Professional%20Playbook.html](https://github.com/Shiva108/CTF-notes/blob/master/Kali%20Linux%20Offensive%20Security%20Certified%20Professional%20Playbook.html)
 * [https://avasdream.engineer/assets/OSCP-Methodology.png](https://avasdream.engineer/assets/OSCP-Methodology.png)
-* [https://kali.training/lessons/introduction/](https://kali.training/lessons/introduction/)
 * [https://www.netsecfocus.com/oscp/2019/03/29/The\_Journey\_to\_Try\_Harder-\_TJNulls\_Preparation\_Guide\_for\_PWK\_OSCP.html](https://www.netsecfocus.com/oscp/2019/03/29/The\_Journey\_to\_Try\_Harder-\_TJNulls\_Preparation\_Guide\_for\_PWK\_OSCP.html)
 * [https://www.tripwire.com/state-of-security/security-awareness/oscp-journey/](https://www.tripwire.com/state-of-security/security-awareness/oscp-journey/)
 * [https://411hall.github.io/OSCP-Preparation/](https://411hall.github.io/OSCP-Preparation/)
@@ -63,7 +62,6 @@ There are plenty of write ups and training classes out there for the OSCP but th
 
 * TryHackMe Pentesting Course -[https://tryhackme.com/path/outline/pentesting](https://tryhackme.com/path/outline/pentesting)
 * TryHackMe Buffer Overflow Prep -[https://tryhackme.com/room/bufferoverflowprep](https://tryhackme.com/room/bufferoverflowprep)
-* Cyber Mentor: Buffer overflow - [https://tcm-sec.com/buffer-overflows-made-easy/](https://tcm-sec.com/buffer-overflows-made-easy/)
 * Tiberius' Priv Esc Courses - [https://www.udemy.com/course/linux-privilege-escalation/](https://www.udemy.com/course/linux-privilege-escalation/)
 * TJNull's OSCP Prep - [https://www.youtube.com/playlist?list=PLidcsTyj9JXK-fnabFLVEvHinQ14Jy5tf](https://www.youtube.com/playlist?list=PLidcsTyj9JXK-fnabFLVEvHinQ14Jy5tf)
 * Tiberius Buffer overflow - [https://www.youtube.com/watch?v=1X2JGF\_9JGM](https://www.youtube.com/watch?v=1X2JGF\_9JGM)

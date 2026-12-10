@@ -146,7 +146,7 @@ swapfile.sys (Used by Windows Store (UWP) apps for swapping)
 * [dumpscan](https://github.com/daddycocoaman/dumpscan) - **Dumpscan** is a command-line tool designed to extract and dump secrets from kernel and Windows Minidump formats. Kernel-dump parsing is provided by [volatility3](https://github.com/volatilityfoundation/volatility3).
 * [MemProcFS](https://github.com/ufrisk/MemProcFS) - The Memory Process File System. Visualizes memory as a virtual file system for easy mounting and analysis.
 * [PE-sieve](https://github.com/hasherezade/pe-sieve) - A light-weight tool that scans processes for hollowed processes, shellcode, and hooks.
-* [FTK Imager](https://www.exterro.com/ftk-imager) - Widely used simplified tool for creating forensic images (including memory) without altering evidence.
+* [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager) - Widely used simplified tool for creating forensic images (including memory) without altering evidence.
 
 ## Legacy / Specialized Utils
 
@@ -169,4 +169,4 @@ winpmem.exe -o test.raw --format raw -dd
 * [https://www.howtogeek.com/196672/windows-memory-dumps-what-exactly-are-they-for/](https://www.howtogeek.com/196672/windows-memory-dumps-what-exactly-are-they-for/)
 * SANS Memory Forensics CheatSheet
 
-![](<../../../.gitbook/assets/image (8) (1) (1).png>)
+![](<../../.gitbook/assets/image (8) (1) (1).png>)

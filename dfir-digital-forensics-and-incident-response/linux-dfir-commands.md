@@ -232,7 +232,7 @@ mount
 df -h
 ```
 
-### [System Calls and Network Traffic](https://bytefreaks.net/gnulinux/how-to-capture-all-network-traffic-of-a-single-process)
+### System Calls and Network Traffic
 
 ```bash
 strace -f -e trace=network -s 10000 <PROCESS WITH ARGUMENTS>;

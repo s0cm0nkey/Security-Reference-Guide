@@ -42,7 +42,6 @@ Common flow formats:
 
 ## Flow Export and Collection Tools
 
-* [Fprobe](https://github.com/digitalocean/fprobe) - libpcap-based NetFlow exporter.
 * [YAF](https://tools.netsa.cert.org/yaf/) - Processes PCAP or live traffic into bidirectional IPFIX flows.
 * [OpenArgus](https://openargus.org/) - Real-time flow monitor for traffic auditing.
 * [NTOP / ntopng](https://www.ntop.org/) - Network visibility stack that can create packet captures, NetFlow logs, and traffic probes.

@@ -69,7 +69,6 @@ Cloud training and certification resources belong in Training.
 * [PMapper](https://github.com/nccgroup/PMapper) - Models AWS IAM principals and privilege escalation paths.
 * [GitOops](https://github.com/ovotech/gitoops) - Finds lateral movement and privilege escalation paths in GitHub organizations through CI/CD and access-control abuse.
 * [cloudbrute](https://www.kali.org/tools/cloudbrute/) - Discovers public cloud infrastructure, files, and apps.
-  * [Introducing CloudBrute](https://0xsha.io/posts/introducing-cloudbrute-wild-hunt-on-the-clouds)
 * [CloudSploit](https://github.com/aquasecurity/cloudsploit) - Cloud security posture checks by Aqua. Treat this as a defensive CSPM project rather than an offensive framework.
 * [serverless-prey](https://github.com/pumasecurity/serverless-prey) - Serverless functions for authorized introspection of cloud function runtimes.
 
@@ -95,9 +94,7 @@ Cloud training and certification resources belong in Training.
 
 * [The Developer's Guide to Azure](https://azure.microsoft.com/en-us/campaigns/developer-guide/) - Free Microsoft Azure training.
 * [Awesome Azure Learning](https://github.com/ddneves/awesome-azure-learning) - Azure learning and certification resources.
-* [AZ-500 Azure Security Technologies labs](https://microsoftlearning.github.io/AZ500-AzureSecurityTechnologies/)
-  * [Azure AZ-500 Study Guide](https://github.com/AzureMentor/Azure-AZ-500-Study-Guide)
-  * [Azure AZ-500 labs by Microsoft](https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies)
+* [Azure AZ-500 Study Guide](https://github.com/AzureMentor/Azure-AZ-500-Study-Guide)
 * [Breaking and Pwning Apps and Servers on AWS and Azure](https://github.com/appsecco/breaking-and-pwning-apps-and-servers-aws-azure-training)
 * [Learn Azure in a Month of Lunches](https://azure.microsoft.com/mediahandler/files/resourcefiles/learn-azure-in-a-month-of-lunches/Learn_Azure_in_a_Month_of_Lunches.pdf)
 * [Azure for Architects, Third Edition](https://azure.microsoft.com/en-us/resources/azure-for-architects/) - Account may be required.
@@ -141,7 +138,6 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 
 * [PayloadsAllTheThings - Azure Pentest](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Cloud%20-%20Azure%20Pentest.md)
 * [Pentest Book - Azure](https://pentestbook.six2dez.com/enumeration/cloud/azure)
-* [Azure Testing guide](https://github.com/LennonCMJ/pentest_script/blob/master/Azure_Testing.md)
 * [Azure AD Introduction for Red Teamers](https://www.synacktiv.com/en/publications/azure-ad-introduction-for-red-teamers.html)
 * [Hacking Azure AD via Active Directory](https://www.slideshare.net/DirkjanMollema/im-in-your-cloud-reading-everyones-email-hacking-azure-ad-via-active-directory)
 * [Utilizing Azure Services for Red Team Engagements](https://blog.netspi.com/utiilzing-azure-for-red-team-engagements/) - Older article; URL typo is preserved by the source.
@@ -149,17 +145,14 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 * [Azure AD Connect for Red Teamers](https://blog.xpnsec.com/azuread-connect-for-redteam/)
 * [Red Teaming Microsoft: AD leaks via Azure](https://www.blackhillsinfosec.com/red-teaming-microsoft-part-1-active-directory-leaks-via-azure/)
 * [How to create a backdoor to Azure AD](https://o365blog.com/post/aadbackdoor/)
-* [AzureHound collection](https://bloodhound.readthedocs.io/en/latest/data-collection/azurehound.html)
-  * [AzureHound Cypher Cheatsheet](https://hausec.com/2020/11/23/azurehound-cypher-cheatsheet/)
+* [AzureHound Cypher Cheatsheet](https://hausec.com/2020/11/23/azurehound-cypher-cheatsheet/)
 * [Keys of the Kingdom: Playing God as Global Admin](https://o365blog.com/post/admin/)
 * [The Attacker's Guide to Azure AD Conditional Access](https://danielchronlund.com/2022/01/07/the-attackers-guide-to-azure-ad-conditional-access/)
 * [Check for Azure blobs](https://xapax.github.io/security/#attacking_cloud_environment/attacking_azure/check_for_blobs/)
   * [Video walkthrough](https://www.youtube.com/watch?v=AWhag2K3AS8)
 * [Abusing Azure AD SSO with the Primary Refresh Token](https://dirkjanm.io/abusing-azure-ad-sso-with-the-primary-refresh-token/)
 * [Attacking Azure Cloud Shell](https://blog.netspi.com/attacking-azure-cloud-shell/)
-* [Nuking all Azure Resource Groups under all Azure Subscriptions](https://kmcquade.com/2020/11/nuking-all-azure-resource-groups-under-all-azure-subscriptions/)
 * [Privilege Escalation and Lateral Movement on Azure](https://medium.com/xm-cyber/privilege-escalation-and-lateral-movement-on-azure-part-1-47e128cfdc06)
-* [Privilege Escalation in Azure AD](https://emptydc.com/2020/12/10/privilege-escalation-in-azure-ad/)
 * [Azure privilege escalation via Azure API permissions abuse](https://posts.specterops.io/azure-privilege-escalation-via-azure-api-permissions-abuse-74aee1006f48?gi=89b4a351f786)
 * [Making clouds rain RCE in Office 365](https://srcincite.io/blog/2021/01/12/making-clouds-rain-rce-in-office-365.html)
 * [Backdooring Azure applications](https://www.inversecos.com/2021/10/how-to-backdoor-azure-applications-and.html)
@@ -198,7 +191,6 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 * [azucar](https://github.com/nccgroup/azucar) - Security auditing tool for Azure environments.
 * [AzureADAssessment](https://github.com/AzureAD/AzureADAssessment) - Azure AD tenant assessment tooling.
 * [AzureHunter](https://github.com/darkquasar/AzureHunter) - Azure and O365 threat hunting playbooks.
-  * [AzureHunter documentation](https://azurehunter.readthedocs.io/)
 * [Sparrow](https://github.com/cisagov/Sparrow) - CISA cloud forensics tool for M365/Azure account and application compromise.
 * [Hawk](https://github.com/T0pCyber/hawk) - PowerShell collection tool for O365 intrusion investigation.
   * [Cloud Forensicator](https://cloudforensicator.com/)

@@ -55,7 +55,6 @@ Key sizing values:
 If sampling is not possible, third-party estimates can help with early planning, but they should not replace measurement.
 
 * [SANS: Benchmarking SIEM](https://apps.es.vt.edu/confluence/download/attachments/460849213/sans%20siem%20benchmarking.pdf?api=v2)
-* [SolarWinds: Estimating Log Generation](https://content.solarwinds.com/creative/pdf/Whitepapers/estimating_log_generation_white_paper.pdf)
 
 ## Types of Log Storage
 

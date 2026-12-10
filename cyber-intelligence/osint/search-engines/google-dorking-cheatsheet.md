@@ -13,7 +13,6 @@ Google Dorking (also known as Google Hacking) is a technique that uses advanced 
 * Bug Bounty Dorks
   * [https://github.com/sushiwushi/bug-bounty-dorks](https://github.com/sushiwushi/bug-bounty-dorks)
   * [https://github.com/hackingbharat/bug-bounty-dorks-archive/blob/main/bbdorks](https://github.com/hackingbharat/bug-bounty-dorks-archive/blob/main/bbdorks)
-  * [https://github.com/Vinod-1122/bug-bounty-dorks/blob/main/Dorks.txt](https://github.com/Vinod-1122/bug-bounty-dorks/blob/main/Dorks.txt)
 * CMS and SQL injection dork collections are useful for web application testing. Keep exploitation context in the web application and offensive testing sections.
 
 {% content-ref url="../../../web-app-hacking/" %}

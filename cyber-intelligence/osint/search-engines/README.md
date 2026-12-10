@@ -97,7 +97,6 @@ Web pages frequently become unavailable due to deletion, site restructuring, or 
 <summary>Privacy-Focused Search Engines</summary>
 
 * [Swisscows](https://swisscows.com/) - Privacy-centric search engine that does not track, store, or profile users. All searches are encrypted and no data is logged
-* [Gigablast](https://www.gigablast.com/) - Open-source private search engine. Note: Service availability can be intermittent
 * [Startpage](https://www.startpage.com) - Privacy-focused search engine that delivers Google search results without tracking or storing user information. Based in the Netherlands with strong privacy protections
 * [DuckDuckGo](https://duckduckgo.com/) - Privacy-focused search engine that doesn't track users or personalize search results
 
@@ -125,7 +124,6 @@ Additional specialized search engines and utilities for comprehensive OSINT rese
 **International Search Engines**
   * Russia - [Yandex](https://yandex.com/) - Leading Russian search engine, essential for research targeting Russian-language content
   * China - [Baidu](https://www.baidu.com) - Dominant Chinese search engine, necessary for accessing content within China's internet ecosystem
-  * Japan - [Goo](https://www.goo.ne.jp/) - Popular Japanese search engine and web portal
   * Korea - [Daum](https://www.daum.net/) - Major South Korean search engine and web portal
   * Iran - [Parseek](https://www.parseek.com/) - Persian-language news aggregator and content portal (primarily aggregates news rather than providing web search)
   * Additional resources - [OH SHINT! Search Engine List](https://ohshint.gitbook.io/oh-shint-its-a-blog/osint-web-resources/search-engines) - Extensive compilation of international and specialized search engines

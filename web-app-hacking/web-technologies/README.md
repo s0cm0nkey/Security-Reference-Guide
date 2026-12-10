@@ -34,19 +34,16 @@ This page tracks security notes and tools for common web platforms, frameworks, 
 * [https://cheatsheetseries.owasp.org/cheatsheets/REST\_Security\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/REST\_Security\_Cheat\_Sheet.html)
 * [https://pentestbook.six2dez.com/enumeration/webservices/apis](https://pentestbook.six2dez.com/enumeration/webservices/apis)
 * [https://github.com/0xCGonzalo/Golden-Guide-for-Pentesting/tree/master/API%20Security](https://github.com/0xCGonzalo/Golden-Guide-for-Pentesting/tree/master/API%20Security)
-* [https://cheatsheet.haax.fr/web-pentest/attacking\_apis/](https://cheatsheet.haax.fr/web-pentest/attacking\_apis/)
 * [https://infosecwriteups.com/31-tips-api-security-pentesting-480b5998b765?gi=4d455b3b778f](https://infosecwriteups.com/31-tips-api-security-pentesting-480b5998b765?gi=4d455b3b778f)
 * [https://github.com/dxa4481/AttackingAndDefendingTheGCPMetadataAPI/blob/master/README.md](https://github.com/dxa4481/AttackingAndDefendingTheGCPMetadataAPI/blob/master/README.md)
 * [https://github.com/streaak/keyhacks](https://github.com/streaak/keyhacks)
 * [https://gist.github.com/yassineaboukir/8e12adefbd505ef704674ad6ad48743d](https://gist.github.com/yassineaboukir/8e12adefbd505ef704674ad6ad48743d) - API Endpoint wordlist
 * [imperva/automatic-api-attack-tool](https://github.com/imperva/automatic-api-attack-tool) - Imperva's customizable API attack tool takes an API specification as an input, generates and runs attacks that are based on it as an output.
 * [Astra](https://github.com/flipkart-incubator/Astra) - Automated Security Testing For REST API's
-* [OWASP API check](https://owasp.org/www-project-apicheck/#div-tools) - APICheck is an environment for integrating existing HTTP APIs tools and create execution chains easily.
 * [VX-API](https://github.com/vxunderground/VX-API) - Windows API tricks and malware-oriented API notes. This is not a web API resource; keep here only as a pointer for API terminology overlap.
 * [malapi.io](https://malapi.io/) - Windows API reference for malware behavior. Better fit for malware/reverse engineering workflows.
 * [crAPI](https://github.com/OWASP/crAPI) - **c**ompletely **r**idiculous **API** (crAPI) will help you to understand the ten most critical API security risks. crAPI is vulnerable by design, but you'll be able to safely run it to educate/train yourself.
 * [https://github.com/Net-hunter121/API-Wordlist](https://github.com/Net-hunter121/API-Wordlist) - A wordlist of API names used for fuzzing web application APIs.
-* [https://github.com/metlo-labs/metlo](https://github.com/metlo-labs/metlo) - Metlo is an open-source API security platform
 * _Hacking: The next generation - Application Protocol Handlers, pg. 96_
 
 _For training on APIs and API hacking, please see_ [_https://github.com/jassics/security-study-plan/blob/main/api-security-study-plan.md_](https://github.com/jassics/security-study-plan/blob/main/api-security-study-plan.md)_._
@@ -311,7 +308,6 @@ Microsoft 365 username enumeration, spraying, and mailbox search tooling is main
 * [MailSniper](https://github.com/dafthack/MailSniper) - MailSniper is a penetration testing tool for searching through email in a Microsoft Exchange environment for specific terms (passwords, insider intel, network architecture information, etc.). It can be used as a non-administrative user to search their own email, or by an administrator to search the mailboxes of every user in a domain.
 * [byt3bl33d3r/SprayingToolkit](https://github.com/byt3bl33d3r/SprayingToolkit) - Scripts to make password spraying attacks against Lync/S4B, OWA & O365 a lot quicker, less painful and more efficient
 * [o365enum](https://github.com/gremwell/o365enum) - Enumerate valid usernames from Office 365 using ActiveSync, Autodiscover v1, or office.com login page.
-* [o365-attack-toolkit](https://github.com/mdsecactivebreach/o365-attack-toolkit) - o365-attack-toolkit allows operators to perform oauth phishing attacks.
 * [http://www.blackhillsinfosec.com/?p=4694](http://www.blackhillsinfosec.com/?p=4694) - UserName Recon/Password Spraying
 * [http://www.blackhillsinfosec.com/?p=5089](http://www.blackhillsinfosec.com/?p=5089) - Password Spraying MFA/2FA
 * [http://www.blackhillsinfosec.com/?p=5330](http://www.blackhillsinfosec.com/?p=5330) - Password Spraying/GlobalAddressList
@@ -334,7 +330,6 @@ Microsoft 365 username enumeration, spraying, and mailbox search tooling is main
 
 <summary>Redis</summary>
 
-* [https://cheatsheet.haax.fr/web-pentest/injections/server-side-injections/ssrf/#redis-exploitation](https://cheatsheet.haax.fr/web-pentest/injections/server-side-injections/ssrf/#redis-exploitation)
 
 
 
@@ -426,7 +421,6 @@ Microsoft 365 username enumeration, spraying, and mailbox search tooling is main
 * XMLRPC Attacks
   * [https://blog.nem.ec/2020/01/22/discover-cloudflare-wordpress-ip/](https://blog.nem.ec/2020/01/22/discover-cloudflare-wordpress-ip/)
   * [https://pentestbook.six2dez.com/enumeration/webservices/wordpress](https://pentestbook.six2dez.com/enumeration/webservices/wordpress)
-  * [https://nitesculucian.github.io/2019/07/01/exploiting-the-xmlrpc-php-on-all-wordpress-versions/](https://nitesculucian.github.io/2019/07/01/exploiting-the-xmlrpc-php-on-all-wordpress-versions/)
 * [https://kathan19.gitbook.io/howtohunt/cms/wordpress](https://kathan19.gitbook.io/howtohunt/cms/wordpress)
 * [WordPress Pentest Lab Setup in Multiple Ways](https://www.hackingarticles.in/wordpress-pentest-lab-setup-in-multiple-ways/)
 * [Multiple Ways to Crack WordPress login](https://www.hackingarticles.in/multiple-ways-to-crack-wordpress-login/)
@@ -515,8 +509,6 @@ Host: target.com
 </param></params>
 </methodCall>
 ```
-
-Source: [https://github.com/daffainfo/AllAboutBugBounty/blob/master/CMS/WordPress.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/CMS/WordPress.md)
 
 </details>
 

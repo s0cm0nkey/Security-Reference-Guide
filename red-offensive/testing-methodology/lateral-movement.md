@@ -52,7 +52,6 @@ The process involves recieving network traffic on one port, and redirecting it o
   * invoke\_sshcommand - executes a command on a remote host via SSH
   * Invoke\_wmi\_debugger - uses WMI to set the debugger for a target binary on a remote hosts to be cmd.exe or a stager
   * new\_gpo\_immediate\_task - Builds and immediate schtask to push through a specified GPO. mist have access to modify GPOs
-    * [http://harmj0y.net/blog/empire/empire-1-5](http://harmj0y.net/blog/empire/empire-1-5)
   * _PTFM: Empire Admin Tools - pg. 52_
 {% endtab %}
 
@@ -156,7 +155,6 @@ Plink.exe&#x20;
   * \# pth-winexe -U offsec%aad3b435b51404eeaad3b435b51404ee:2892d26cdf84d7a70e2eb3b9f05c425e //10.11.0.22 cmd
 * [Performing Pass-the-hash Attacks With Mimikatz](https://blog.stealthbits.com/passing-the-hash-with-mimikatz)
 * [How to Pass-the-Hash with Mimikatz](https://blog.cobaltstrike.com/2015/05/21/how-to-pass-the-hash-with-mimikatz/)
-* [Pass-the-Hash Is Dead: Long Live LocalAccountTokenFilterPolicy](https://www.harmj0y.net/blog/redteaming/pass-the-hash-is-dead-long-live-localaccounttokenfilterpolicy/)
 * _PTFM: Metasploit/Empire Pass-the-hash - pg. 52_
 {% endtab %}
 
@@ -195,7 +193,6 @@ rinetd&#x20;
 {% endtab %}
 
 {% tab title="WSUS" %}
-* [Remote Weaponization of WSUS MITM](https://www.sixdub.net/?p=623)
 * [WSUSpendu](https://www.blackhat.com/docs/us-17/wednesday/us-17-Coltel-WSUSpendu-Use-WSUS-To-Hang-Its-Clients-wp.pdf)
 * [Leveraging WSUS – Part One](https://ijustwannared.team/2018/10/15/leveraging-wsus-part-one/)
 {% endtab %}

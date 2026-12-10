@@ -36,7 +36,6 @@ description: Where can we go, once we are in?
 * [https://adsecurity.org/?p=3377](https://adsecurity.org/?p=3377)
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/understanding\_active\_directory/domain\_controller/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/understanding\_active\_directory/domain\_controller/)
 * [Attacking Read-Only Domain Controllers (RODCs) to Own Active Directory](https://adsecurity.org/?p=3592)
-* [https://www.secureauth.com/blog/the-kerberos-key-list-attack-the-return-of-the-read-only-domain-controllers/](https://www.secureauth.com/blog/the-kerberos-key-list-attack-the-return-of-the-read-only-domain-controllers/)
 
 </details>
 
@@ -46,7 +45,6 @@ description: Where can we go, once we are in?
 
 [https://docs.microsoft.com/en-us/windows/security/identity-protection/access-control/active-directory-security-groups](https://docs.microsoft.com/en-us/windows/security/identity-protection/access-control/active-directory-security-groups)
 
-* [https://www.harmj0y.net/blog/activedirectory/a-pentesters-guide-to-group-scoping/](https://www.harmj0y.net/blog/activedirectory/a-pentesters-guide-to-group-scoping/)
 
 </details>
 
@@ -212,7 +210,6 @@ __
     * Password: newpassword
     * Upload data - all the created csv files
   * Neo4j allows for raw queries through its own language called Cypher
-    * [https://blog.cptjesus/posts/introtocypher](https://blog.cptjesus/posts/introtocypher)
     * [https://porterhau5.com/blog/extending-bloodhound-track-and-visualize-your-compromise](https://porterhau5.com/blog/extending-bloodhound-track-and-visualize-your-compromise)
     * [https://github.com/porterhau5/BloodHound-Owned/blob/master/customqueries.json](https://github.com/porterhau5/BloodHound-Owned/blob/master/customqueries.json)
   * When using the ACL method, bloodhound will gather all permissions for users/objects
@@ -266,11 +263,8 @@ __
 
 {% tab title="Data Mining" %}
 * [A Data Hunting Overview](https://thevivi.net/2018/05/23/a-data-hunting-overview/)
-* [Push it, Push it Real Good](https://www.harmj0y.net/blog/redteaming/push-it-push-it-real-good/)
 * [Finding Sensitive Data on Domain SQL Servers using PowerUpSQL](https://blog.netspi.com/finding-sensitive-data-domain-sql-servers-using-powerupsql/)
 * [Sensitive Data Discovery in Email with MailSniper](https://www.youtube.com/watch?v=ZIOw\_xfqkKM)
-* [Remotely Searching for Sensitive Files](https://www.fortynorthsecurity.com/remotely-search/)
-* [I Hunt Sysadmins - harmj0](http://www.harmj0y.net/blog/penetesting/i-hunt-sysadmins/)y
 {% endtab %}
 
 {% tab title="User Hunting" %}
@@ -281,22 +275,16 @@ __
 * [Derivative Local Admin](https://medium.com/@sixdub/derivative-local-admin-cdd09445aac8)
 * [Automated Derivative Administrator Search](https://wald0.com/?p=14)
 * [Dumping Active Directory Domain Info – with PowerUpSQL!](https://blog.netspi.com/dumping-active-directory-domain-info-with-powerupsql/)
-* [Local Group Enumeration](https://www.harmj0y.net/blog/redteaming/local-group-enumeration/)
 * [Situational Awareness](https://pentestlab.blog/2018/05/28/situational-awareness/)
-* [Commands for Domain Network Compromise](https://www.javelin-networks.com/static/5fcc6e84.pdf)
-* [A Pentester’s Guide to Group Scopin](https://www.harmj0y.net/blog/activedirectory/a-pentesters-guide-to-group-scoping/)
 {% endtab %}
 
 {% tab title="LAPS" %}
 * [Microsoft LAPS Security & Active Directory LAPS Configuration Recon](https://adsecurity.org/?p=3164)
-* [Running LAPS with PowerView](https://www.harmj0y.net/blog/powershell/running-laps-with-powerview/)
-* [RastaMouse LAPS Part 1 & 2](https://rastamouse.me/tags/laps/)
 {% endtab %}
 
 {% tab title="ADFS" %}
 * [118 Attacking ADFS Endpoints with PowerShell Karl Fosaaen](https://www.youtube.com/watch?v=oTyLdAUjw30)
 * [Using PowerShell to Identify Federated Domains](https://blog.netspi.com/using-powershell-identify-federated-domains/)
-* [LyncSniper: A tool for penetration testing Skype for Business and Lync deployments](https://github.com/mdsecresearch/LyncSniper)
 * [Troopers 19 - I am AD FS and So Can You](https://www.slideshare.net/DouglasBienstock/troopers-19-i-am-ad-fs-and-so-can-you)
 {% endtab %}
 {% endtabs %}
@@ -315,7 +303,6 @@ __
 
 * [CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) - CrackMapExec (a.k.a CME) is a post-exploitation tool that helps automate assessing the security of _large_ Active Directory networks. Built with stealth in mind, CME follows the concept of "Living off the Land": abusing built-in Active Directory features/protocols to achieve it's functionality and allowing it to evade most endpoint protection/IDS/IPS solutions.
   * [Home · byt3bl33d3r/CrackMapExec Wiki · GitHub](https://github.com/byt3bl33d3r/CrackMapExec/wiki)&#x20;
-  * [Introduction - CrackMapExec \~ CME WIKI](https://mpgn.gitbook.io/crackmapexec/)
 * [Rubeus](https://github.com/GhostPack/Rubeus) - Rubeus is a C# toolset for raw Kerberos interaction and abuses.
   * [Rubeus-GUI](https://github.com/VbScrub/Rubeus-GUI) - GUI alternative to the Rubeus command line tool, for all your Kerberos exploit requirements
 * [orpheus](https://github.com/trustedsec/orpheus) - Bypassing Kerberoast Detections with Modified KDC Options and Encryption Types
@@ -348,7 +335,6 @@ Impacket scripts
 * [https://github.com/nidem/kerberoast](https://github.com/nidem/kerberoast)
 * [https://www.pentestpartners.com/security-blog/how-to-kerberoast-like-a-boss/](https://www.pentestpartners.com/security-blog/how-to-kerberoast-like-a-boss/)
 * [https://cobalt.io/blog/kerberoast-attack-techniques](https://cobalt.io/blog/kerberoast-attack-techniques)
-* [Kerberoasting Without Mimikatz](https://www.harmj0y.net/blog/powershell/kerberoasting-without-mimikatz/)
 * [Cracking Kerberos TGS Tickets Using Kerberoast – Exploiting Kerberos to Compromise the Active Directory Domain](https://adsecurity.org/?p=2293)
 * [Extracting Service Account Passwords With Kerberoasting](https://blog.stealthbits.com/extracting-service-account-passwords-with-kerberoasting/)
 * [Cracking Service Account Passwords with Kerberoasting](https://www.cyberark.com/blog/cracking-service-account-passwords-kerberoasting/)
@@ -426,7 +412,6 @@ Kerberoasting
 Privilege Attribute Certificate vulnerability
 
 * With basic information on a domain user you can move to a domain admin by editing the PAC
-  * \#git clone [https://github.com/bidord/pykek](https://github.com/bidord/pykek) /opt/pykek
   * \# apt-get install krb5-user
   * \# apt-get install rdate
   * \# rdate -n \[domain]
@@ -481,14 +466,9 @@ Overpass the Hash
 
 <summary>Abusing Constrained Delegation</summary>
 
-* [Another Word on Delegation](https://www.harmj0y.net/blog/redteaming/another-word-on-delegation/)
-* [From Kekeo to Rubeus](https://www.harmj0y.net/blog/redteaming/from-kekeo-to-rubeus/)
-* [Kerberos Delegation, Spns And More...](https://www.secureauth.com/blog/kerberos-delegation-spns-and-more)
 * [https://shenaniganslabs.io/2019/01/28/Wagging-the-Dog.html](https://shenaniganslabs.io/2019/01/28/Wagging-the-Dog.html)
-* [https://www.harmj0y.net/blog/activedirectory/s4u2pwnage/](https://www.harmj0y.net/blog/activedirectory/s4u2pwnage/)
 * [Kerberos Resource-based Constrained Delegation: Computer Object Take Over](https://ired.team/offensive-security-experiments/active-directory-kerberos-abuse/resource-based-constrained-delegation-ad-computer-object-take-over-and-privilged-code-execution)
 * [Resource Based Constrained Delegation](https://blog.stealthbits.com/resource-based-constrained-delegation-abuse/)
-* [A Case Study in Wagging the Dog: Computer Takeover](http://www.harmj0y.net/blog/activedirectory/a-case-study-in-wagging-the-dog-computer-takeover/)
 * [BloodHound 2.1's New Computer Takeover Attack](https://www.youtube.com/watch?v=RUbADHcBLKg)
 * [No Shells Required - a Walkthrough on Using Impacket and Kerberos to Delegate Your Way to DA](http://blog.redxorblue.com/2019/12/no-shells-required-using-impacket-to.html)
 * [Constructing Kerberos Attacks with Delegation Primitives](https://shenaniganslabs.io/media/Constructing%20Kerberos%20Attacks%20with%20Delegation%20Primitives.pdf)
@@ -504,7 +484,6 @@ Overpass the Hash
 * [Unconstrained Delegation Permissions](https://blog.stealthbits.com/unconstrained-delegation-permissions/)
 * [Trust? Years to earn, seconds to break](https://labs.mwrinfosecurity.com/blog/trust-years-to-earn-seconds-to-break/)
 * [Hunting in Active Directory: Unconstrained Delegation & Forests Trusts](https://posts.specterops.io/hunting-in-active-directory-unconstrained-delegation-forests-trusts-71f2b33688e1)
-* [Exploiting Unconstrained Delegation](https://www.riccardoancarani.it/exploiting-unconstrained-delegation/)
 * [https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/](https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/)
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/abusing\_unconstrained\_delegation/)
 
@@ -516,12 +495,9 @@ Overpass the Hash
 
 <summary>Attacking Domain Trusts</summary>
 
-* [A Guide to Attacking Domain Trusts](http://www.harmj0y.net/blog/redteaming/a-guide-to-attacking-domain-trusts/)
 * [It's All About Trust – Forging Kerberos Trust Tickets to Spoof Access across Active Directory Trusts](https://adsecurity.org/?p=1588)
 * [Active Directory forest trusts part 1 - How does SID filtering work?](https://dirkjanm.io/active-directory-forest-trusts-part-one-how-does-sid-filtering-work)
-* [The Forest Is Under Control. Taking over the entire Active Directory forest](https://hackmag.com/security/ad-forest/)
 * [Not A Security Boundary: Breaking Forest Trusts](https://posts.specterops.io/not-a-security-boundary-breaking-forest-trusts-cd125829518d)
-* [The Trustpocalypse](http://www.harmj0y.net/blog/redteaming/the-trustpocalypse/)
 * [Pentesting Active Directory Forests](https://www.dropbox.com/s/ilzjtlo0vbyu1u0/Carlos%20Garcia%20-%20Rooted2019%20-%20Pentesting%20Active%20Directory%20Forests%20public.pdf?dl=0)
 * [Security Considerations for Active Directory (AD) Trusts](https://adsecurity.org/?p=282)
 * [Kerberos Golden Tickets are Now More Golden](https://adsecurity.org/?p=1640)
@@ -547,7 +523,6 @@ Overpass the Hash
 
 ### Writeable Executables in Shares
 
-* [https://www.harmj0y.net/blog/redteaming/targeted-trojanation/](https://www.harmj0y.net/blog/redteaming/targeted-trojanation/)
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/check\_for\_writable\_executables\_on\_shares/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/check\_for\_writable\_executables\_on\_shares/)
 
 ### DNSAdmins
@@ -566,11 +541,7 @@ Overpass the Hash
 
 {% tabs %}
 {% tab title="GPO" %}
-* [https://www.harmj0y.net/blog/redteaming/abusing-gpo-permissions/](https://www.harmj0y.net/blog/redteaming/abusing-gpo-permissions/)
 * [A Redteamer's Guide to GPO's and OU's](https://wald0.com/?p=179)
-* [File templates for GPO Abuse](https://github.com/rasta-mouse/GPO-Abuse)
-* [GPO Abuse - Part 1](https://rastamouse.me/blog/gpo-abuse-pt1/)
-* [GPO Abuse - Part 2](https://rastamouse.me/blog/gpo-abuse-pt2/)
 * [SharpGPOAbuse](https://github.com/mwrlabs/SharpGPOAbuse)
 * [Grouper](https://github.com/l0ss/Grouper) - A PowerShell script for helping to find vulnerable settings in AD Group Policy.
 * [https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/check\_for\_misconfigured\_gpo/](https://xapax.github.io/security/#attacking\_active\_directory\_domain/active\_directory\_privilege\_escalation/check\_for\_misconfigured\_gpo/)
@@ -597,7 +568,6 @@ Overpass the Hash
 {% tab title="LAPS" %}
 * [Exploiting Weak Active Directory Permissions With Powersploit](https://blog.stealthbits.com/exploiting-weak-active-directory-permissions-with-powersploit/)
 * [Escalating privileges with ACLs in Active Directory](https://blog.fox-it.com/2018/04/26/escalating-privileges-with-acls-in-active-directory/)
-* [Abusing Active Directory Permissions with PowerView](http://www.harmj0y.net/blog/redteaming/abusing-active-directory-permissions-with-powerview/)
 * [BloodHound 1.3 – The ACL Attack Path Update](https://wald0.com/?p=112)
 * [Scanning for Active Directory Privileges & Privileged Accounts](https://adsecurity.org/?p=3658)
 * [Active Directory Access Control List – Attacks and Defense](https://techcommunity.microsoft.com/t5/Enterprise-Mobility-Security/Active-Directory-Access-Control-List-8211-Attacks-and-Defense/ba-p/250315)
@@ -618,7 +588,6 @@ Overpass the Hash
 
 * [Privilege Escalation With DCShadow](https://blog.stealthbits.com/privilege-escalation-with-dcshadow/)
 * [DCShadow](https://pentestlab.blog/2018/04/16/dcshadow/)
-* [DCShadow explained: A technical deep dive into the latest AD attack technique](https://blog.alsid.eu/dcshadow-explained-4510f52fc19d)
 * [DCShadow - Silently turn off Active Directory Auditing](http://www.labofapenetrationtester.com/2018/05/dcshadow-sacl.html)
 * [DCShadow - Minimal permissions, Active Directory Deception, Shadowception and more](http://www.labofapenetrationtester.com/2018/04/dcshadow.html)
 * [AD-003 - DCShadow](https://pentestlab.blog/2018/04/16/dcshadow/)
@@ -639,7 +608,6 @@ Overpass the Hash
 
 * [https://github.com/topotam/PetitPotam/](https://github.com/topotam/PetitPotam/)
 * [https://threatpost.com/microsoft-petitpotam-poc/168163/](https://threatpost.com/microsoft-petitpotam-poc/168163/)
-* [https://blog.truesec.com/2021/08/05/from-stranger-to-da-using-petitpotam-to-ntlm-relay-to-active-directory/](https://blog.truesec.com/2021/08/05/from-stranger-to-da-using-petitpotam-to-ntlm-relay-to-active-directory/)
 
 ### Bronze Bit
 
@@ -659,7 +627,6 @@ Overpass the Hash
 
 * [MS14-068: Vulnerability in (Active Directory) Kerberos Could Allow Elevation of Privilege](https://adsecurity.org/?p=525)
 * [Digging into MS14-068, Exploitation and Defence](https://labs.mwrinfosecurity.com/blog/digging-into-ms14-068-exploitation-and-defence/)
-* [From MS14-068 to Full Compromise – Step by Step](https://www.trustedsec.com/2014/12/ms14-068-full-compromise-step-step/)
 
 </details>
 
@@ -676,7 +643,6 @@ Overpass the Hash
 
 ### Red Forest
 
-* [Attack and defend Microsoft Enhanced Security Administrative](https://download.ernw-insight.de/troopers/tr18/slides/TR18\_AD\_Attack-and-Defend-Microsoft-Enhanced-Security.pdf)
 
 ### Exchange
 

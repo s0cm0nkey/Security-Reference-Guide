@@ -27,9 +27,7 @@ Indicators also decay. IP addresses, domains, and infrastructure relationships c
 ## Daily Checkers and Roundups
 
 * [Feedly](https://feedly.com/) - RSS reader with cybersecurity collections.
-* [Hackerpom Intel Feed Tool](https://www.hackerpom.com/feed) - Aggregates security news, tweets, and Reddit sources.
 * [Bad Sector Labs](https://blog.badsectorlabs.com/)
-* [Security Soup](https://security-soup.net/tag/news/)
 * [The Hacker News](https://thehackernews.com/)
 * [BleepingComputer Security](https://www.bleepingcomputer.com/news/security/)
 * [Dark Reading](https://www.darkreading.com/)
@@ -79,7 +77,6 @@ Threat Dragon is a threat modeling tool rather than a CTI feed platform, so it b
 * [CISA Cybersecurity Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 * [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 * [CISA Vulnerability Bulletins](https://www.cisa.gov/news-events/bulletins)
-* [CISA Analysis Reports](https://www.cisa.gov/news-events/analysis-reports)
 * [CISA AIS](https://www.cisa.gov/topics/cyber-threats-and-advisories/information-sharing/automated-indicator-sharing-ais) - Automated Indicator Sharing. Treat as a historical or transition-sensitive source and verify the current program status before building new dependencies on it.
 * [IC3](https://www.ic3.gov/) - FBI Internet Crime Complaint Center.
 * [National Council of ISACs](https://www.nationalisacs.org/member-isacs-3) - Find sector-specific ISACs.
@@ -96,7 +93,7 @@ Premium intelligence providers:
 
 * [CrowdStrike Falcon Intelligence](https://www.crowdstrike.com/endpoint-security-products/falcon-x-threat-intelligence/)
 * [Spamhaus Data Query Service](https://www.spamhaus.com/product/data-query-service/)
-* [Intel 471](https://intel471.com/products/threat-intelligence/)
+* [Intel 471](https://www.intel471.com/platform/cyber-threat-intelligence)
 * [Intelligence X](https://intelx.io/) - Search engine and archival intelligence platform.
 * [Team Cymru](https://team-cymru.com/)
 * [CINS Score](https://cinsscore.com/#cins-ati)
@@ -164,7 +161,6 @@ Threat research groups:
 * [ClearSky Blog](https://www.clearskysec.com/blog/)
 * [Check Point Research](https://research.checkpoint.com/)
 * [Cisco Talos](https://blogs.cisco.com/security/talos)
-* [FortiGuard Labs](https://www.fortiguard.com/resources/threat-brief)
 * [Unit 42](https://unit42.paloaltonetworks.com/)
 * [Trend Micro Research](https://www.trendmicro.com/en_us/research.html)
 * [CrowdStrike Intelligence Blog](https://www.crowdstrike.com/blog/category/threat-intel-research/)
@@ -180,7 +176,6 @@ Corporate security blogs:
 * [Proofpoint Blog](https://www.proofpoint.com/us/blog)
 * [Zscaler Research](https://www.zscaler.com/blogs/security-research)
 * [Secureworks Blog](https://www.secureworks.com/blog)
-* [Searchlight Cyber](https://www.searchlight-cyber.com/research-and-insights/)
 * [Recorded Future Blog](https://www.recordedfuture.com/blog/)
 * [Imperva Blog](https://www.imperva.com/blog/)
 * [Tenable Blog](https://www.tenable.com/blog)
@@ -200,8 +195,6 @@ Corporate security blogs:
 * [ReversingLabs Blog](https://blog.reversinglabs.com/blog)
 * [Rapid7 Research](https://blog.rapid7.com/tag/research/)
 * [SecurityTrails Blog](https://securitytrails.com/blog)
-* [Advanced Intelligence Blog](https://www.advanced-intel.com/blog)
-* [Scythe Threat Thursday](https://www.scythe.io/threatthursday)
 * [Trellix Blog](https://www.trellix.com/blogs/)
 * [Huntress Blog](https://www.huntress.com/blog)
 * [Red Canary Blog](https://redcanary.com/blog/)
@@ -224,13 +217,11 @@ Offensive methodology blogs such as Hakluke, PentesterLab-style content, and Nul
 Podcasts and webcasts:
 
 * [Darknet Diaries](https://darknetdiaries.com/)
-* [Privacy, Security, and OSINT Show](https://inteltechniques.com/podcast.html)
 * [CyberWire Podcasts](https://www.thecyberwire.com/podcasts/)
 * [Proofpoint Podcasts](https://www.proofpoint.com/us/resources/podcast)
 * [Social-Engineer Podcast](https://www.social-engineer.org/category/podcast/)
 * [Beers with Talos](https://blog.talosintelligence.com/)
 * [Malicious Life](https://malicious.life/)
-* [GIAC Podcasts](https://www.giac.org/podcasts)
 * [Security Weekly](https://securityweekly.com/)
 * [Black Hills Webcasts](https://www.blackhillsinfosec.com/blog/webcasts/)
 

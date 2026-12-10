@@ -204,7 +204,6 @@ $ git clone https://github.com/scipag/vulscan.git
 $ nmap -sS -sV --script=/usr/share/nmap/scripts/vulnscan/vulscan.nse $ip
 ```
 
-* [https://hakin9.org/vulscan-advanced-vulnerability-scanning-with-nmap-nse/](https://hakin9.org/vulscan-advanced-vulnerability-scanning-with-nmap-nse/)
 * [https://www.computec.ch/projekte/vulscan/](https://www.computec.ch/projekte/vulscan/)
 
 

@@ -39,9 +39,8 @@ There are different types of tools that can be used for this. While generalized 
 
 * [Introduction - The Official Radare2 Book](https://book.rada.re/)
 * [https://r2wiki.readthedocs.io/en/latest/](https://r2wiki.readthedocs.io/en/latest/)
-* [https://radare.gitbooks.io/radare2book/content/refcard/intro.html](https://radare.gitbooks.io/radare2book/content/refcard/intro.html)
+* [The Official Radare2 Book reference card](https://book.rada.re/refcard/intro.html)
 * [https://www.megabeets.net/a-journey-into-radare-2-part-1/](https://www.megabeets.net/a-journey-into-radare-2-part-1/)
-* [https://artik.blue/reversing](https://artik.blue/reversing) - Reverse engineering with radare2 course.
 
 {% embed url="https://www.youtube.com/watch?v=8rLhX_v66O4" %}
 
@@ -57,7 +56,6 @@ There are different types of tools that can be used for this. While generalized 
 {% embed url="https://www.youtube.com/watch?v=d4Pgi5XML8E" %}
 
 * [IDA Pro](https://hex-rays.com/IDA-pro/) - IDA Pro is the industry standard disassembler and debugger, capable of creating execution maps to show binary instructions executed by the processor in a symbolic representation (assembly language).
-  * [ Awesome Lists Collection: IDA](https://github.com/xrkk/awesome-ida/blob/master/Readme\_en.md)
 * [x64dbg](https://x64dbg.com/) - An open-source x64/x32 debugger for Windows. It is a modern replacement for the classic OllyDbg and offers a comprehensive plugin system.
 * [OllyDbg](https://www.kali.org/tools/ollydbg/) - Classic 32-bit Windows assembler-level debugger. Largely historical, but still useful for understanding older reversing material.
 * [edb-debugger](https://www.kali.org/tools/edb-debugger/) - Cross-platform x86/x86-64 graphical debugger.

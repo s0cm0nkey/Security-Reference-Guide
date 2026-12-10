@@ -18,12 +18,10 @@ Shodan is often called the "Search Engine for the Internet of Everything" or "Ha
 Shodan "dorks" are specialized search queries designed to find specific types of devices, vulnerabilities, or configurations. These collections provide ready-to-use queries for security research and reconnaissance.
 
 * [Awesome Shodan Queries](https://github.com/jakejarvis/awesome-shodan-queries) - Curated collection of useful Shodan search queries
-* [Bug Bounty Shodan Dorks](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Recon/Shodan%20Dorks.md) - Queries focused on bug bounty reconnaissance
 * [Pentesting Bible - Shodan Queries](https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE/blob/master/1-part-100-article/google/Shodan%20Queries.txt) - Comprehensive pentesting query collection
 * [Shodan-Dorks by humblelad](https://github.com/humblelad/Shodan-Dorks) - General purpose Shodan dork repository
 * [ICS/IoT Shodan Dorks](https://github.com/AustrianEnergyCERT/ICS\_IoT\_Shodan\_Dorks) - Specialized queries for Industrial Control Systems and IoT devices
 * [Shodan Dorks by lothos612](https://github.com/lothos612/shodan) - Additional query collection
-* [IFLinfosec Shodan Dorks](https://github.com/IFLinfosec/shodan-dorks) - InfoSec-focused search queries
 * [Ultimate OSINT with Shodan](https://www.osintme.com/index.php/2021/01/16/ultimate-osint-with-shodan-100-great-shodan-queries/) - 100 practical Shodan queries for OSINT
 
 </details>
@@ -45,7 +43,7 @@ Asset search engines are powerful platforms that continuously scan the internet,
 
 * [IntelligenceX](https://intelx.io/) - Advanced search engine supporting specialized selectors including email addresses, domains, URLs, IPs, CIDRs, Bitcoin addresses, and IPFS hashes. Searches across darknet sources, document sharing platforms, WHOIS data, and public data breaches. Maintains historical archives similar to the Wayback Machine for tracking changes over time.
 * [Synapsint](https://synapsint.com/) - Unified OSINT research platform that aggregates data from multiple sources, allowing comprehensive searches across various indicators and data types.
-* [Natlas](https://natlas.io/) - Self-hostable network scanning platform designed for scaling and managing large-scale reconnaissance operations.
+* [Natlas](https://github.com/natlas/natlas) - Self-hostable network scanning platform designed for scaling and managing large-scale reconnaissance operations.
 * [Netlas.io](https://netlas.io/) - Internet asset discovery and monitoring platform for tracking online infrastructure and detecting changes in attack surface.
 * [Pulsedive](https://pulsedive.com/) - Threat intelligence platform that balances raw technical data with enriched context and community-driven insights. Excellent for both manual analysis and automated lookups.
 * [ThreatMiner](https://www.threatminer.org/) - Threat intelligence portal aggregating data from multiple sources into a single analyst interface. Featured in the [SANS FOR578 Cyber Threat Intelligence course](https://digital-forensics.sans.org/media/DFPS\_FOR578\_v1.5\_4-19.pdf) as a training tool.
@@ -53,7 +51,6 @@ Asset search engines are powerful platforms that continuously scan the internet,
 * [ShadowServer](https://www.shadowserver.org/what-we-do/) - Free threat intelligence service aggregating data from honeypots, malware collection systems, and internet-wide scanning infrastructure. Valuable for tracking botnet activity and vulnerable systems.
 * [Trend Micro Threat Encyclopedia](https://www.trendmicro.com/vinfo/us/threat-encyclopedia/) - Comprehensive intelligence repository covering malware families, vulnerabilities (CVEs), and threat actor profiles.
 * [ThreatView.io](https://threatview.io/) - Curated directory of threat intelligence feeds and resources organized by use case and data type.
-* [BinaryEdge](https://app.binaryedge.io/services/query) - Internet scanning platform specializing in discovering exposed services, databases, webcams, and Industrial Control Systems (ICS). Strong capabilities for identifying indicators of compromise.
 * [Censys](https://search.censys.io/) - Internet-wide asset discovery platform focused on certificate transparency, scanning data, and continuous monitoring. Excellent for attack surface management and alerting on infrastructure changes.
 * [LeakIX](https://leakix.net/) - Search engine focused on finding publicly exposed databases, API keys, configuration files, and misconfigurations. Provides real-time scanning data and leak detection across the internet.
 
@@ -98,5 +95,5 @@ These tools are no longer actively maintained or have shut down their services. 
 
 * **Spyse (spyse.com)** - Internet asset search engine acquired by SOCRadar in 2023. The original Spyse.com service was shut down and integrated into SOCRadar's commercial platform. Free public search capabilities are no longer available. Consider alternatives like FullHunt, Censys, or Netlas.io.
 * **Riddler.io** - Historical internet scanning data and DNS records search engine. Service shut down in 2022. Consider alternatives like Censys or SecurityTrails for historical DNS data.
-* **BestIcon (besticon.herokuapp.com)** - Web service for extracting favicon files. The Heroku-hosted public instance became unreliable after Heroku ended free tier hosting in 2022. The [open-source project](https://github.com/mat/besticon) can still be self-hosted.
+* **BestIcon** - Web service for extracting favicon files. The former Heroku-hosted instance is unavailable. The [open-source project](https://github.com/mat/besticon) can still be self-hosted.
 * **Guardicore Threat Intelligence** - Free public threat intelligence portal. Discontinued after Akamai's acquisition of Guardicore in 2021. The platform was integrated into Akamai's commercial offerings.

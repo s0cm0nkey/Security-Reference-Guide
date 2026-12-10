@@ -67,7 +67,6 @@ Examples:
 Useful resources:
 
 * [HASecuritySolutions CAMTableExport](https://github.com/HASecuritySolutions/Logstash/blob/master/scripts/CAMTableExport.ps1)
-* [Wireshark OUI manufacturer file](https://gitlab.com/wireshark/wireshark/raw/master/manuf)
 
 ## Software Monitoring
 

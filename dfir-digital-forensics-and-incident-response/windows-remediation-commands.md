@@ -18,11 +18,11 @@ auditpol /set /subcategory:"Process Creation" /success:enable /failure:enable
 
 ### Enable logging of non-Windows module loads via WDAC code integrity <a href="#enable-logging-of-non-windows-module-loads-via-wdac-code-integrity" id="enable-logging-of-non-windows-module-loads-via-wdac-code-integrity"></a>
 
-Note 1: Special thanks to [Matt Graeber](https://twitter.com/mattifestation/status/1366435525272481799) for this.
+Note 1: Special thanks to Matt Graeber for this.
 
 Note 2: This is based off of a [Windows Defender Application Control system integrity policy](https://gist.github.com/mgraeber-rc/7b9f4d497d75967afc58209df611508b) which has been converted on an enterprise system.
 
-On an enterprise system enable it by creating a module load audit policy: https://twitter.com/mattifestation/status/1366435525272481799
+On an enterprise system enable it by creating a module load audit policy:
 
 ```
 ConvertFrom-CIPolicy Non_Microsoft_UserMode_Load_Audit.xml C:\Windows\System32\CodeIntegrity\SIPolicy.p7b

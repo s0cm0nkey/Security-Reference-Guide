@@ -14,7 +14,6 @@ This page is for the fundamentals behind security work: networking, protocols, o
 * [The TCP/IP Guide](http://www.tcpipguide.com/free/t_toc.htm) - Free online version of the No Starch Press book.
 * [An Introduction to Computer Networks](http://intronetworks.cs.luc.edu) - Free networking textbook.
 * [Bits, Signals, and Packets](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/readings/) - MIT OpenCourseWare reading.
-* [Computer Networking: Principles, Protocols and Practice](http://cnp3book.info.ucl.ac.be/1st/html/index.html)
 * [Computer Networks: A Systems Approach](https://book.systemsapproach.org) - Larry Peterson and Bruce Davie.
 * [The System Design Primer](https://github.com/donnemartin/system-design-primer)
 * [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability)
@@ -24,7 +23,6 @@ This page is for the fundamentals behind security work: networking, protocols, o
 
 * [Understanding IP Addressing](http://pages.di.unipi.it/ricci/501302.pdf)
 * [IPv6 for IPv4 Experts](https://sites.google.com/site/yartikhiy/home/ipv6book)
-* [Introduction to HTTP](https://launchschool.com/books/http)
 * [How HTTPS Works](https://howhttps.works)
 * [HTTP Succinctly](https://www.syncfusion.com/resources/techportal/ebooks/http)
 * [HTTP/2 Explained](http://daniel.haxx.se/http2/)
@@ -62,8 +60,6 @@ Training platforms and labs are maintained in the Training section.
 * [Linux Journey](https://linuxjourney.com/) - Introductory Linux learning path.
 * [Linux Basics for Hackers](https://nostarch.com/linuxbasicsforhackers) - Offensive-security-focused Linux book.
 * [Cisco NDG Linux Unhatched](https://www.netacad.com/courses/os-it/ndg-linux-unhatched)
-* [Roppers Computing Fundamentals](https://www.roppers.org/courses/computing-fundamentals)
-* [Kali Linux Revealed](https://kali.training/downloads/Kali-Linux-Revealed-1st-edition.pdf)
 * _Operator Handbook: Linux_Defend - pg. 122_
 * _Operator Handbook: Linux_Ports - pg. 133_
 * _Operator Handbook: Linux_Structure - pg. 143_
@@ -126,7 +122,6 @@ macOS DFIR commands are maintained in DFIR.
 * [GeeksforGeeks](https://www.geeksforgeeks.org)
 * [A Short Introduction to Operating Systems](http://markburgess.org/os/os.pdf)
 * [Think OS](http://www.greenteapress.com/thinkos/index.html)
-* [Operating Systems and Middleware](https://gustavus.edu/mcs/max/os-book/)
 * [Operating Systems: Three Easy Pieces](http://pages.cs.wisc.edu/~remzi/OSTEP/)
 * [How to write a simple operating system in assembly language](http://mikeos.sourceforge.net/write-your-own-os.html)
 * [How to Make a Computer Operating System](https://github.com/SamyPesse/How-to-Make-a-Computer-Operating-System)

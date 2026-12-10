@@ -14,7 +14,7 @@ Use this page for Bash-specific quick references, security analyst command-line 
 * [pure-sh-bible](https://github.com/dylanaraps/pure-sh-bible) - Pure POSIX `sh` alternatives to common external processes.
 * [bash-guide](https://github.com/Idnan/bash-guide) - Bash learning guide.
 * [bash-handbook](https://github.com/denysdovhan/bash-handbook) - Beginner-friendly Bash handbook.
-* [The Bash Hackers Wiki](https://wiki.bash-hackers.org/start) - Detailed Bash documentation and examples.
+* [The Bash Hackers Wiki](https://github.com/rawiriblundell/wiki.bash-hackers.org/blob/main/start.md) - Detailed Bash documentation and examples.
 * _Operator Handbook: Linux_Commands - pg. 118_
 * _Penetration Testing: Programming - pg. 75_
 

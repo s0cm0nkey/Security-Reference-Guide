@@ -81,7 +81,6 @@ Use these references only for environments where you have explicit authorization
 
 ### Enumeration and Escapes
 
-* [Pentest Book - Docker and Kubernetes](https://pentestbook.six2dez.com/enumeration/cloud/docker-and-kubernetes)
 * [Understanding Docker container escapes](https://blog.trailofbits.com/2019/07/19/understanding-docker-container-escapes/)
 * [Escaping containers for fun](https://pwning.systems/posts/escaping-containers-for-fun/)
 * _PTFM: Container Breakout - pg. 145_
@@ -126,7 +125,6 @@ Use these references only for environments where you have explicit authorization
 * [red-kube](https://github.com/lightspin-tech/red-kube) - Red-team kubectl cheat sheet.
 * _Operator Handbook: KubeCTL - pg. 111_
 * [kubebox](https://github.com/astefanutti/kubebox) - Terminal and web console for Kubernetes.
-  * [kubebox overview](https://hakin9.org/kubebox-terminal-and-web-console-for-kubernetes/)
 * [Kubernetes the Hard Way](https://github.com/kelseyhightower/kubernetes-the-hard-way)
 * [Kubernetes the Easy Way](https://github.com/jamesward/kubernetes-the-easy-way)
 * [Hubble](https://github.com/cilium/hubble) - Kubernetes network, service, and security observability using eBPF.

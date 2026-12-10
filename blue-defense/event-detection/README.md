@@ -53,7 +53,6 @@ For network log collection and architecture, use Logging and Security Architectu
 
 ## Endpoint Detection
 
-* [OSSEC](https://www.ossec.net/about/) - A scalable, multi-platform, open-source host-based intrusion detection system.
 * [Wazuh](https://github.com/wazuh/wazuh) - OSSEC fork with Elastic integration, improved rules, an API, and a UI.
 * [Aurora](https://www.nextron-systems.com/aurora/) - Sigma-based endpoint detection agent from Nextron.
 * [osquery](https://osquery.io/) - Endpoint visibility tool that exposes operating system state through SQL.
@@ -138,7 +137,6 @@ Some resources are useful to detection teams but belong in other buckets:
 These tools were widely used or referenced in the past but are now unmaintained, archived, or superseded. They remain here for historical context.
 
 * [BlueSpawn](https://github.com/ION28/BLUESPAWN) - EDR and active defense tool. Inactive/dormant.
-* [Intrigue Core](https://github.com/intrigueio/intrigue-core) - Former attack surface discovery framework, archived after the Mandiant/Google Cloud acquisition.
 * [Revoke-Obfuscation](https://github.com/danielbohannon/Revoke-Obfuscation) - PowerShell obfuscation detection research tool.
 * [Flare](https://github.com/austin-taylor/flare) - Unmaintained network analysis tool for Elastic Stack.
 * [OpenUBA](https://github.com/GACWR/OpenUBA) - Unmaintained user and entity behavior analytics framework.

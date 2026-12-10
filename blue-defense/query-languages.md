@@ -74,7 +74,6 @@ Microsoft Defender XDR (formerly Microsoft 365 Defender) and Microsoft Sentinel 
 
 *   [**Official KQL Documentation**](https://docs.microsoft.com/en-us/azure/data-explorer/kusto/query/) - The primary reference for all operators and functions.
 *   [**Must Learn KQL**](https://github.com/rod-trent/MustLearnKQL) - A fantastic, community-driven learning series and book by Rod Trent.
-*   [**KQL Cheat Sheet**](https://github.com/marcusbakker/KQL-CheatSheet) - Quick reference for common queries.
 *   [**Azure Sentinel GitHub**](https://github.com/Azure/Azure-Sentinel) - Contains a massive library of detections and hunting queries.
 
 Example KQL structure:
@@ -104,7 +103,6 @@ For standard YARA rule writing, use the DFIR YARA page.
 
 [Osquery](https://osquery.io/) allows you to query your endpoints (Windows, macOS, Linux) as if they were a relational database. It abstracts operating system concepts (processes, kernel modules, open network connections, etc.) into SQL tables. Queries are written in standard SQLite syntax.
 
-*   [**Osquery Schema**](https://osquery.io/schema/) - Interactive documentation of all available tables and columns.
 *   [**Osquery Documentation**](https://osquery.readthedocs.io/)
 *   [**Generic SQL for Endpoint**](https://github.com/osquery/osquery/tree/master/packs) - See example query packs.
 
@@ -118,7 +116,6 @@ SELECT pid, name, path, cmdline FROM processes WHERE on_disk = 0;
 Graph databases like Neo4j are increasingly used in security for analyzing relationships, such as Attack Paths in Active Directory (used by [BloodHound](https://github.com/BloodHoundAD/BloodHound)). The standard language for this is **Cypher**.
 
 *   [**Neo4j Cypher Refcard**](https://neo4j.com/docs/cypher-refcard/current/) - A cheatsheet for syntax.
-*   [**BloodHound Cypher Cheatsheet**](https://github.com/CompassSecurity/BloodHound-Queries) - Security-specific queries.
 
 Example Cypher query (Shortest path to Domain Admin):
 ```cypher

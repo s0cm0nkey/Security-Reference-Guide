@@ -18,12 +18,12 @@ This section intentionally avoids most active scanning and exploitation tooling.
 
 ## OSINT Guides and Methodology
 
-* [IntelTechniques OSINT Book and Tools](https://inteltechniques.com/osintbook) - Michael Bazzell's OSINT resources and search tools.
+* [IntelTechniques OSINT Book and Tools](https://inteltechniques.com/book1) - Michael Bazzell's OSINT resources and search tools.
 * [OH SHINT](https://ohshint.gitbook.io/) - Detailed OSINT link collection.
 * [Security Sift: Passive Reconnaissance](http://www.securitysift.com/passive-reconnaissance/) - Passive recon workflow reference.
 * [Penetration Testing Execution Standard: Intelligence Gathering](http://www.pentest-standard.org/index.php/Intelligence_Gathering) - Reconnaissance process reference.
 * [OSINT Handbook 2020](https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf) - Tools and techniques by I-Intelligence.
-* [Randhome OSINT Guide](https://www.randhome.io/blog/2019/01/05/2019-osint-guide/) - OSINT workflow and tools.
+* [Randhome OSINT Guide](https://maynier.eu/blog/2019/01/05/2019-osint-guide/) - OSINT workflow and tools.
 * [NixIntel: Gap Analysis for OSINT](https://nixintel.info/osint/using-gap-analysis-to-keep-osint-investigations-on-track/) - Investigation methodology.
 * [Aware Online: Investigating a Website](https://twitter.com/aware_online/status/1308312883248467975)
 * [OSINT x UCCU Workshop](https://www.slideshare.net/miaoski/osint-x-uccu-workshop-on-open-source-intelligence)
@@ -39,9 +39,7 @@ Training, CTFs, TryHackMe rooms, and OSINT practice labs are kept in Training.
 ## OSINT Communities and Resources
 
 * [OSINTCurious](https://osintcurio.us/) - Community, videos, and resource lists.
-  * [OSINTCurious Resource List](https://docs.google.com/document/d/14li22wAG2Wh2Y0UhgBjbqEvZJCDsNZY8vpUAJ_jJ5X8/edit)
 * [OSINT Techniques](https://www.osinttechniques.com/) - Tool lists, videos, and OSINT blog.
-* [OSINTion](https://www.theosintion.com/) - Joe Grey's OSINT resources, courses, and consulting site.
 * [OSINT Dojo](https://www.osintdojo.com/) - Learning road map and OSINT challenges.
 * [Bellingcat OSINT How-Tos](https://www.bellingcat.com/category/resources/how-tos/)
   * [Bellingcat Tool Collection](https://docs.google.com/spreadsheets/d/18rtqh8EG2q1xBo2cLNyhIDuK9jrPGwYr9DI2UncoqJQ/edit#gid=930747607)
@@ -53,12 +51,9 @@ Training, CTFs, TryHackMe rooms, and OSINT practice labs are kept in Training.
 * [Benjamin Strick](https://benjaminstrick.com/blog/)
 * [BushidoToken](https://blog.bushidotoken.net/)
 * [Cyb Detective](https://threadreaderapp.com/user/cyb_detective)
-* [Dutch OSINT Guy](https://dutchosintguy.com/events-and-blogs/)
 * [Intelligence with Steve](https://www.intelligencewithsteve.com/blog)
-  * [A 5-minute guide to creating a covert account for internet investigations](https://www.intelligencewithsteve.com/post/a-5-minute-guide-to-creating-a-covert-account-for-internet-investigations-osint)
 * [IntelTechniques Blog](https://inteltechniques.com/blog/)
 * [Key Findings](https://keyfindings.blog/)
-* [Lorand Bodo](https://www.lorandbodo.com/)
 * [Offensive OSINT](https://www.offensiveosint.io/)
 * [OSINT Combine Blog](https://www.osintcombine.com/blog)
 * [OSINT Editor](https://www.osinteditor.com/)
@@ -89,7 +84,6 @@ YouTube and webcast resources:
 * [r/OSINT](https://www.reddit.com/r/OSINT/)
 * [r/RBI](https://www.reddit.com/r/RBI/)
 * [Bellingcat Discord](https://discord.gg/nTaNPmz)
-* [OSINT-FR Discord](https://discord.osintfr.com)
 * [Project Owl Discord](https://discord.gg/projectowl)
 * [OSINT Curious Discord](https://discord.gg/eaz5AqHDfK)
 * [OSINTion Discord](https://discord.gg/p78TTGa)
@@ -120,13 +114,10 @@ These projects use OSINT skills for public-interest investigations. Review each 
 * [Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection)
 * [Aware Online OSINT Tools](https://www.aware-online.com/en/osint-tools/)
 * [OpenOSINT Team Tools](https://github.com/IVMachiavelli/OSINT_Team_Links)
-* [Sector035 OSINT Links](https://sector035.nl/links)
-* [Technisette OSINT Tools](https://www.technisette.com/p/tools)
 * [Trouble Fake start.me](https://start.me/p/QRQb0O/trouble-fake)
 * [5nacks OSINT Bookmarks](https://github.com/5nacks/OSINTBookmarks)
 * [OSINT Combine Bookmarks](https://www.osintcombine.com/osint-bookmarks)
 * [Andy Black OSINT Toolkit](https://www.andyblackassociates.co.uk/resources-andy-black-associates/osint-toolkit/)
-* [Paliscope OSINT Tools](https://www.paliscope.com/2020/11/04/200-of-our-best-osint-investigation-tools-free-download/)
 * [Cipher387 OSINT Stuff](https://cipher387.github.io/osint_stuff_tool_collection/)
 * [OSINT Encyclopedia](https://github.com/optiv/OSINT_Encyclopedia)
 * [OSINT APIs](https://github.com/cipher387/API-s-for-OSINT)

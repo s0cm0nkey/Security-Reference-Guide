@@ -32,7 +32,6 @@ The Jolly Roger page is preserved as a historical archive and should not be mode
 
 <summary>General Guides</summary>
 
-* [Hitchhiker's Guide to Online Anonymity](https://anonymousplanet.github.io/thgtoa/guide.html)
 * [Infosec Reference: Anon/OPSEC/Privacy](https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/AnonOpSecPrivacy.md)
 * [Personal Security Checklist](https://github.com/Lissy93/personal-security-checklist)
 * [Prism Break](https://prism-break.org/en/) - Alternatives focused on reducing data collection.
@@ -63,7 +62,6 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [Privacy Analyzer](https://privacy.net/analyzer/) - Browser data exposure check.
 * [Browser Mirror](https://centralops.net/asp/co/BrowserMirror.vbs.asp) - Shows browser headers and exposed client data.
 * [Webkay](https://webkay.robinlinus.com/) - Demonstrates what browser APIs expose.
-* [IntelTechniques Logger](https://inteltechniques.com/logger/) - Shows trackable browser data.
 * [GRC ShieldsUP](https://www.grc.com/shieldsup) - Internet connection and router exposure check.
 * [ipleak.net](https://ipleak.net/) - IP, DNS, WebRTC, and user-agent leak checks.
 * [BrowserLeaks](https://browserleaks.com/) - Browser security and privacy testing tools.
@@ -129,7 +127,6 @@ Deprecated or high-risk:
 * [Proton Drive](https://proton.me/drive)
 * [Tresorit](https://tresorit.com/)
 * [CounterMail](https://countermail.com/)
-* [Mail2Tor](http://mail2tor.com/) - Historically used anonymous email service; verify current trust and availability before use.
 * [Tutanota/Tuta](https://tuta.com/)
 * [Proton Mail](https://proton.me/mail)
 * [StartMail](https://www.startmail.com/en/)
@@ -161,7 +158,6 @@ The old page used a hotlinked 2015 image for this section. Prefer current router
 
 * [IntelTechniques OPSEC Prep Checklist](https://inteltechniques.com/EP/tasks.pdf)
 * [Exposing the Invisible Kit](https://kit.exposingtheinvisible.org/en/) - Investigation and verification training.
-* [A 5-minute guide to creating a covert account for internet investigations](https://www.intelligencewithsteve.com/post/a-5-minute-guide-to-creating-a-covert-account-for-internet-investigations-osint) - Maintained under Cyber Intelligence because it is an OSINT persona workflow.
 
 {% content-ref url="../cyber-intelligence/osint/" %}
 [osint](../cyber-intelligence/osint/)

@@ -83,7 +83,7 @@ A simple yet effective way to analyze malware is to manually detonate it in a co
 3.  **Detonate**: Run the suspicious file.
 4.  **Observe**: Watch for process creation, registry changes, and outbound network requests.
 
-![Analysis Flow](<../../.gitbook/assets/image (8) (1).png>)
+![Analysis Flow](<../.gitbook/assets/image (8) (1).png>)
 
-![Dashboard Example](<../../.gitbook/assets/image (9) (1).png>)
+![Dashboard Example](<../.gitbook/assets/image (9) (1).png>)
 

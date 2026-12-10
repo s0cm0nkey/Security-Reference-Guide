@@ -45,12 +45,10 @@ For SIEM search languages and detection rule syntax, use the Query Languages pag
 {% endcontent-ref %}
 
 * Platform Logs
-  * [What2Log](https://what2log.com/platformselection/) - What2Log is an amazing platform that breaks down the different logs and data points found within those logs, and gives fantastic guidance on what exactly they mean.
   * [Cheat-Sheets — Malware Archaeology](https://www.malwarearchaeology.com/cheat-sheets) - Collection of logging cheatsheets for various windows log types.
   * [Linux Logs Explained - Full overview of Linux Log Files - Plesk](https://www.plesk.com/blog/featured/linux-logs-explained/) - Breakdown of the files and paths of the various logs created by Linux
   * [Windows Security Log Encyclopedia](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/default.aspx) - Explanation of Windows Event IDs
   * Windows [Security Identifiers](https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/security-identifiers) - Describes security identifiers and how they work in regards to accounts and groups in the Windows operating system.
-  * [What are Microsoft Entra reports? | Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-reports) - Understanding Microsoft Entra ID (formerly Azure AD) Audit logs
   * [Sign-in log schema in Azure Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-azure-monitor-sign-ins-log-schema) - Understanding Azure sign-in logs
   * [Detailed properties in the audit log - Microsoft Purview | Microsoft Learn](https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties) - O365 Log breakdown
 * Protocol Specific Logs
@@ -60,7 +58,6 @@ For SIEM search languages and detection rule syntax, use the Query Languages pag
   * [Microsoft Defender AV event IDs and error codes | Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/troubleshoot-microsoft-defender-antivirus) - Understanding Defender AV event codes and Defender logs
   * [Sysmon - Windows Sysinternals | Microsoft Learn](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) - Breakdown of sysmon logging and reported events.
   * [Proxy server logs for incident response](https://www.vanimpe.eu/2016/10/21/proxy-server-logs-incident-response/) - Web Proxy log breakdown
-  * [Zeek and Windows Logs](https://f.hubspotusercontent00.net/hubfs/8645105/Corelight_May2021/Pdf/002_CORELIGHT_080420_ZEEK_LOGS_US_ONLINE.pdf) - Comparison and correlation of Zeek logs with Windows event logs.
 * File properties and metadata
   * [LOLBAS Project](https://lolbas-project.github.io/) - Living Off The Land Binaries, Scripts and Libraries. A reference for legitimate Windows binaries that can be abused by attackers to download files, execute code, or bypass security controls.
   * [Strontic xCyclopedia](https://strontic.github.io/xcyclopedia/) - Huge encyclopedia of executables, dll files, scripts, even the file paths they are supposed to be under. Contains tons of metadata, file hashes, reputation scores, handles, and so much more!
@@ -70,7 +67,6 @@ For SIEM search languages and detection rule syntax, use the Query Languages pag
 * Misc
   * [CyberChef](https://gchq.github.io/CyberChef/) - The "Swiss Army Knife" for decoding and manipulating data. Essential for decoding Base64 strings, URL encoding, or hex dumps found in logs.
   * [jq](https://jqlang.github.io/jq/) - A lightweight and flexible command-line JSON processor. Critical for parsing and filtering modern structured logs (like AWS CloudTrail or JSON-formatted syslog) in the terminal.
-  * [Wireshark's MAC address OUI manufacturer lookup](https://gitlab.com/wireshark/wireshark/raw/master/manuf)
   * [MalAPI.io](https://malapi.io/) - Cheatsheet for commands that could be potentially used for malicious activity.
 * Reference
   * _BTFM: Log Auditing - pg. 51_

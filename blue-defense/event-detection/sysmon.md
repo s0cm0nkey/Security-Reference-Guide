@@ -11,8 +11,8 @@ System Monitor (Sysmon) is a Windows system service and device driver that, once
 * [Sysmon-modular](https://github.com/olafhartong/sysmon-modular) - A repository of Sysmon configuration modules for granular control.
 * [Sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) - SwiftOnSecurity's Sysmon configuration file template with default high-quality event tracing.
 * [SysmonSimulator](https://github.com/ScarredMonk/SysmonSimulator) - Sysmon event simulation utility used to simulate attacks and generate Sysmon Event logs for testing EDR detections and correlation rules.
-* [SysmonView](https://github.com/nokeeko/SysmonView) - An off-line Sysmon log visualization tool.
-* [SysmonShell](https://github.com/nokeeko/SysmonShell) - A GUI tool for creating and editing Sysmon configuration files.
+* [SysmonView](https://github.com/nshalabi/SysmonTools) - An off-line Sysmon log visualization tool.
+* [SysmonShell](https://github.com/nshalabi/SysmonTools) - A GUI tool for creating and editing Sysmon configuration files.
 * [Espy](https://github.com/activecm/espy/) - Endpoint detection for remote hosts for consumption by RITA and Elasticsearch.
 
 ## Legacy / Archived Projects

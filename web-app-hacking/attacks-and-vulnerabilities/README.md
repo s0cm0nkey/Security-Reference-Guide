@@ -53,9 +53,7 @@ This page is the hub for common web application vulnerability classes. Detailed 
 <summary>Bypass Methodology</summary>
 
 * [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20403.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20403.md)
-* [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20304.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20304.md)
 * [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Captcha.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Captcha.md)
-* [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Rate%20Limit.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20Rate%20Limit.md)
 * [byp4xx](https://github.com/lobuhi/byp4xx) - Python script for HTTP 40X response bypass testing. Features include verb tampering, header tricks, and user-agent rotation.
 * [403bypasser](https://github.com/yunemse48/403bypasser) - automates the techniques used to circumvent access control restrictions on target pages.
 * [bypass-403](https://github.com/iamj0ker/bypass-403) - A simple script just made for self use for bypassing 403
@@ -228,7 +226,6 @@ File inclusion vulnerabilities allow an attacker to include a file into the appl
 * [https://xapax.github.io/security/#attacking\_web\_applications/bypass\_image\_upload/](https://xapax.github.io/security/#attacking\_web\_applications/bypass\_image\_upload/)
 * [https://cheatsheetseries.owasp.org/cheatsheets/File\_Upload\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/File\_Upload\_Cheat\_Sheet.html)
 * [https://pentestbook.six2dez.com/enumeration/web/upload-bypasses](https://pentestbook.six2dez.com/enumeration/web/upload-bypasses)
-* [https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20File%20Upload.md](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Bypass/Bypass%20File%20Upload.md)
 * [**Comprehensive Guide on Unrestricted File Upload**](https://www.hackingarticles.in/comprehensive-guide-on-unrestricted-file-upload/)
 * [https://medium.com/@raymond-lind/ssrf-lfi-in-uploads-feature-321d83b93ec0](https://medium.com/@raymond-lind/ssrf-lfi-in-uploads-feature-321d83b93ec0)
 
@@ -349,7 +346,6 @@ Security misconfigurations include:\
 
 * [TPLmap](https://github.com/epinna/tplmap) - Server-Side Template Injection and Code Injection Detection and Exploitation Tool
 * [https://www.blackhat.com/docs/us-15/materials/us-15-Kettle-Server-Side-Template-Injection-RCE-For-The-Modern-Web-App-wp.pdf](https://www.blackhat.com/docs/us-15/materials/us-15-Kettle-Server-Side-Template-Injection-RCE-For-The-Modern-Web-App-wp.pdf)
-* [https://akenofu.gitbook.io/hackallthethings/web-applications/attacks/ssti](https://akenofu.gitbook.io/hackallthethings/web-applications/attacks/ssti)
 * [https://portswigger.net/web-security/server-side-template-injection](https://portswigger.net/web-security/server-side-template-injection)
 * [https://github.com/ambionics/symfony-exploits](https://github.com/ambionics/symfony-exploits)
 * [https://medium.com/server-side-template-injection/server-side-template-injection-faf88d0c7f34](https://medium.com/server-side-template-injection/server-side-template-injection-faf88d0c7f34)

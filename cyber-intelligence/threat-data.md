@@ -101,9 +101,7 @@ These platforms add context to indicators through scanner telemetry, historical 
 * [Spamhaus](https://check.spamhaus.org/) - IP and domain blacklist status.
 * [ThreatIntelligencePlatform.com](https://threatintelligenceplatform.com) - Domain/IP/hash enrichment.
 * [OPSWAT MetaDefender](https://metadefender.opswat.com/?lang=en) - File, URL, IP, domain, hash, and CVE lookup.
-* [Microsoft Defender Threat Intelligence](https://ti.defender.microsoft.com/) - Microsoft threat intelligence platform, formerly RiskIQ/PassiveTotal.
 * [Pulsedive](https://pulsedive.com/) - Indicator, threat, and feed enrichment.
-* [ThreatShare](https://threatshare.io/malware/) - Malware URL and family context.
 * [PhishStats](https://phishstats.info/) - Phishing URL metadata.
 * [Abusix Lookup](https://lookup.abusix.com/) - IP, domain, and email blocklist lookup.
 * [CleanTalk](https://cleantalk.org) - Spam and blocklist checks.
@@ -117,7 +115,6 @@ Threat intelligence platforms and feed management tools live in Intel Feeds and 
 ## Passive DNS and Historical Data
 
 * [SecurityTrails](https://securitytrails.com/) - Historical DNS, WHOIS, subdomains, and IP history.
-* [Microsoft Defender Threat Intelligence](https://ti.defender.microsoft.com/) - Passive DNS, WHOIS, SSL certificates, trackers, and related infrastructure.
 * [Farsight DNSDB](https://www.farsightsecurity.com/solutions/dnsdb/) - Passive DNS database.
 * [DNSHistory.org](https://dnshistory.org/) - Historical DNS lookup.
 * [WhoisXMLAPI](https://www.whoisxmlapi.com/) - Historical WHOIS and DNS records.
@@ -145,7 +142,6 @@ Domain-focused passive investigation workflows live in Domain OSINT.
 * [Sputnik](https://github.com/mitchmoser/sputnik) - Configurable OSINT and threat intelligence lookup extension.
 * [Gotanda](https://github.com/HASH1da1/Gotanda) - OSINT browser extension for extracting and searching indicators.
 * [ThreatConnect Extension](https://chrome.google.com/webstore/detail/threatconnect/hbghlhcflekehioljloookhpdfjpbcka) - ThreatConnect lookups from selected text.
-* [URL Unshortener](https://chrome.google.com/webstore/detail/url-unshortener/gbobhobdgeopnhpommcvdckfhqjknjom) - Shows destinations of shortened URLs.
 * [VirusTotal Checker](https://chrome.google.com/webstore/detail/virustotal/efbjojhplkelaegfbieplglfidafgoka) - Browser context-menu VirusTotal lookups.
 
 ## Cryptocurrency and Blockchain Analysis
@@ -157,7 +153,6 @@ Domain-focused passive investigation workflows live in Domain OSINT.
 * [Chainalysis](https://www.chainalysis.com/) - Commercial blockchain analysis platform.
 * [Elliptic](https://www.elliptic.co/) - Commercial cryptocurrency compliance and investigation tooling.
 * [Crystal Blockchain](https://crystalblockchain.com/) - Cryptocurrency intelligence platform.
-* [Bitcoin Abuse Database](https://www.bitcoinabusedatabase.com/) - Community reports of scam and ransomware Bitcoin addresses.
 
 ## Investigation Tools
 
@@ -167,7 +162,6 @@ Some tools require more complex URL structures than simple parameter appending. 
 
 Local helper copy: [EasyOSINT.html](../.gitbook/assets/EasyOSINT.html)
 
-{% embed url="https://github.com/s0cm0nkey/EasyOSINT" %}
 
 The following mind map illustrates commonly used tools for indicator analysis and their relationships:
 

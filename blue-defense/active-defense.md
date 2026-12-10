@@ -28,7 +28,7 @@ Honeypots are a cornerstone of Active Defense. Beyond their value in gathering i
 * [**OpenCanary**](https://github.com/thinkst/opencanary) - A highly popular and flexible honeypot application. OpenCanary runs "canary" services that trigger alerts upon access. These alerts can be forwarded to syslog, email, or an OpenCanary correlator.
   * [Reference: ADHD Project - OpenCanary](https://adhdproject.github.io/#!Tools/Attribution/OpenCanary.md)
 * [**T-Pot**](https://github.com/telekom-security/tpotce) - An all-in-one, multi-honeypot platform. T-Pot includes many of the tools listed here (like Cowrie, HoneyTrap, etc.) in a pre-configured, Dockerized environment with an ELK stack for visualization.
-* [**Dionaea**](https://github.com/Dionaea/dionaea) - A low-interaction honeypot designed to capture malware by simulating vulnerable services.
+* [**Dionaea**](https://github.com/DinoTools/dionaea) - A low-interaction honeypot designed to capture malware by simulating vulnerable services.
 * [**Cowrie**](https://github.com/cowrie/cowrie) - A medium-to-high interaction SSH and Telnet honeypot designed to log brute-force attacks and shell interactions.
 {% endtab %}
 

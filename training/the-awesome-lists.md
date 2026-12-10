@@ -1,13 +1,13 @@
 # The Awesome Lists
 
-The Awesome Lists are collections people have made to condense strong resources for specific topics into one list. They are great for discovering tools, techniques, and reading paths. You can use [awesome · GitHub Topics · GitHub](https://github.com/topics/awesome) and [Awesome Indexed - Searchable Awesome Lists](https://awesome-indexed.mathew-davies.co.uk/) to search across many of them. \
+The Awesome Lists are collections people have made to condense strong resources for specific topics into one list. They are great for discovering tools, techniques, and reading paths. Search for more collections under the [awesome topic on GitHub](https://github.com/topics/awesome). \
 For those who love the command line, [https://github.com/chubin/cheat.sh](https://github.com/chubin/cheat.sh) is amazing for doing something similar, right in your bash shell.
 
 *Note:* The list below is not comprehensive. These are cherry-picked for security practitioners.
 
 General - These are broad collections of security-related resources.
 
-* [Awesome Search](https://awesomelists.top/) [GitHub - sindresorhus/awesome: 😎 Awesome lists about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
+* [Awesome lists by topic](https://github.com/sindresorhus/awesome)
 * [GitHub - bayandin/awesome-awesomeness: A curated list of awesome awesomeness](https://github.com/bayandin/awesome-awesomeness)
 * [GitHub - onlurking/awesome-infosec: A curated list of awesome infosec courses and training resources.](https://github.com/onlurking/awesome-infosec)&#x20;
 * [GitHub - sbilly/awesome-security: A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.](https://github.com/sbilly/awesome-security)&#x20;
@@ -65,7 +65,6 @@ Hardening and Defense
 
 * [GitHub - decalage2/awesome-security-hardening: A collection of awesome security hardening guides, tools and other resources](https://github.com/decalage2/awesome-security-hardening)&#x20;
 * [GitHub - MichaelKoczwara/Awesome-CobaltStrike-Defence: Defences against Cobalt Strike](https://github.com/MichaelKoczwara/Awesome-CobaltStrike-Defence)&#x20;
-* [GitHub - Awesome-Windows/Awesome: 🎉 An awesome & curated list of best applications and tools for Windows.](https://github.com/Awesome-Windows/Awesome#security)&#x20;
 * [GitHub - PaulSec/awesome-windows-domain-hardening: A curated list of awesome Security Hardening techniques for Windows.](https://github.com/PaulSec/awesome-windows-domain-hardening)&#x20;
 * [GitHub - n1trux/awesome-sysadmin: MOVED/ARCHIVED A curated list of amazingly awesome open source sysadmin resources.](https://github.com/n1trux/awesome-sysadmin#monitoring)&#x20;
 

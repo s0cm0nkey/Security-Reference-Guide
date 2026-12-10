@@ -101,7 +101,7 @@ Local helper copy: [Location.html](https://github.com/s0cm0nkey/Security-Referen
 [threat-data.md](../threat-data.md)
 {% endcontent-ref %}
 
-* [https://www.webgap.io/](https://www.webgap.io/) - Remote browser service providing 12 months of free access for OSINT researchers.
+* [WEBGAP](https://webgap.io/) - Remote browser service providing 12 months of free access for OSINT researchers.
 * [Hunchly](https://hunch.ly/) - Web capture tool that passively records web pages as you browse. Useful for tracking large volumes of pages or preserving content that may change after your visit.
 * [Carbon14](https://github.com/Lazza/Carbon14) - OSINT tool for estimating when a web page was written. Common CMS platforms easily allow modification of displayed content dates, affecting both websites and RSS feeds. Since the dynamic nature of most web pages prevents investigators from reliably using the `Last-Modified` HTTP header, this tool leverages the `Last-Modified` header of linked images to estimate the time period spent preparing content. This can be compared against CMS-displayed dates to detect discrepancies.
 * JupyterPen has moved to Red Offensive because it has expanded into a penetration testing toolkit.
@@ -130,7 +130,6 @@ The following tools are listed for historical reference but are no longer operat
 * [goKML.net](http://gokml.net/) - **[OFFLINE]** KML content embedding service for geolocation data. No longer accessible.
 * [wificafespots.com](http://www.wificafespots.com/) - **[INACTIVE]** Directory of free WiFi cafe locations. Site is no longer maintained.
 * [wifispc.com](https://wifispc.com/) - **[INACTIVE]** WiFi password mapping service. No longer actively maintained.
-* [BlockCypher herokuapp](https://blockcypher.herokuapp.com/) - **[BROKEN LINK]** Blockchain explorer was hosted on Heroku free tier, which shut down in 2022. Use the official BlockCypher.com site or alternative blockchain explorers instead.
 * [https://www.geocreepy.com/](https://www.geocreepy.com/) - **[OUTDATED]** Geolocation OSINT tool. No longer actively maintained and may not work with modern social media platforms due to API changes.
 * [mylnikov.org](https://www.mylnikov.org/) - **[UNRELIABLE]** WiFi geolocation API. Service is frequently unavailable and no longer maintained.
 

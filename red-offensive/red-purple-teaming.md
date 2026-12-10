@@ -6,7 +6,6 @@
 * [https://ijustwannared.team/](https://ijustwannared.team/)
 * [https://threatexpress.com/](https://threatexpress.com/)
   * [https://redteam.guide/](https://redteam.guide/)
-* [https://redteamer.tips/so-you-want-to-be-a-pentester-and-or-red-teamer/](https://redteamer.tips/so-you-want-to-be-a-pentester-and-or-red-teamer/)
 * [https://github.com/rmusser01/Infosec\_Reference/blob/master/Draft/RT.md](https://github.com/rmusser01/Infosec\_Reference/blob/master/Draft/RT.md)
 * [https://kwcsec.gitbook.io/the-red-team-handbook/](https://kwcsec.gitbook.io/the-red-team-handbook/)
 * [https://github.com/magoo/redteam-plan](https://github.com/magoo/redteam-plan)

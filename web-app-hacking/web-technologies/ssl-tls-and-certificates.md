@@ -10,7 +10,6 @@ This page is for TLS configuration testing and certificate handling in a web con
 * [sslScrape](https://github.com/cheetz/sslScrape) - strips hostnames form certs over port 443 connections
 * [SSLYZE ](https://github.com/nabla-c0d3/sslyze)- TLS/SSL config analyzer
 * [tls\_prober](https://github.com/WestpointLtd/tls\_prober) - A tool to fingerprint SSL/TLS servers
-* [https://github.com/IBM/tls-vuln-cheatsheet](https://github.com/IBM/tls-vuln-cheatsheet)
 
 #### Certificate search
 

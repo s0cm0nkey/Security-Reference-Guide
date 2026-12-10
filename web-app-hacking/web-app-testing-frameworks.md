@@ -9,7 +9,6 @@ These are proxies, scanners, DAST tools, and web-focused assessment frameworks. 
     * [https://github.com/projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates)
     * [https://github.com/geeknik/the-nuclei-templates](https://github.com/geeknik/the-nuclei-templates)
     * [https://github.com/projectdiscovery/nuclei-docs](https://github.com/projectdiscovery/nuclei-docs)
-    * [https://cheatsheet.haax.fr/web-pentest/tools/nuclei/](https://cheatsheet.haax.fr/web-pentest/tools/nuclei/)
   * [subfinder](https://github.com/projectdiscovery/subfinder) - Subdomain discovery tool; canonical active/passive recon references live in Red Recon.
   * [naabu](https://github.com/projectdiscovery/naabu) - Fast port scanner; canonical port scanning references live in Red Recon.
   * [httpx](https://github.com/projectdiscovery/httpx) - httpx is a fast and multi-purpose HTTP toolkit allows to run multiple probers using retryablehttp library, it is designed to maintain the result reliability with increased threads.
@@ -33,6 +32,5 @@ These are proxies, scanners, DAST tools, and web-focused assessment frameworks. 
 * [SecApps](https://secapps.com/tools/suite/) - Flexible web-based testing platform with free and paid features.
 * [paros](https://www.kali.org/tools/paros/) - Lightweight web application testing proxy
 * [sumrecon](https://github.com/Gr1mmie/sumrecon) - Web recon script. No need to fear, sumrecon is here!
-* [0d1n](https://github.com/CoolerVoid/0d1n) - Tool for automating customized attacks against web applications. Fully made in C language with pthreads, it has fast performance.
 * [BlackWidow](https://github.com/1N3/BlackWidow) - A Python based web application scanner to gather OSINT and fuzz for OWASP vulnerabilities on a target website.
 * [https://caido.io/](https://caido.io/) - A lightweight web security auditing toolkit. Built from the ground up in Rust, Caido aims to help security professionals and enthusiasts audit web applications with efficiency and ease

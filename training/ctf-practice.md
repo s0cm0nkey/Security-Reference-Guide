@@ -12,7 +12,6 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 * [home - 0xRick](https://0xrick.github.io/) - Detailed challenge writeups.
 * Bishop Fox Pocket CTF Guide - [https://know.bishopfox.com/hubfs/mkt-coll/Bishop-Fox-Breaking-and-Entering-Pocket-Guide.pdf](https://know.bishopfox.com/hubfs/mkt-coll/Bishop-Fox-Breaking-and-Entering-Pocket-Guide.pdf)
 * [https://bitsdeep.com/posts/attacking-rsa-for-fun-and-ctf-points-part-1/](https://bitsdeep.com/posts/attacking-rsa-for-fun-and-ctf-points-part-1/)
-* [https://cheatsheet.haax.fr/cryptography/rsa/](https://cheatsheet.haax.fr/cryptography/rsa/)
 
 ## **CTF Tools**
 
@@ -23,7 +22,7 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 * [pwntools](https://github.com/Gallopsled/pwntools) - Pwntools is a CTF framework and exploit development library. Written in Python, it is designed for rapid prototyping and development, and intended to make exploit writing as simple as possible.
 * [RsaCtfTool](https://github.com/Ganapati/RsaCtfTool) - RSA attack tool for CTFs; retrieves private keys from weak public keys and decrypts data.
 * [ShellPop](https://github.com/0x00-0x00/shellpop) - Shellpop is all about popping shells. With this tool you can generate easy and sophisticated reverse or bind shell commands to help you during penetration tests.
-* [Karkinos -](https://hakin9.org/karkinos-penetration-testing-and-hacking-ctfs-swiss-army-knife/) Karkinos is a light-weight 'Swiss Army Knife' for penetration testing and/or hacking CTF's. Currently, Karkinos offers the following:
+* [Karkinos](https://github.com/helich0pper/Karkinos) is a light-weight 'Swiss Army Knife' for penetration testing and/or hacking CTF's. Currently, Karkinos offers the following:
   * Encoding/Decoding characters
   * Encrypting/Decrypting text or files
   * Reverse shell handling
@@ -37,7 +36,6 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 * [CTF Time Calendar](https://ctftime.org/calendar/) - Schedule of most of the major Cyber CTF events that are held throughout the year.
 * [NSA Codebreaker Challenge](https://codebreaker.ltsnet.net/challenge) - Super fun NSA CTF.
 * [TryHackMe | 25 Days of Cyber](https://tryhackme.com/christmas) - Seasonal holiday CTF.
-* [Metasploit community CTF 2020](https://blog.rapid7.com/2020/11/19/announcing-the-2020-december-metasploit-community-ctf/) - Historical event announcement.
 * [Holiday Hack Challenge](https://kringlecon.com/) - SANS Christmas themed hack challenges. Super fun.
 * [SANS Netwars](https://www.sans.org/cyber-ranges/netwars-tournaments/cyber-defense/) - SANS CTF that happens along with each of their in person courses. There is an offensive and defensive version.
 * [MetaCTF](https://metactf.com/) - Platform for hosting your own CTFs and joining public events.

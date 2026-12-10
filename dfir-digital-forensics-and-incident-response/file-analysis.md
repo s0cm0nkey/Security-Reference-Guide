@@ -8,7 +8,6 @@ description: Methodology and tools for analyzing suspicious files and binaries.
 
 * [Analyzing Malicious Documents (Zeltser)](https://zeltser.com/analyzing-malicious-documents/)
 * [SANS Malicious File Analysis Cheatsheet](https://sansorg.egnyte.com/dl/IQ3GhaH868/?)
-* [Static Analysis Tips (Jorge Testa)](https://hunter.jorgetesta.tech/malware/tips/analisis-estatico)
 
 ### Static Analysis Tasklist
 
@@ -62,7 +61,6 @@ Often the metadata surrounding a file can yield a trove of useful information. T
 
 * [https://www.extractmetadata.com/](https://www.extractmetadata.com/)
 * [https://exifinfo.org/](https://exifinfo.org/)
-* [http://exif.regex.info/exif.cgi](http://exif.regex.info/exif.cgi)
 * [https://www.metadata2go.com/](https://www.metadata2go.com/)
 * CLI Tools&#x20;
   * [exiftool](https://github.com/exiftool/exiftool) -  ExifTool meta information reader/writer&#x20;
@@ -102,12 +100,10 @@ Reverse engineering, debuggers, disassemblers, decompilers, PE capability tools,
 File-oriented binary triage tools that also fit here:
 
 * [binwalk](https://www.kali.org/tools/binwalk/) - Search firmware or binary images for embedded files and executable code.
-* [de4dot](https://www.kali.org/tools/de4dot/) - .NET deobfuscator and unpacker.
 * [pev](https://www.kali.org/tools/pev/) - PE32/PE32+ executable header, section, resource, and metadata inspection.
 
 ### Email Analysis Tools
 
-* [https://www.phishtool.com/products/community](https://www.phishtool.com/products/community) - PhishTool automatically retrieves all of the relevant metadata from a phishing email, providing you with the most comprehensive technical view of a phishing email possible. This combined with their OSINT and heuristic detection. It performs strings analysis as well as attachments and embedded hyperlinks.
 
 ### Doc Analysis Tools
 
@@ -214,7 +210,6 @@ $obj.sources.attributes.paths
 
 * [https://en.wikipedia.org/wiki/List\_of\_file\_signatures](https://en.wikipedia.org/wiki/List\_of\_file\_signatures)
 * [https://www.garykessler.net/library/file\_sigs.html](https://www.garykessler.net/library/file\_sigs.html)
-* [https://filesignatures.net/index.php?page=all](https://filesignatures.net/index.php?page=all)
 
 ## Binary Analysis Training
 

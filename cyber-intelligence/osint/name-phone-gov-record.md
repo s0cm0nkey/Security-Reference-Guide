@@ -9,8 +9,6 @@ This section covers extensive personal information gathering techniques. While t
 <summary>People/PII Search tools</summary>
 
 * [https://sociallinks.io/](https://sociallinks.io/) - Premium collection of OSINT tools focusing on data gathered from social media and other sites.
-  * [Gamayun](https://sociallinks.io/products/gamayun) - Web-based tool designed for conducting OSINT investigations by searching for emails, locations, phone numbers, aliases, and photos.
-  * [SL-Pro](https://sociallinks.io/products/sl-pro) - Professional tool for searching data from social media accounts, the Darknet, blockchains, and internet data leaks. Features API integrations linking to 1,100 search methods across 50+ data sources covering over 800 million identities, making it ideal for performing OSINT investigations on individuals.
 * [https://www.melissa.com/v2/lookups/](https://www.melissa.com/v2/lookups/) - Comprehensive people search platform offering extensive tools and resources for searching by name, address, phone number, and more. Additional features include maps, federal data, property records, and various other investigative resources.
 * [https://socialcatfish.com](https://socialcatfish.com) - Find connections and verify a person's online identity using a name, image, email address, phone number, username or physical address (paid service).
 * [https://effectgroup.io](https://effectgroup.io) - Powerful tool for searching people by username, email address, real name, or phone number to build comprehensive dossiers on targets. Searches social media sites, data breaches, documents, and more. Requires a paid subscription after the first search.
@@ -128,10 +126,8 @@ Many professions require state or federal licensing, and these databases are oft
 * [National Provider Identifier (NPI) Registry](https://npiregistry.cms.hhs.gov/) - Search for healthcare providers by name, location, or NPI number.
 * [State Bar Associations](https://www.americanbar.org/groups/legal_services/flh-home/flh-bar-directories-and-lawyer-finders/) - Directory of state bar associations for verifying attorney licenses and finding disciplinary records.
 * [Nursys License Verification](https://www.nursys.com/) - Verify nursing licenses across multiple states through the National Council of State Boards of Nursing (NCSBN) unified system.
-* [State Contractor License Boards](https://www.nascla.org/contractors) - Verify contractor licenses and check for complaints or violations.
 * [FAA Airman Registry](https://amsrvs.registry.faa.gov/airmeninquiry/) - Search for pilot certifications, ratings, and contact information.
 * [FCC License Search](https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp) - Search for amateur radio licenses, commercial radio licenses, and associated addresses.
-* [Professional License Lookup](https://www.usa.gov/professional-licenses) - Government directory for finding state-specific professional licensing boards.
 * [FINRA BrokerCheck](https://brokercheck.finra.org/) - Verify background information on financial brokers and investment advisors.
 * [CPA Directory](https://nasba.org/stateboards/) - State-by-state directory of CPA licensing boards.
 
@@ -162,7 +158,6 @@ Voter registration records are public in many states and can provide address his
 
 * [Voter Registration by State](https://www.ncsl.org/elections-and-campaigns/access-to-and-use-of-voter-registration-lists) - National Conference of State Legislatures guide to accessing voter registration records by state.
 * [VoterRecords.com](https://voterrecords.com/) - Search voter registration information across multiple states (may require payment for detailed records).
-* [State Voter File Access](https://www.verifiedvoting.org/voter-files/) - Information on how to request voter files from individual states.
 
 </details>
 

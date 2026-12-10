@@ -12,9 +12,8 @@ For purely passive OSINT investigation, use Cyber Intelligence.
 
 ### SpiderFoot
 
-[SpiderFoot](https://www.spiderfoot.net/) is an OSINT automation platform with a web UI, templates, and many modules for collecting target data from public sources and APIs.
+[SpiderFoot](https://github.com/smicallef/spiderfoot) is an OSINT automation platform with a web UI, templates, and many modules for collecting target data from public sources and APIs.
 
-* [Documentation](https://www.spiderfoot.net/documentation/)
 * [SpiderFoot tutorials](https://asciinema.org/~spiderfoot)
 * [iRed Team: SpiderFoot 101 with Kali and Docker](https://www.ired.team/offensive-security/red-team-infrastructure/spiderfoot-101-with-kali-using-docker)
 

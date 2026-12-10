@@ -21,7 +21,6 @@ These are broad references that help defenders understand programs, controls, ad
 * [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks/) - Configuration guidance for hardening operating systems, applications, cloud platforms, and network devices.
 * [MITRE ATT&CK Framework](https://attack.mitre.org/) - The common language for mapping adversary tactics and techniques to detections, hunts, and coverage gaps.
   * [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) - Useful for visualizing defensive coverage and planning improvements.
-  * [ATT&CK for ICS](https://attack.mitre.org/ics/) - ATT&CK knowledge base for industrial control system environments.
 * [MITRE D3FEND](https://d3fend.mitre.org/) - A defensive countermeasure knowledge graph that pairs well with ATT&CK when thinking through controls.
 * [MITRE CAR](https://car.mitre.org/) - Detection analytics mapped to ATT&CK. The project has limited recent updates, but remains useful for learning analytic patterns.
 * [Sigma Rules](https://github.com/SigmaHQ/sigma) - Platform-agnostic detection rules that can be translated into many SIEM query languages.

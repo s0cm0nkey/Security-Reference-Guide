@@ -7,13 +7,11 @@
 * [Kali Linux](https://www.kali.org/) - The one, the only. Kali Linux is an open-source, Debian-based Linux distribution geared towards various information security tasks, such as Penetration Testing, Security Research, Computer Forensics and Reverse Engineering.
   * [pimpmykali](https://github.com/Dewalt-arch/pimpmykali) - Fixes for new imported Kali Linux virtual machines
   * _Penetration Testing: Using Kali Linux - pg. 55_
-* [ParrotOS](https://parrotsec.org/) - Parrot OS, the flagship product of Parrot Security is a GNU/Linux distribution based on Debian and designed with Security and Privacy in mind. It includes a full portable laboratory for all kinds of cyber security operations, from pentesting to digital forensics and reverse engineering, but it also includes everything needed to develop your own software or keep your data secure.
 * [Commando-VM](https://github.com/fireeye/commando-vm) - Complete Mandiant Offensive VM (Commando VM), a fully customizable Windows-based pentesting virtual machine distribution.
 * [ThreatBox](https://github.com/threatexpress/threatbox) - A handy offensive linux distro that uses a set of Ansible playbooks for automation and deployment.
 * [AriaCloud](https://github.com/iknowjason/AriaCloud) - A remote penetration testing Docker container, with a focus on including cloud penetration testing tools for Azure, AWS, and GCP.
 * [https://blackarch.org/](https://blackarch.org/index.html) - Offensive Distrobution based on Arch.
 * ****[Exegol](https://github.com/ShutdownRepo/Exegol) - Exegol is a fully configured docker with many useful additional tools, resources (scripts and binaries for privesc, credential theft etc.) and some configuration (oh-my-zsh, history, aliases, colorized output for some tools). It can be used in pentest engagements, bugbounty, CTF, HackTheBox, OSCP lab & exam and so on.
-  * [https://hakin9.org/exegol-a-fully-featured-and-community-driven-hacking-environment/](https://hakin9.org/exegol-a-fully-featured-and-community-driven-hacking-environment/)
 
 </details>
 
@@ -25,7 +23,6 @@
 * [A Complete Penetration Testing & Hacking Tools List for Hackers & Security Professionals : ](https://www.reddit.com/r/HowToHack/comments/ewm1ax/a\_complete\_penetration\_testing\_hacking\_tools\_list/)
 * [HowToHack](https://www.reddit.com/r/HowToHack/comments/ewm1ax/a\_complete\_penetration\_testing\_hacking\_tools\_list/) - Reddit's Penetration tools list
 * [Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/)&#x20;
-* [ToolsWatch.org – The Hackers Arsenal Tools Portal](http://www.toolswatch.org/)
 * [The Penetration Testers Framework](https://github.com/trustedsec/ptf) - Installation script for a huge collection of security tools to be installed on any linux distro
 * [The only Penetration testing resources you need - kalitut](https://kalitut.com/penetration-testing-resources/)
 * [https://0xsp.com/offensive/red-teaming-toolkit-collection](https://0xsp.com/offensive/red-teaming-toolkit-collection)
@@ -33,7 +30,6 @@
 * [https://github.com/GhostPack](https://github.com/GhostPack) - Amazing toolkit created by Bloodhound author Harmj0y
 * [https://github.com/Flangvik/SharpCollection](https://github.com/Flangvik/SharpCollection) - Nightly builds of common C# offensive tools, fresh from their respective master branches built and released in a CDI fashion using Azure DevOps release pipelines.
 * [RedTeam\_toolkit](https://github.com/signorrayan/RedTeam\_toolkit) - an Open-Source Django Offensive Web-App containing useful offensive tools used in the red-teamming together for the security specialist to identify vulnerabilities.
-  * [https://reconshell.com/redteam-toolkit/](https://reconshell.com/redteam-toolkit/)
 * [https://houdini.secsi.io/](https://houdini.secsi.io/) - **HOUDINI** (Hundreds of Offensive and Useful Docker Images for Network Intrusion) is a curated list of **Network Security** related Docker Images for Network Intrusion purposes.
 * [TangledWinExec](https://github.com/daem0nc0re/TangledWinExec) - PoCs and tools for investigation of Windows process execution techniques
 
@@ -47,9 +43,7 @@
 
 * [https://www.kali.org/tools/impacket/](https://www.kali.org/tools/impacket/)
 * [https://www.kali.org/tools/impacket-scripts/](https://www.kali.org/tools/impacket-scripts/)
-* [https://www.secureauth.com/labs/open-source-tools/impacket/](https://www.secureauth.com/labs/open-source-tools/impacket/)
 * [https://www.hackingarticles.in/impacket-guide-smb-msrpc/](https://www.hackingarticles.in/impacket-guide-smb-msrpc/)
-* [https://cheatsheet.haax.fr/windows-systems/exploitation/impacket/](https://cheatsheet.haax.fr/windows-systems/exploitation/impacket/)
 * _Operator Handbook: Impacket - pg. 93_
 
 </details>
@@ -81,7 +75,6 @@
 * [https://trickest.com/](https://trickest.com/) - Workflow powered automation platform for security testing.
 * [expect](https://www.kali.org/tools/expect/) - Expect is a tool for automating interactive applications according to a script. Following the script, Expect knows what can be expected from a program and what the correct response should be.
 * [ warhorse](https://github.com/warhorse/warhorse) - Warhorse consists of a fully-featured Ansible playbook to deploy infrastructure in the cloud for conducting security assessments. The Playbook combines Terraform & Ansible to deploy and configure virtual machines for a wide range of use cases. This Playbook is highly customizable and includes operational security. No experience with Ansible or Terraform is required to use this Playbook.
-  * [https://docs.war-horse.io/](https://docs.war-horse.io/)
 
 </details>
 
@@ -104,11 +97,9 @@ Only use these tools for explicitly authorized load, resilience, or lab testing.
 
 * [https://cheatsheetseries.owasp.org/cheatsheets/Denial\_of\_Service\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Denial\_of\_Service\_Cheat\_Sheet.html)
 * [https://github.com/ddosify/ddosify](https://github.com/ddosify/ddosify) - High-performance load testing tool, written in Golang.
-* [https://github.com/rozgo/anevicon](https://github.com/rozgo/anevicon)
 * **HOIC / LOIC / Memcrashed-style tools** - Historical denial-of-service tooling. Kept as references only; prefer legitimate load-testing tools such as Ddosify or Siege for authorized testing.
 * [https://github.com/gkbrk/slowloris](https://github.com/gkbrk/slowloris)
 * [https://github.com/epsylon/ufonet](https://github.com/epsylon/ufonet)
-* [https://github.com/s1l3nt78/Dark-Star](https://github.com/s1l3nt78/Dark-Star)
 * [https://github.com/LimerBoy/Impulse](https://github.com/LimerBoy/Impulse)
 * [https://github.com/RoseSecurity/DNS-Fender](https://github.com/RoseSecurity/DNS-Fender)
 * [dos-over-tor](https://github.com/skizap/dos-over-tor) - Historical DoS-over-Tor reference. Keep as a cautionary archive item; do not use outside explicit, written authorization.
@@ -139,7 +130,7 @@ Only use these tools for explicitly authorized load, resilience, or lab testing.
 
 <summary>Misc Tools</summary>
 
-* [Karkinos -](https://hakin9.org/karkinos-penetration-testing-and-hacking-ctfs-swiss-army-knife/) Karkinos is a light-weight 'Swiss Army Knife' for penetration testing and/or hacking CTF's. Currently, Karkinos offers the following:
+* [Karkinos](https://github.com/helich0pper/Karkinos) is a light-weight 'Swiss Army Knife' for penetration testing and/or hacking CTF's. Currently, Karkinos offers the following:
   * Encoding/Decoding characters
   * Encrypting/Decrypting text or files
   * Reverse shell handling

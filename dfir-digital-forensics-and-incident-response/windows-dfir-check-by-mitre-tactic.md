@@ -364,7 +364,6 @@ tasklist /m EasyHook32.dll;tasklist /m EasyHook64.dll;tasklist /m EasyLoad32.dll
 
 More Material:
 
-* [GetHooks](https://github.com/jay/gethooks/releases/tag/1.01)
 
 
 

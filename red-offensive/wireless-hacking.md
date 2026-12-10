@@ -12,7 +12,6 @@
 * [kismet](https://www.kali.org/tools/kismet/)  Kismet is a wireless network and device detector, sniffer, wardriving tool, and WIDS (wireless intrusion detection) framework.
 * [mdk4](https://www.kali.org/tools/mdk4/) - A Wi-Fi testing tool from E7mer, ASPj of k2wrlz, it uses the osdep library from the aircrack-ng project to inject frames on several operating systems.
 * [c41n](https://github.com/MS-WEB-BN/c41n) - Automated rogue access point setup tool.
-  * [https://hakin9.org/c41n-an-automated-rogue-access-point-setup-tool/](https://hakin9.org/c41n-an-automated-rogue-access-point-setup-tool/)
 Training rooms are maintained in Training.
 
 {% content-ref url="../training/" %}

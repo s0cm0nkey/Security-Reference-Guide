@@ -12,7 +12,6 @@ Web App Hacking covers methodology, web technologies, web-specific tooling, and 
 {% tab title="Guides" %}
 * [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - Comprehensive guide to testing the security of web applications and web services created by the OWASP foundation.
   * [OWASP Top Ten](https://owasp.org/www-project-top-ten/) - Guide to the top ten most common vulnerabilities encountered in web app pentesting.
-  * [OWASP API Security Top 10](https://owasp.org/API_Security) - Focuses on the top ten vulnerabilities in API security.
   * [OWASP Cryptographic Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html) - Guidance for protecting stored secrets and sensitive data.
   * [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) - Guidance for access control and authorization design.
   * [CREST OVS Programme](https://www.crest-approved.org/membership/crest-ovs-programme/) - CREST's new application security standard built with OWASP ASVS.
@@ -37,7 +36,6 @@ There is a bug bounty focused search engine at [BugBountyHunting.com](https://ww
 * [Bug Bounty Methodology v1.0](https://eforensicsmag.com/bug-bounty-methodology-methodology-toolkit-tips-tricks-blogs-v-1-0-by-sanyam-chawla/)
 * [Bug Bounty Methodology v2.0](https://eforensicsmag.com/bug-bounty-methodology-ttp-tacticstechniques-and-procedures-v-2-0/)
 * [Web Fuzzers Comparison](https://pentestbook.six2dez.com/others/web-fuzzers-comparision)
-* [Bug Bounty Recon - Scope](https://github.com/daffainfo/AllAboutBugBounty/blob/master/Recon/Scope.md)
 * _Operator Handbook: Web_Exploit - pg.318_
 {% endtab %}
 
@@ -75,8 +73,6 @@ There is a bug bounty focused search engine at [BugBountyHunting.com](https://ww
 * [https://www.intigriti.com](https://www.intigriti.com)
 * [https://www.zerocopter.com/](https://www.zerocopter.com/)
 * [https://www.yeswehack.com/](https://www.yeswehack.com/)
-* [https://www.antihack.me/](https://www.antihack.me/)
-* [https://securebug.se/](https://securebug.se/)
 * [https://www.openbugbounty.org/](https://www.openbugbounty.org/)
 * [https://security.apple.com/](https://security.apple.com/)
 {% endtab %}

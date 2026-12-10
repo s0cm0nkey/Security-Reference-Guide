@@ -28,4 +28,3 @@ These resources may still explain useful concepts, but they reference older Powe
 
 * [Layman's Guide to PowerShell 2.0 Remoting](https://ravichaganti.com/ebooks/AlaymansguidetoPowerShell2remotingv2.pdf)
 * [Mastering PowerShell v2](http://community.idera.com/powershell/powertips/b/ebookv2#pi619PostSortOrder=Ascending)
-* [PowerShell 2.0 - One CMDLET At A Time](http://www.jonathanmedd.net/wp-content/uploads/2010/09/PowerShell_2_One_Cmdlet_at_a_Time.pdf)

@@ -58,10 +58,8 @@
 
 ### Server/Endpoint&#x20;
 
-* [Zempirians Vulnerable VM platform](https://training.zempirians.com/start/here) - Pre-vulnerable environments and challenges for training the public to hack.
 * [https://metasploit.help.rapid7.com/docs/metasploitable-2](https://metasploit.help.rapid7.com/docs/metasploitable-2)&#x20;
   * [https://metasploit.help.rapid7.com/docs/metasploitable-2-exploitability-guide](https://metasploit.help.rapid7.com/docs/metasploitable-2-exploitability-guide)&#x20;
-* [OWASP Serverless Goat](https://owasp.org/www-project-serverless-goat/)
 
 ### Cloud
 

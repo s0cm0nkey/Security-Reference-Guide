@@ -57,6 +57,5 @@
 
 * [Java Deserialization CheatSheet](https://github.com/GrrrDog/Java-Deserialization-Cheat-Sheet)
 * [https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/](https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/)
-* [https://blog.websecurity.com/2017/2/hacking-node-serialize.html](https://blog.websecurity.com/2017/2/hacking-node-serialize.html)
 * [https://xapax.github.io/security/#attacking\_web\_applications/deserialization\_attacks/](https://xapax.github.io/security/#attacking\_web\_applications/deserialization\_attacks/)
 * [https://cheatsheetseries.owasp.org/cheatsheets/Deserialization\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Deserialization\_Cheat\_Sheet.html)

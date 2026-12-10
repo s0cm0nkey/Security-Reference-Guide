@@ -7,7 +7,6 @@ The leading web application testing tool on the market. Burp has a free Communit
 {% tabs %}
 {% tab title="Guides and Support Tools" %}
 * [Burp Commander](https://github.com/pentestgeek/burpcommander) - Ruby command-line interface to Burp Suite's REST API
-* [https://burpsuite.guide/](https://burpsuite.guide/) - Get information on the usage of extensions along with other tips and tricksc
 * [https://www.blackhillsinfosec.com/using-simple-burp-macros-to-automate-testing/](https://www.blackhillsinfosec.com/using-simple-burp-macros-to-automate-testing/)
 * [https://portswigger.net/support/using-burp-suites-engagement-tools](https://portswigger.net/support/using-burp-suites-engagement-tools)
 * SANS Burp Cheat Sheet - [https://sansorg.egnyte.com/dl/x19ByeTOpS](https://sansorg.egnyte.com/dl/x19ByeTOpS)

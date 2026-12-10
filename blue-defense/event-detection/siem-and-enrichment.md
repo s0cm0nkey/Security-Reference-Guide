@@ -20,7 +20,6 @@ Use this page for SIEM platforms and enrichment techniques used during alert tri
 
 Splunk is the industry leader in data mining and security monitoring. It is an incredible tool, with unparalleled ability to parse, correlate, and present your data, as well as an unparalleled price tag!
 
-* [SplunkTools](https://github.com/dstaulcu/SplunkTools) - A collection of scripts useful in management of Splunk deployment
 * [Fuzzy Searching for Splunk](https://splunkbase.splunk.com/app/3109/)
 
 ## Data Enrichment

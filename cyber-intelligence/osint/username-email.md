@@ -57,6 +57,7 @@ Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-
   * [Holehe GitHub](https://github.com/megadose/holehe) - CLI tool for checking email registration across 120+ platforms
 * [EmailRep.io](https://emailrep.io/) - Query email reputation and registration data across multiple platforms
 * [OSINT Industries](https://osint.industries/) - Email and username lookup across breaches and online accounts
+* [Phonebook.cz](https://phonebook.cz/) - Intelligence X advertises email and domain lookup with a paid license.
 
 </details>
 
@@ -85,7 +86,6 @@ Use these tools when you have identified a target but need to discover their ema
 
 * [Hunter.io](https://hunter.io/) - Discover email addresses by company name or domain (free tier has limited searches)
 * [Voila Norbert](https://www.voilanorbert.com/) - Email discovery service using company name or individual details (now VoilaNorbert by Kaspr, requires account)
-* [Clearbit Connect](https://connect.clearbit.com/) - Powerful email discovery tool (Chrome extension required, limited free searches)
 * [Email Format](https://www.email-format.com/) - Identify email address format patterns used by specific companies or domains
 * [Snov.io Email Finder](https://snov.io/email-finder) - Locate employee email addresses using domain names (requires account for full functionality)
 * [RocketReach](https://rocketreach.co/) - Professional email finder with extensive database (limited free searches)
@@ -112,7 +112,6 @@ Verify whether an email address is valid and actively registered before conducti
 <summary>CLI Email Intelligence Tools</summary>
 
 * [TheHarvester](https://github.com/laramies/theharvester) - Industry-standard tool for email intelligence gathering that aggregates information from numerous sources. Supports API integration with services like Censys and Shodan (API keys required). Highly effective when combined with web-based tools listed above.
-* [Infoga](https://github.com/m4ll0k/Infoga) - Gathers comprehensive email account information (IP address, hostname, country) from multiple public sources including search engines, PGP key servers, and Shodan. Includes breach detection via haveibeenpwned.com API. Note: Repository not actively maintained but tool remains functional.
 * [email2phonenumber](https://github.com/martinvigo/email2phonenumber) - OSINT tool for obtaining a target's phone number from their email address through Google services correlation. Note: Effectiveness has decreased due to Google privacy changes.
 * [GHunt](https://github.com/mxrch/GHunt) - Google account information scraper that extracts publicly available data from Google accounts (actively maintained)
 * [h8mail](https://github.com/khast3x/h8mail/) - Email OSINT and password breach hunting tool supporting both local and premium service searches. Features related email tracking and correlation. (Note: Some data sources may require updates)
@@ -196,7 +195,6 @@ site:pastebin.com "@company.com"
 These tools were previously included but are now deprecated, shut down, or have become unreliable. They are kept here for historical reference.
 
 **Email Enumeration:**
-* [Phonebook.cz](https://phonebook.cz/) - Service has been shut down and is no longer accessible. Consider using IntelligenceX or Hunter.io as alternatives.
 * [EmailCrawlr](https://emailcrawlr.com/) - Service appears to be offline or unreliable. Use Hunter.io or Apollo.io instead.
 * [Public Mail Records](https://publicemailrecords.com/) - Service reliability has declined significantly.
 * [Skymem](http://www.skymem.info/) - Mailing list archive search service that is outdated and no longer maintained reliably.
@@ -206,7 +204,6 @@ These tools were previously included but are now deprecated, shut down, or have 
 
 **Username Search:**
 * [Stalker](https://gitlab.com/Pxmme/stalker) - GitLab repository appears inactive; tool may not be maintained.
-* [finduser](https://github.com/xHak9x/finduser) - Repository archived and no longer maintained. Use Sherlock, Maigret, or Blackbird instead.
 
 **Note:** When a tool becomes unavailable, consider using comprehensive frameworks like SpiderFoot or Recon-ng which aggregate multiple data sources and are regularly maintained.
 

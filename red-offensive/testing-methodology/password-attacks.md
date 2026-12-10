@@ -23,7 +23,6 @@ description: Password1234!
 * [http://www.phenoelit.org/dpl/dpl.html](http://www.phenoelit.org/dpl/dpl.html)
 * [https://cirt.net/passwords](https://cirt.net/passwords)
 * [https://192-168-1-1ip.mobi/default-router-passwords-list](https://192-168-1-1ip.mobi/default-router-passwords-list)
-* [http://www.defaultpassword.com/](http://www.defaultpassword.com/)
 {% endtab %}
 
 {% tab title="WordLists" %}
@@ -69,7 +68,6 @@ Hashcat rules are maintained in the Hashcat tab below.
 
 * [SprayingToolkit](https://github.com/byt3bl33d3r/SprayingToolkit) - Scripts to make password spraying attacks against Lync/S4B, OWA & O365 a lot quicker, less painful and more efficient
 * [Trident](https://github.com/praetorian-inc/trident) - automated password spraying tool
-  * [https://hakin9.org/trident-automated-password-spraying-tool/](https://hakin9.org/trident-automated-password-spraying-tool/)
 * [CredKing](https://github.com/ustayready/CredKing) - Spray with AWS Lambda
 * [Fireprox](https://github.com/ustayready/fireprox) - Spray with AWS proxies
 * [SharpHose](https://github.com/ustayready/SharpHose) - C# spray utility for Cobalt Strike
@@ -119,7 +117,6 @@ Reference
 * [https://gpuhash.me/](https://gpuhash.me/)
 * [https://crack.sh/](https://crack.sh/)
 * [https://passwordrecovery.io/](https://passwordrecovery.io/)
-* [http://cracker.offensive-security.com/](http://cracker.offensive-security.com/)
 {% endtab %}
 
 {% tab title="Offline Cracking" %}
@@ -127,7 +124,6 @@ Reference
 * [Password Analysis and Cracking Kit ](https://github.com/iphelix/PACK)- Collection of utilities for analyzing passwords for cracking and guessing
 * MDXFind - the CPU-based hash-cracking tool
   * [Tech Solvency - MDXfind mirror](https://www.techsolvency.com/pub/bin/mdxfind/)&#x20;
-  * [MDXfind Bible | Infosec and Password Cracking Blog](https://0xln.pw/MDXfindbible)
   * _Operator Handbook: MDXFind - pg. 195_
 * [Ciphey](https://github.com/Ciphey/Ciphey) - Fully automated decryption/decoding/cracking tool using natural language processing & artificial intelligence, along with some common sense.
 * [MD5 Decrypt](https://md5decrypt.net/en/) - Online hash lookup and hash conversion utility.
@@ -215,7 +211,6 @@ $ hashcat -m 500 -a 0 -o output.txt -remove hashes.txt /usr/share/wordlists/rock
 * [Medusa](http://h.foofus.net/?page\_id=51) -  Medusa is a speedy, parallel, and modular, login brute-forcer. The goal is to support as many services which allow remote authentication as possible.
 * [Crowbar](https://github.com/galkan/crowbar) - Crowbar **** _(formally known as Levye)_ is a brute forcing tool that can be used during penetration tests. It was developed to brute force some protocols in a different manner according to other popular brute forcing tools.
   * [https://www.kali.org/tools/crowbar/](https://www.kali.org/tools/crowbar/)
-* [WBruter](https://github.com/wuseman/WBRUTER) - wbruter is is the first tool which has been released as open source wich can guarantee 100% that your pin code will be cracked as long as usb debugging has been enable. wbruter also includes some other brute methods like dictionary attacks for gmail, ftp, rar, zip and some other file extensions.
 
 </details>
 

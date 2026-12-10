@@ -40,14 +40,12 @@ Training, CTFs, labs, and course links have moved to Training.
   * [atc-data GitHub](https://github.com/atc-project/atc-data)
 * [CERT Société Générale IRM](https://github.com/certsocietegenerale/IRM) - Public incident response methodologies.
 * [SANS Incident Handler's Handbook](https://www.sans.org/reading-room/whitepapers/incident/incident-handlers-handbook-33901)
-* [SANS Incident Response Process](https://www.sans.org/posters/incident-response-cycle/) - Preparation, identification, containment, eradication, recovery, and lessons learned.
 * [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) - Computer Security Incident Handling Guide.
 * [Exabeam Incident Response Guide](https://www.exabeam.com/incident-response/steps/)
 * [Zeltser DDoS Incident Cheat Sheet](https://zeltser.com/ddos-incident-cheat-sheet/)
 * [Syntax IR Playbooks](https://gitlab.com/syntax-ir/playbooks#ir-playbooks)
 * [Microsoft Incident Response Playbooks](https://learn.microsoft.com/en-us/security/compass/incident-response-playbooks)
   * [Azure AD Incident Response PowerShell Module](https://github.com/AzureAD/Azure-AD-Incident-Response-PowerShell-Module)
-  * [Incident Response in a Microsoft Cloud Environment](https://m365internals.com/2021/04/17/incident-response-in-a-microsoft-cloud-environment/)
 
 ## Report Writing and Documentation
 
@@ -156,8 +154,8 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
   * [X-Ways X-Tensions](https://www.x-ways.net/forensics/x-tensions/)
   * [CrowdStrike X-Ways YARA Scanner](https://github.com/CrowdStrike/xwf-yara-scanner)
   * [X-Ways Imager](https://www.x-ways.net/imager/index-m.html)
-* [FTK](https://www.exterro.com/forensic-toolkit) - Commercial forensic suite.
-  * [FTK Imager](https://www.exterro.com/ftk-imager)
+* [FTK](https://www.exterro.com/digital-forensics-software/ftk-forensic-toolkit) - Commercial forensic suite.
+  * [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager)
 * [The Sleuth Kit](https://www.kali.org/tools/sleuthkit/)
   * [sleuthkit.org](http://www.sleuthkit.org/sleuthkit/)
 * [NTDSxtract](https://github.com/csababarta/ntdsxtract) - Active Directory forensic framework.
@@ -197,7 +195,7 @@ Useful extraction and recovery tools:
 
 Forensic imaging:
 
-* [FTK Imager](https://www.exterro.com/ftk-imager)
+* [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager)
 * [dd](https://man7.org/linux/man-pages/man1/dd.1.html)
 * [dc3dd](https://www.kali.org/tools/dc3dd/)
 * [dcfldd](https://www.kali.org/tools/dcfldd/)
@@ -220,7 +218,6 @@ Windows, Linux, and macOS command references are linked above. macOS artifact re
 * [Mac OS X 10.11 Forensics Wiki](https://forensicswiki.org/wiki/Mac_OS_X_10.11_\(ElCapitan\)_-_Artifacts_Location) - Legacy macOS artifact reference.
 * [macOS Forensics Artifacts Spreadsheet](https://docs.google.com/spreadsheets/d/1X2Hu0NE2ptdRj023OVWIGp5dqZOw-CfxHLOW_GNGpX8/edit#gid=1317205466)
 * [osxcollector](https://github.com/Yelp/osxcollector)
-* [automactc](https://github.com/CrowdStrike/automactc)
 * [Mac4n6](https://www.mac4n6.com/)
 * [mac_apt](https://github.com/ydkhatri/mac_apt)
 * [The Mitten Mac Tools](https://themittenmac.com/tools/)

@@ -15,7 +15,6 @@ Documents.html is a tool that enables you to search for various file types assoc
 * [Google Custom Search Engine for Documents](https://cse.google.com/cse?cx=001580308195336108602:vvchyaurf\_4#gsc.tab=0)
 * [PowerMeta](https://github.com/dafthack/PowerMeta) - PowerMeta searches for publicly available files hosted on various websites for a particular domain by using specially crafted Google, and Bing searches. It then allows for the download of those files from the target domain. After retrieving the files, the metadata associated with them can be analyzed by PowerMeta. Some interesting things commonly found in metadata are usernames, domains, software titles, and computer names.
 * [goofile](https://www.kali.org/tools/goofile/) - Use this tool to search for a specific file type in a given domain.
-* [FilePhish](https://cartographia.github.io/FilePhish/) - A simple OSINT Google query builder for fast and easy document and file discovery.
 * [MetaFinder](https://github.com/Josue87/MetaFinder) - Search for documents in a domain through Search Engines (Google, Bing and Baidu). The objective is to extract metadata
 * [Archive.org Wayback Machine](https://web.archive.org/) - Access historical versions of websites and documents that may no longer be publicly available. Essential for finding deleted or modified content.
 * [FOCA](https://github.com/ElevenPaths/FOCA) - Fingerprinting Organizations with Collected Archives. Extracts metadata and hidden information from documents.
@@ -34,7 +33,6 @@ Local helper copy: [Documents.html](https://github.com/s0cm0nkey/Security-Refere
 * [GrayHatWarfare](https://buckets.grayhatwarfare.com/) - Search for publicly accessible AWS S3 buckets, Azure blobs, and Google Cloud Storage buckets.
 * [MS Azure Portal](https://ms.portal.azure.com/) - Search for public blobs
 * [https://osint.sh/buckets/](https://osint.sh/buckets/) - Find public AWS and Azure buckets and documents via keyword.
-* [https://www.gdrivesearch.com/](https://www.gdrivesearch.com/) - A simple and fast tool that allows you to search Google Drive for files.
 * [https://www.reddit.com/r/opendirectories/](https://www.reddit.com/r/opendirectories/) - Unprotected directories of pics, vids, music, software and otherwise interesting files.
 
 </details>
@@ -44,7 +42,6 @@ Local helper copy: [Documents.html](https://github.com/s0cm0nkey/Security-Refere
 <summary>Article, Presentation, and Book search</summary>
 
 * [https://libgen.rs/](https://libgen.rs/) - This is the largest free library in human history. Giving the world free access to over 84 million scholarly journals, over 6.6 million academic and general-interest books, over 2.2 million comics, and over 381 thousand magazines. Commonly referred to as "Libgen" for short. Libgen has zero regard for copyright.
-* [Sci-Hub](https://sci-hub.se/) - A "shadow library" that provides free access to millions of research papers and books by bypassing paywalls. Note: Domain frequently changes due to legal actions. Current mirrors can be found via search engines. Sci-Hub has zero regard for copyright.
 * [https://the-eye.eu/public](https://the-eye.eu/public) - An open directory data archive dedicated to the long-term preservation of any and all data including websites, books, games, software, video, audio, other digital-obscura and ideas. Currently hosts over 140TB of data for free.
   * [https://eyedex.org](https://eyedex.org) - A searchable index of the-eye.eu. Much faster than manually digging through subfolders or using Google dorks.
 * [https://doaj.org](https://doaj.org) - Search over 16,000 journals, over 6.5 million articles in 80 different languages from 129 different countries.
@@ -67,10 +64,7 @@ Michael Bazzell's **Images.html** and **Videos.html** tools help search for visu
 * [FotoForensics](https://fotoforensics.com/) - Free and public photo forensics tools.
 * [https://www.imageforensic.org/](https://www.imageforensic.org/) - Image Metadata Analysis tool
 * [https://github.com/GuidoBartoli/sherloq](https://github.com/GuidoBartoli/sherloq) - An open-source digital image forensic toolset
-* [https://www.peteyvid.com/](https://www.peteyvid.com/) - A video and audio search engine that searches over 70 different platforms.
-* [CameraTrace](http://www.cameratrace.com/trace)  - Trace the location a camera has been by the metadata it embeds in photos that end up on the internet.
 * [ExifTool](https://exiftool.org/) - Platform-independent library and command-line application for reading, writing and editing metadata in a wide variety of files.
-* [Jeffrey's Image Metadata Viewer](http://exif.regex.info/exif.cgi) - Online tool for viewing and analyzing image metadata.
 * [Metadata Remover Image Metadata Viewer](https://metadataremover.ai/metadata-viewer) - Browser-based viewer for EXIF, GPS, XMP, IPTC, and supported image provenance metadata.
 * [InVID/WeVerify](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) - Browser plugin for video and image verification, useful for detecting manipulated media.
 
@@ -89,7 +83,6 @@ Michael Bazzell's **Images.html** and **Videos.html** tools help search for visu
 * [Pixsy](https://pixsy.com) — allows to upload pictures from computer, social networks or cloud storages, and then search for their duplicates and check if they are copyrighted
 * [Image Search Assistant](https://chrome.google.com/webstore/detail/image-search-assistant/kldhhobmmejaeaiilomaibhjlcfpceac/related) — searches for a picture, screenshot or fragment of a screenshot in several search engines and stores at once
 * [openi.nlm.nih.gov](https://openi.nlm.nih.gov/gridquery) — Reverse image search engine for scientific and medical images
-* [DepositPhotos Reverse Image Search](https://ru.depositphotos.com/search/by-images.html) — tool for reverse image search (strictly from DepositPhoto's collection of 222 million files).
 * [EveryPixel](https://www.everypixel.com/) — Reverse image search engine. Search across 50 leading stock images agencies. It's possible to filter only free or only paid images.
 * [https://tineye.com/](https://tineye.com/) - Image search engine.
 
@@ -112,8 +105,6 @@ Michael Bazzell's **Images.html** and **Videos.html** tools help search for visu
 
 Clothing/Shopping
 
-* [Searchbyimage.app](https://searchbyimage.app/) — search clothes in online shops
-* [Aliseeks.com](https://www.aliseeks.com/search) — search items by photo in AliExpress and Ebay
 * [lykdat.com](https://lykdat.com/) — clothing reverse image search services
 
 </details>
@@ -175,7 +166,6 @@ Local helper copy: [Breaches.html](https://github.com/s0cm0nkey/Security-Referen
 
 * [Search WikiLeaks](https://search.wikileaks.org/)&#x20;
 * [Cryptome](https://cryptome.org/) - Archive of publicly leaked documents since 1996. Usually government and intelligence-related.
-* [Breach Alarm Sources](https://breachalarm.com/sources) - Comprehensive, easy-to-read list tracking known data breaches.
 * [Firefox Monitor](https://monitor.firefox.com/) - Mozilla's free breach monitoring service. Checks if your accounts appear in known data breaches and provides alerts for new breaches. Powered by Have I Been Pwned data.
 * [Analysis Information Leak framework](https://github.com/ail-project/ail-framework) - AIL is a modular framework to analyze potential information leaks from unstructured data sources like pastes from Pastebin or similar services or unstructured data streams.
 * [breach-parse](https://github.com/hmaverickadams/breach-parse) - A tool for parsing breached passwords by The Cyber Mentor. Repo also contains large breach data collections.
@@ -216,7 +206,6 @@ You can manually parse these by user or subject but there are some handy tools t
 * [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Actively maintained and recommended. Searches git repositories for secrets across commit history and branches. Features 700+ credential detectors, high-entropy string detection, and verification of findings.
 * [Gitleaks](https://www.kali.org/tools/gitleaks/) - Fast SAST tool for detecting hardcoded secrets like passwords, API keys, and tokens in git repos. Supports custom rules and integrates with CI/CD pipelines.
 * [GitDorker](https://github.com/obheda12/GitDorker) - Python tool to scrape secrets from GitHub using an extensive dork repository. Useful for automated GitHub reconnaissance.
-* [Repo Supervisor](https://github.com/auth0/repo-supervisor) - Find secrets and passwords in your code&#x20;
 * [Watchman](https://papermtn.co.uk/gitlab-github-watchman/) - Git change monitor&#x20;
 * [https://grep.app/](https://grep.app/) - A search engine for contents of Git Repos
 * [gitoops](https://github.com/ovotech/gitoops) - GitOops is a tool to help attackers and defenders identify lateral movement and privilege escalation paths in GitHub organizations by abusing CI/CD pipelines and GitHub access controls.
@@ -287,7 +276,6 @@ The following tools are no longer maintained, have been shut down, or have bette
 * [WeLeakInfo.to](https://weleakinfo.to/) - Seized by law enforcement in 2020. Was a major breach database search site.
 * [BreachForums at breached.to](https://breached.to/) - Seized/disrupted and no longer a stable source. Breach forums frequently rebrand or move domains; verify current legal and safety implications before researching any successor.
 * [GhostProject.fr](https://ghostproject.fr/) - Free breach database search (Site frequently unavailable/unreliable)
-* [MyPwd.io](https://mypwd.io/) - Password leak monitoring (Service status unreliable)
 * [pwd query](https://pwdquery.xyz/) - Password breach checking (Site frequently down)
 
 </details>
@@ -297,7 +285,6 @@ The following tools are no longer maintained, have been shut down, or have bette
 <summary>Deprecated Paste Search Tools</summary>
 
 * [Pastebin.ga](https://pastebin.ga/) - Multi-paste site search (Site defunct)
-* [PasteLert](https://andrewmohawk.com/pasteLert/) - Paste monitoring service (Service no longer maintained)
 
 </details>
 
@@ -316,6 +303,5 @@ The following tools are no longer maintained, have been shut down, or have bette
 
 <summary>Deprecated Presentation Tools</summary>
 
-* [Slideshare-downloader](https://slideshare-downloader.herokuapp.com/) - Heroku free tier deprecated, service may be unreliable
 
 </details>

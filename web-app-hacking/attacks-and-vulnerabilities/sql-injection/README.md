@@ -14,14 +14,12 @@
 * [https://cheatsheetseries.owasp.org/cheatsheets/SQL\_Injection\_Prevention\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/SQL\_Injection\_Prevention\_Cheat\_Sheet.html)
 * [https://pentestbook.six2dez.com/enumeration/web/sqli](https://pentestbook.six2dez.com/enumeration/web/sqli)
 * [https://github.com/kleiton0x00/Advanced-SQL-Injection-Cheatsheet](https://github.com/kleiton0x00/Advanced-SQL-Injection-Cheatsheet)
-* [https://www.pcwdld.com/sql-cheat-sheet](https://www.pcwdld.com/sql-cheat-sheet)
 * _SQL Injection Vulnerabilities - Bug Bounty Hunting Essentials, pg 29_
 {% endtab %}
 
 {% tab title="Payload Cheatsheets" %}
 * [https://portswigger.net/web-security/sql-injection/cheat-sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet)
 * [https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection)
-* [https://github.com/payloadbox/sql-injection-payload-list/](https://github.com/payloadbox/sql-injection-payload-list/)
 * [https://websec.ca/kb/sql\_injection](https://websec.ca/kb/sql\_injection)
 * [Pentestmonkey SQL injection cheat sheets](http://pentestmonkey.net/category/cheat-sheet/sql-injection) - Older but still widely referenced.
 * [https://www.codecademy.com/articles/sql-commands](https://www.codecademy.com/articles/sql-commands)
@@ -251,7 +249,6 @@ An input field may restrict the usage of certain datatypes and/or words/punctuat
     • Query with bypassed password field\
     &#x20;◇ `SELECT * FROM users WHERE username = 'administrator'--' AND password = ''`
 * [https://pentestlab.blog/2012/12/24/sql-injection-authentication-bypass-cheat-sheet/](https://pentestlab.blog/2012/12/24/sql-injection-authentication-bypass-cheat-sheet/)
-* [http://www.securityidiots.com/Web-Pentest/SQL-Injection/bypass-login-using-sql-injection.html](http://www.securityidiots.com/Web-Pentest/SQL-Injection/bypass-login-using-sql-injection.html)
 * [https://portswigger.net/web-security/sql-injection/lab-login-bypass](https://portswigger.net/web-security/sql-injection/lab-login-bypass)
 
 </details>

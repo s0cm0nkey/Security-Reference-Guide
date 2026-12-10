@@ -8,6 +8,8 @@ description: INTRODUCTION TO SECURE COMMUNICATION - TOR, HTTPS, SSL
 
 Last Updated 2014
 
+The original text describes LocalBitcoins as an active marketplace. Its operator has [closed the service](https://localbitcoins.com/service_closure/webview/).
+
 #### By: Jolly Roger
 
 ## INTRODUCTION TO SECURE COMMUNICATION - TOR, HTTPS, SSL
@@ -990,7 +992,7 @@ The options of buying Bitcoins are as follows.\
 \
 1\. Sign up at an exchange online. Some popular exchanges are MT Gox, BTC­E, BitStamp and Coinbase The downside of purchasing Bitcoins at these exchanges, are that you need to verify your identity with them by means of submitting documents such as a driver's license or passport and a utility bill. If you are able to get past this first obstacle, then you need to find a way to get money into the account. Exchanges generally only accept wire transfers as a way to fund your account, but some of them offer a way of transferring money directly from your bank account. You can obviously see that by doing this you are exposing your true identity to the exchanges in one way or another, if not at the very least your location.\
 \
-2\. LocalBitcoins.com\
+2\. `LocalBitcoins.com`\
 LocalBitcoins offers a way for you to find a person in your local area, or if you want to go to another state or province to meet up with someone further away from you, you can choose where to look for people in that area selling Bitcoins either online (bank transfer or cash deposit) or meet them for cash in person. Traders have reputation lists, similar to a feedback score on eBay and you can find a trader who has a good reputation to buy off of. You send in a trade request and once the seller has received the money, he can release the Bitcoins from LocalBitcoins and they are sent to your wallet. Some people have expressed concern that law enforcement may act as buyers and sellers on LocalBitCoins, but it does not matter if this is the case in my opinion as long as you are not looking to buy large amounts. You can also, if you want, communicate with the buyer over email, arrive from public transportation, wear a hat, and all sorts of secret agent type tricks to try and conceal your identity. Wear a wig if you are super paranoid.\
 \
 3\. Use a Bitcoin ATM\
@@ -1597,13 +1599,13 @@ hxxps://localbitcoins.com/forums/#!/regional/uk#a­dangerous­new­scamming­tr\
 So, another recommendation if you are dealing with cash often is to get yourself some currency detection pens and a black light to check the bills for hidden logos. A quick search online will give you an idea of what to look for in the currency your country uses. Here is one more story about counterfeit money.\
 \
 Quote\
-I occasionally trade bitcoins via localbitcoins.com, to ensure that I have a good feel for the liquidity of the market and the ability to exit at will. I've never had any problems before.\
+I occasionally trade bitcoins via `localbitcoins.com`, to ensure that I have a good feel for the liquidity of the market and the ability to exit at will. I've never had any problems before.\
 \
 Last week, I responded to a request to buy $500 worth of bitcoin, via a local buyer here in San Francisco.\
 \
 Nothing unusual about the meet, or the buyer, other than the fact that he wanted to find a contact for regular and higher amount buys. I think he was trying to get me to increase the amount.\
 \
-Anyhow, I had funded $500 in bitcoins, in escrow with localbitcoins.com and we sat down to do the trade. He gave me 25 x $20 bills, which I counted. The bills felt a bit stiff, like brand new bills from an ATM. I looked at them carefully (or so I thought) and they seemed real. I pocketed the money and moved on.\
+Anyhow, I had funded $500 in bitcoins, in escrow with `localbitcoins.com` and we sat down to do the trade. He gave me 25 x $20 bills, which I counted. The bills felt a bit stiff, like brand new bills from an ATM. I looked at them carefully (or so I thought) and they seemed real. I pocketed the money and moved on.\
 \
 Fast forward three days later, I go out with a friend. Just before leaving the house, I grab a few $20s and put them in my wallet. At the first bar I paid for a drink, the bartender cam running out 5 min later into the bar area to find me. He showed me the bill I had given him, said "this is fake, it fell apart when it got wet". True enough, the bill had not held up to water like a normal bill. I showed him the other money I had on me and he confirmed it was all fake, except for one $20 I had from before. So I paid for my drink with the real money and left.\
 \
@@ -1677,7 +1679,7 @@ User requested nearly $2k CAD worth of bitcoins using my localbitcoins ad.\
 \
 Immediately asked to move the conversation to text messaging, asked me “how many coins I have in there (localbitcoins wallet)” then (after some dawdling and chitchat) asked me to “check out and read his other localbitcoins ad first”.\
 \
-Included was a URL to localbitcoinis.com with an ad url long enough I know this was copy/pasted and not a typo.\
+Included was a URL to `localbitcoinis.com` with an ad url long enough I know this was copy/pasted and not a typo.\
 \
 A quick WHOIS reveals a domain by proxy, but some google­fu on the contact telephone number registered to the domain reveals that domains related to this phone number have been involved in other scams.\
 \
@@ -1696,21 +1698,21 @@ Here is a simple copy and paste story you should be aware of.\
 Quote\
 State authorities in Florida on Thursday announced criminal charges targeting three men who allegedly ran illegal businesses moving large amounts of cash in and out of the Bitcoin virtual currency. Experts say this is likely the first case in which Bitcoin vendors have been prosecuted under state anti­money laundering laws, and that prosecutions like these could shut down one of the last remaining avenues for purchasing Bitcoins anonymously.\
 \
-Working in conjunction with the Miami Beach Police Department and the Miami­Dade State Attorney’s office, undercover officers and agents from the U.S. Secret Service’s Miami Electronic Crimes Task Force contacted several individuals who were facilitating high­dollar transactions via localbitcoins.com, a site that helps match buyers and sellers of the virtual currency so that transactions can be completed face­to­face.\
+Working in conjunction with the Miami Beach Police Department and the Miami­Dade State Attorney’s office, undercover officers and agents from the U.S. Secret Service’s Miami Electronic Crimes Task Force contacted several individuals who were facilitating high­dollar transactions via `localbitcoins.com`, a site that helps match buyers and sellers of the virtual currency so that transactions can be completed face­to­face.\
 \
-One of those contacted was a localbitcoins.com user nicknamed “Michelhack.” According to this user’s profile, Michelhack has at least 100 confirmed trades in the past six months involving more than 150 Bitcoins (more than $110,000 in today’s value), and a 99 percent positive “feedback” score on the marketplace. The undercover agent and Michelhack allegedly arranged a face­to­face meeting and exchanged a single Bitcoin for $1,000, a price that investigators say included an almost 17 percent conversion fee.\
+One of those contacted was a `localbitcoins.com` user nicknamed “Michelhack.” According to this user’s profile, Michelhack has at least 100 confirmed trades in the past six months involving more than 150 Bitcoins (more than $110,000 in today’s value), and a 99 percent positive “feedback” score on the marketplace. The undercover agent and Michelhack allegedly arranged a face­to­face meeting and exchanged a single Bitcoin for $1,000, a price that investigators say included an almost 17 percent conversion fee.\
 \
 According to court documents, the agent told Michelhack that he wanted to use the Bitcoins to purchase stolen credit cards online. After that trust­building transaction, Michelhack allegedly agreed to handle a much larger deal: Converting $30,000 in cash into Bitcoins.\
 \
 Investigators had little trouble tying that Michelhack identity to 30­year­old Michell Abner Espinoza of Miami Beach. Espinoza was arrested yesterday when he met with undercover investigators to finalize the transaction. Espinoza is charged with felony violations of Florida’s law against unlicensed money transmitters – which prohibits “currency or payment instruments exceeding $300 but less than $20,000 in any 12­month period” — and Florida’s anti­money laundering statutes, which prohibit the trade or business in currency of more than $10,000.\
 \
-Police also conducted a search warrant on his residence with an order to seize computer systems and digital media. Also arrested Thursday and charged with violating both Florida laws is Pascal Reid, 29, a Canadian citizen who was living in Miramar, Fla. Allegedly operating as proy33 on localbitcoins.com, Reid was arrested while meeting with an undercover agent to finalize a deal to sell $30,000 worth of Bitcoins.\
+Police also conducted a search warrant on his residence with an order to seize computer systems and digital media. Also arrested Thursday and charged with violating both Florida laws is Pascal Reid, 29, a Canadian citizen who was living in Miramar, Fla. Allegedly operating as proy33 on `localbitcoins.com`, Reid was arrested while meeting with an undercover agent to finalize a deal to sell $30,000 worth of Bitcoins.\
 \
 Documents obtained from the Florida state court system show that investigators believe Reid had 403 Bitcoins in his on­phone Bitcoin wallet alone — which at the time was the equivalent of approximately USD $316,000. Those same documents show that the undercover agent told Reid he wanted to use the Bitcoins to buy credit cards stolen in the Target breach.\
 \
-Nicholas Weaver, a researcher at the International Computer Science Institute (ICSI) and at the University of California, Berkeley and keen follower of Bitcoin­related news, said he is unaware of another case in which state law has been used against a Bitcoin vendor. According to Weaver, the Florida case is significant because localbitcoins.com is among the last remaining places that Americans can use to purchase Bitcoins anonymously.\
+Nicholas Weaver, a researcher at the International Computer Science Institute (ICSI) and at the University of California, Berkeley and keen follower of Bitcoin­related news, said he is unaware of another case in which state law has been used against a Bitcoin vendor. According to Weaver, the Florida case is significant because `localbitcoins.com` is among the last remaining places that Americans can use to purchase Bitcoins anonymously.\
 \
-“The biggest problem that Bitcoin faces is actually self­imposed, because it’s always hard to buy Bitcoins,” Weaver said. “The reason is that Bitcoin transactions are irreversible, and therefore any purchase of Bitcoins must be made with something irreversible — namely cash. And that means you either have to wait several days for the wire transfer or bank transfer to go through, or if you want to buy them quickly you pay with cash through a site like localbitcoins.com.”\
+“The biggest problem that Bitcoin faces is actually self­imposed, because it’s always hard to buy Bitcoins,” Weaver said. “The reason is that Bitcoin transactions are irreversible, and therefore any purchase of Bitcoins must be made with something irreversible — namely cash. And that means you either have to wait several days for the wire transfer or bank transfer to go through, or if you want to buy them quickly you pay with cash through a site like `localbitcoins.com`.”\
 \
 One very popular method of quickly purchasing Bitcoins — BitInstant — was shuttered last year. Last month, BitInstant CEO Charlie Shrem was arrested for money laundering, following allegations that he helped a man in Florida convert more than a million dollars in Bitcoins for use on the online drug bazaar Silk Road.\
 \
@@ -1718,7 +1720,7 @@ It’s still unclear how the defendants Espinoza and Reid were able to obtain so
 \
 There is nothing that links either defendant to the Silk Road trade. But it’s notable that a third individual charged with money laundering as part of this investigation — 28­year­old Canadian citizen Vincente Loyola — is currently serving a 12­month sentence at a U.S. federal detention center for narcotics trafficking.\
 \
-In any case, Weaver said he anticipates that more states will soon seek to crack down on high­dollar Bitcoin sellers on localbitcoins.com. “I’d expect many more state cases like this one because it will act to strangle the lifeblood of the online dark markets,” such as Silk Road, Weaver said. “If you want a significant amount of anonymous Bitcoins, right now this community is about the only mechanism still available.”\
+In any case, Weaver said he anticipates that more states will soon seek to crack down on high­dollar Bitcoin sellers on `localbitcoins.com`. “I’d expect many more state cases like this one because it will act to strangle the lifeblood of the online dark markets,” such as Silk Road, Weaver said. “If you want a significant amount of anonymous Bitcoins, right now this community is about the only mechanism still available.”\
 \
 News of the Florida actions comes on the heels of the arraignment of Ross Ulbricht — the alleged onetime owner of the Silk Road. Ulbricht was scheduled to be arraigned in New York today.\
 \

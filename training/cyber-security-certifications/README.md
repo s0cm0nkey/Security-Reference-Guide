@@ -7,7 +7,6 @@
 ![](<../../.gitbook/assets/image (28).png>)
 
 * [https://pauljerimy.com/security-certification-roadmap/](https://pauljerimy.com/security-certification-roadmap/)
-* [https://www.tlglearning.com/wp-content/uploads/2020/07/FBI\_CyberPage\_AdditionalCertificates.pdf](https://www.tlglearning.com/wp-content/uploads/2020/07/FBI\_CyberPage\_AdditionalCertificates.pdf)
 * [https://www.sans.org/cyber-security-skills-roadmap/](https://www.sans.org/cyber-security-skills-roadmap/)
 * [https://www.cisco.com/c/dam/en\_us/training-events/certifications/career-path.pdf](https://www.cisco.com/c/dam/en\_us/training-events/certifications/career-path.pdf)
 
@@ -51,7 +50,6 @@
   * [CompTIA Linux +](https://www.comptia.org/certifications/linux)&#x20;
     * [Exam Objectives](https://www.comptia.jp/pdf/comptia-linux-xk0-004-exam-objectives.pdf)
 * Windows
-  * [GIAC Certified Windows Security Administrator (GCWN)](https://www.giac.org/certifications/certified-windows-security-administrator-gcwn/) - The GIAC Certified Windows System Administrator (GCWN) certification validates a practitioner's ability to secure Microsoft Windows clients and servers. GCWN certification holders have the knowledge and skills needed to configure and manage the security of Microsoft operating systems and applications, including: PKI, IPSec, Group Policy, AppLocker, DNSSEC, PowerShell, and hardening Windows against malware and persistent adversaries.
 
 ### Specialized/Soft Skills
 
@@ -100,7 +98,6 @@
 * [Blue Team Level 1](https://securityblue.team/why-btl1/) - New to the certification scene, Security Blue Team has created a certification aimed at new or aspiring infosec professionals. This certification course will teach: Analysing and responding to phishing attacks, Performing forensics investigations to collect and analyse digital evidence, Using a SIEM platform to investigate malicious activity, Log and network traffic analysis including malware infections, Conducting threat actor research, and much more!
   * [Course Syllabus](https://securityblue.team/why-btl1/)
 * [Blue Team Level 2](https://securityblue.team/btl2/) - BLT2 is the next step for security training from the Security Blue Team.  This certification course will teach how to: Identify, analyze, prioritize, and remediate vulnerabilities to effectively reduce risk, Conduct static and dynamic malware analysis to gather indicators of compromise and document details of the malware’s purpose and utilized techniques, Writing SIEM detection rules and tuning them to ensure they’re as efficient as possible by conducting adversary emulation activities, and Perform threat hunts to detect adversaries that have already breached the perimeter.
-  * [Course Syllabus](https://securityblue.team/download/60210/)
 * [Offensive Security Defense Analyst: OSDA](https://www.offensive-security.com/soc200-osda/) - Learn the foundations of cybersecurity defense with Offensive Security’s new Security Operations and Defensive Analysis (SOC-200) course designed for job roles such as Security Operations Center (SOC) Junior Analysts and Threat Hunters.
 * [eLearn Security Web Defense Professional (eWDP)](https://elearnsecurity.com/product/ewdp-certification/) - The eLearnSecurity Web Defense Professional (eWDP) is a senior-level, practical web defense certification that proves a cyber security professional’s defense domain capabilities.
 
@@ -202,6 +199,5 @@
 * [Palo Alto](https://www.paloaltonetworks.com/services/education/certification)
 * [Fortinet](https://www.fortinet.com/training/cybersecurity-professionals)
 * [Citrix](https://training.citrix.com/learning/landing-badges/why-get-certified)
-* [Novell/SUSE](https://www.novell.com/docrep/documents/rnrma2y9fl/23583.pdf)
 * [Oracle](https://education.oracle.com/certification)
 * [IBM](https://www.securitylearningacademy.com/)

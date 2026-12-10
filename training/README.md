@@ -10,14 +10,12 @@ description: Cyber security training resources, courses, certifications, books, 
   * For complete newbies, start here.
 * [SANS New to Cyber Field Manual](https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/bltf17c3bc431e8fef1/6193f768d193b36297ef8540/N2C\_Field\_Manual\_Update.pdf) - The Ultimate Guide to Getting into Cyber
 * [https://www.cyberaces.org/courses.html](https://www.cyberaces.org/courses.html) - Free SANS intro to security course.
-* [EC Council Essential's Series](https://codered.eccouncil.org/essentials-series-bundle/) - The Essential Series includes three courses, each covering essential skills in [Network Defense](https://codered.eccouncil.org/essentials-series-bundle/#network-defense-essentials), [Ethical Hacking](https://codered.eccouncil.org/essentials-series-bundle/#ethical-hacking-essentials), and [Digital Forensics](https://codered.eccouncil.org/essentials-series-bundle/#digital-forensics-essentials). This introductory course series is designed for today's entry-level careers in information security, network defense, and digital forensics and is ideal for learners aspiring to pursue a career in cybersecurity.
 * [Cisco Networking Academy: Intro to Cyber Security](https://www.netacad.com/portal/web/self-enroll/c/course-1003729) - Learn how to protect your personal data and privacy online and in social media, and why more and more IT jobs require cybersecurity awareness and understanding. Receive a certificate of completion.
 * [Cisco Networking Academy: Cyber Security Essentials](https://www.netacad.com/portal/web/self-enroll/c/course-1003733) - Foundational knowledge and essential skills for all cybersecurity domains, including info security, systems sec, network sec, ethics and laws, and defense and mitigation techniques used in protecting businesses.
 * [https://www.hoppersroppers.org/training.html](https://www.hoppersroppers.org/training.html) - The training portion of the site is designed to teach core competencies and more importantly, provide a wide base of knowledge on how to find and use the resources available.
 * [MICS - Introduction to Cyber Security](https://www.mosse-institute.com/certifications/mics-introduction-to-cyber-security.html) - MICS teaches entry-level cyber security skills in domains such as open-source intelligence, security tools, operational security, network reconnaissance and threat hunting. Students who have successfully achieved their MICS Certification from MCSI can apply for winter/summer internships worldwide with the confidence that they have the competencies the industry is seeking.
 * [Cybersecurity 101: The Fundamentals of Cybersecurity by Crowdstrike.](https://www.crowdstrike.com/cybersecurity-101/)
 * [https://www.mandiant.com/mandiant-gives-back/free-cyber-defense-training](https://www.mandiant.com/mandiant-gives-back/free-cyber-defense-training) - Access free on-demand cyber defense training courses to advance your understanding of the six critical functions of cyber defense and learn how to activate them in your organization. This expert training is based on a new book published by Mandiant, titled The Defender’s Advantage, written by frontline cyber security experts from Mandiant’s strategic consulting and threat intelligence teams.
-* [https://www.edx.org/course/cs50s-introduction-to-computer-science](https://www.edx.org/course/cs50s-introduction-to-computer-science)
 * [https://missing.csail.mit.edu/](https://missing.csail.mit.edu/) - The missing CS semester
 
 <figure><img src="../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
@@ -65,7 +63,7 @@ This goes perfectly between Career resources and Training material as cyber cert
 * [Infosec\_Reference](https://github.com/rmusser01/Infosec\_Reference) - The only other reference with enough material to rival my own.
 * [Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/) - Huge repo of tools, guides, and other resources.
 * [JonnyBanana/Huge-Collection-of-CheatSheet](https://github.com/JonnyBanana/Huge-Collection-of-CheatSheet)
-* [https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md)
+* [Free programming books by language](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-langs.md)
 * [https://www.freetechbooks.com/](https://www.freetechbooks.com/)
 * [https://github.com/Aksheet10/Cyber-security-resources](https://github.com/Aksheet10/Cyber-security-resources)
 * [https://asecuritysite.com/](https://asecuritysite.com/) - Great Collections of training on different cyber related topics.
@@ -76,7 +74,6 @@ This goes perfectly between Career resources and Training material as cyber cert
 * IT/Cyber Law
   * [https://itlaw.wikia.org/wiki/The\_IT\_Law\_Wiki](https://itlaw.wikia.org/wiki/The\_IT\_Law\_Wiki)
   * [https://iclg.com/practice-areas/cybersecurity-laws-and-regulations/germany](https://iclg.com/practice-areas/cybersecurity-laws-and-regulations/germany)
-* [https://derechodelared.com/wp-content/uploads/2021/04/Cybersecurity-Domains-Map-3.0.pdf](https://derechodelared.com/wp-content/uploads/2021/04/Cybersecurity-Domains-Map-3.0.pdf)
 
 ### **General Security Platforms and Courses**
 
@@ -89,7 +86,6 @@ This goes perfectly between Career resources and Training material as cyber cert
 * [https://my.ine.com/](https://my.ine.com/) - The official training platform for [https://elearnsecurity.com/](https://elearnsecurity.com/) and their collection of certifications.
 * [https://www.cybrary.it/](https://www.cybrary.it/) - Cybrary is the fastest growing, fastest-moving catalog in the industry. By working with an elite community of instructors, experts, and thought leaders, as well as cutting edge hands-on learning providers, we deliver relevant and high-quality content that is accessible anytime, anywhere.
 * [https://www.hacksplaining.com/lessons](https://www.hacksplaining.com/lessons) - Great resource for learning the ins and outs of specific attacks or vulnerabilities.
-* [http://www.securitytube.net/](http://www.securitytube.net/) - Like youtube for security videos. The content is great and they have a helpful forum as well.
 * [https://www.bugcrowd.com/hackers/bugcrowd-university/](https://www.bugcrowd.com/hackers/bugcrowd-university/) - Security, education, and training for the whitehat hacker community.
 * [https://defendtheweb.net/](https://defendtheweb.net/) - Defend the Web is an interactive security platform where you can learn and challenge your skills.
 * [https://www.opswat.com/academy](https://www.opswat.com/academy)
@@ -120,7 +116,7 @@ These sections have guides on how to practice offensive and defensive skills in 
 ## **Blue Team Training**
 
 * [Blue Team Labs Online](https://blueteamlabs.online/) - A practical, scenario-based training platform focused on security operations, incident response, and digital forensics.
-  * [Security Blue Team: Blue Team Labs Online](https://securityblue.team/blue-team-labs-online/) - Certification-oriented blue-team lab track from Security Blue Team.
+  * [Security Blue Team: Blue Team Labs Online](https://blueteamlabs.online/) - Certification-oriented blue-team lab track from Security Blue Team.
 * [Blue Team Training Toolkit (BT3) - Defensive Security Training Software](https://www.bt3.no/)  - Blue Team Training Toolkit (BT3) is software for defensive security training, which will bring your network analysis training sessions, incident response drills and red team engagements to a new level.
 * [OpenSOC - Network Defense Simulation](https://opensoc.io/) - OpenSOC is a free blue team defensive competition that is as close to "the real thing" as it gets.
 * [https://cyberdefenders.org/](https://cyberdefenders.org/) - CyberDefenders is a training platform focused on the defensive side of cybersecurity, aiming to provide a place for blue teams to practice, validate the skills they have, and acquire the ones they need.
@@ -135,7 +131,6 @@ These sections have guides on how to practice offensive and defensive skills in 
 * [https://letsdefend.io/](https://letsdefend.io/) - Practical Blue team training.
 * [Boss of the SOC (BOTS)](https://github.com/splunk/security-content) - Splunk's public security datasets and CTF-style material for practicing investigations in Splunk.
 * [Hack The Box Academy: Introduction to Network Traffic Analysis](https://academy.hackthebox.com/course/preview/intro-to-network-traffic-analysis) - Packet analysis training.
-* [Antisyphon: Getting Started with Packet Decoding](https://www.antisyphontraining.com/getting-started-with-packet-decoding-w-chris-brenton/) - Packet decoding training with Chris Brenton.
 * [Katie Nickels's Cyber Threat Intelligence Self-Study Plan](https://medium.com/katies-five-cents/a-cyber-threat-intelligence-self-study-plan-part-1-968b5a8daf9a) - Self-study plan for building CTI fundamentals.
 * [MITRE ATT&CK CTI Training](https://attack.mitre.org/resources/training/cti/) - Training on applying ATT&CK to cyber threat intelligence.
 * [AttackIQ Academy: Introduction to the EASY Framework](https://academy.attackiq.com/courses/introduction-to-the-easy-framework) - Threat intelligence workflow course.
@@ -168,7 +163,6 @@ These sections have guides on how to practice offensive and defensive skills in 
 
 * [DFIR Training](https://www.dfir.training/) - Tools, resources, and training references for DFIR professionals.
 * [DFIR Madness](https://dfirmadness.com/) - DFIR practice scenarios and training use cases.
-* [Incident Response Challenge](https://incident-response-challenge.com/?utm_source=thn) - IR CTF-style training scenarios.
 * [SANS FOR508: Advanced Incident Response, Threat Hunting, and Digital Forensics](https://www.sans.org/cyber-security-courses/advanced-incident-response-threat-hunting-training/) - Professional DFIR course.
 * [SANS SIFT Workstation YouTube Series](https://www.youtube.com/playlist?list=PL60DFAE759FCDF36A)
 * [Autopsy Training](https://dfir-training.basistech.com/)
@@ -223,12 +217,10 @@ These sections have guides on how to practice offensive and defensive skills in 
   * [TryHackMe | Tor for Beginners](https://tryhackme.com/room/torforbeginners)
   * [TryHackMe | WiFi Hacking 101](https://tryhackme.com/room/wifihacking101)
   * [TryHackMe | Printer Hacking 101](https://tryhackme.com/room/printerhacking101)
-* [Red Team Ops Course Overview — Zero-Point Security](https://www.zeropointsecurity.co.uk/red-team-ops)
 * [Metasploit Unleashed - Free Online Ethical Hacking Course](https://www.offensive-security.com/metasploit-unleashed/)&#x20;
 * [Practical Ethical Hacking - The Complete Course | Udemy](https://www.udemy.com/course/practical-ethical-hacking/)&#x20;
 * [Hackersploit Ethical Hacking and Penetration Testing Video series](https://www.youtube.com/playlist?list=PLBf0hzazHTGOEuhPQSnq-Ej8jRyXxfYvl)
 * [https://institute.sektor7.net/](https://institute.sektor7.net/) - Training provider with offensive focused courses
-* [https://www.fortynorthsecurity.com/public-training](https://www.fortynorthsecurity.com/public-training)- Training provider with offensive focused classes both free and premium.
 * [https://www.netspi.com/training/](https://www.netspi.com/training/) - Training provider with both public and private offensive focused courses
 * [Nightmare by GuyInAuxedo](https://guyinatuxedo.github.io/) - Nightmare is an intro to binary exploitation / reverse engineering course based around ctf challenges.
 * [https://hackersploit.org/](https://hackersploit.org/) - Blog posts and guides to different offensive tactics.
@@ -241,9 +233,7 @@ These sections have guides on how to practice offensive and defensive skills in 
 * [Burp Suite Certified Practitioner ](https://portswigger.net/web-security/certification)- The official Burp Suite user certification from PortSwigger
 * [Bugcrowd University | Bugcrowd](https://www.bugcrowd.com/hackers/bugcrowd-university/) - Resources and training from one of the top Bug Bounty platforms on the market.
 * [Burp Suite: In Depth Survival Guide | Udemy](https://www.udemy.com/course/burp-suite-in-depth-survival-guide/) - Burp Suite is huge and complex. This course is a fantastic way to start making sense of all the utility in the tool
-* [Web Application Penetration Testing Training Course | ISC2](https://www.isc2.org/Development/Express-Learning-Courses/Web-Application-Penetration-Testing)
 * [Cyber Mentor's Intro to Bug Bounty](https://www.youtube.com/watch?v=24fHLWXGS-M)
-* [https://www.hacksec.in/](https://www.hacksec.in/)
 * [crAPI](https://github.com/OWASP/crAPI) - **c**ompletely **r**idiculous **API** (crAPI) will help you to understand the ten most critical API security risks. crAPI is vulnerable by design, but you'll be able to safely run it to educate/train yourself.
 * [https://github.com/jassics/security-study-plan/blob/main/web-pentest-study-plan.md](https://github.com/jassics/security-study-plan/blob/main/web-pentest-study-plan.md)
 
@@ -264,15 +254,12 @@ Check these every day for new tools and tactics for offensive and defensive secu
 * [https://medium.com/mitre-attack](https://medium.com/mitre-attack)
 * [https://pentestlab.blog/](https://pentestlab.blog/)
 * [https://letsdefend.io/blog/](https://letsdefend.io/blog/)
-* [https://www.threathunting.se/](https://www.threathunting.se/)
-* [https://www.pentestgeek.com/blog](https://www.pentestgeek.com/blog)
 * [https://www.infosecmatter.com/](https://www.infosecmatter.com/)
 
 ## **Workshops and Conventions**
 
 * [https://infosec-conferences.com/](https://infosec-conferences.com/) - List of all cons over the course of the year, world wide.
 * [ConCollector](https://cc.thinkst.com/) - Tool that parses content from thousands of security conference talks.
-* [https://wildwesthackinfest.com/training-schedule/](https://wildwesthackinfest.com/training-schedule/) - Keep an eye out for their Pay-What-You-Can SOC Core skills class. Absolute gold for everyone regardless of skill level.
 * Hacker Summer Camp
   * [DEF CON](https://defcon.org/) - The one, the only. The biggest hacker conference in the world.
     * [DEFCONConference - YouTube](https://www.youtube.com/user/DEFCONConference/videos?view=0\&sort=dd\&flow=grid)&#x20;
@@ -295,8 +282,6 @@ Check these every day for new tools and tactics for offensive and defensive secu
 * Forums
   * [http://sla.ckers.org/forum/index.php](http://sla.ckers.org/forum/index.php)
   * [http://www.ethicalhacker.net/](http://www.ethicalhacker.net/)
-  * [http://www.backtrack-linux.org/forums/](http://www.backtrack-linux.org/forums/)
-  * [http://www.elitehackers.info/forums/](http://www.elitehackers.info/forums/)
   * [http://www.hackthissite.org/forums/index.php](http://www.hackthissite.org/forums/index.php)
   * [http://securityoverride.com/forum/index.php](http://securityoverride.com/forum/index.php)
   * [http://www.iexploit.org/](http://www.iexploit.org/)

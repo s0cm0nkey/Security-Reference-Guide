@@ -10,8 +10,7 @@ Use this page as the canonical learning index for programming and scripting reso
 * [W3Schools](https://www.w3schools.com/) - Introductory web technology tutorials.
 * [Codewars](https://www.codewars.com/) - Code challenge platform for practicing problem solving.
 * [Python Tutor](https://pythontutor.com/) - Visualizes Python, Java, C, C++, JavaScript, TypeScript, and Ruby code execution.
-* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md) - Large index of free programming books.
-* [We Hack Purple Academy](https://academy.wehackpurple.com/collections) - Security-focused application security and secure coding training.
+* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-langs.md) - Large index of free programming books.
 * [PowerShell vs Python Reference](https://blog.ironmansoftware.com/powershell-vs-python/) - Practical comparison for automation use cases.
 
 ## Bash
@@ -27,7 +26,6 @@ Use this page as the canonical learning index for programming and scripting reso
 * [GNU Bash Manual (PDF)](https://www.gnu.org/software/bash/manual/bash.pdf) - Official Bash manual.
 * [Google Shell Style Guide](https://google.github.io/styleguide/shellguide.html) - Shell scripting style guide.
 * [Introduction to Bash Scripting](https://github.com/bobbyiliev/introduction-to-bash-scripting) - Markdown/PDF Bash scripting book.
-* [Introduction to the Command Line](https://launchschool.com/books/command_line) - Beginner command-line book.
 * [Linux Shell Scripting Tutorial](https://bash.cyberciti.biz/guide/Main_Page) - Linux shell scripting reference.
 * [The Bash Academy](https://guide.bash.academy/) - Bash learning guide.
 * [The Linux Command Line](https://linuxcommand.org/tlcl.php) - William Shotts' Linux command-line book.
@@ -74,7 +72,6 @@ Use this page as the canonical learning index for programming and scripting reso
 
 ## Go
 
-* [An Introduction to Programming in Go](https://www.golang-book.com/)
 * [Build Web Application with Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/)
 * [Building Web Apps with Go](https://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
 * [Darker Corners of Go](https://rytisbiel.com/2021/03/06/darker-corners-of-go/)
@@ -132,5 +129,4 @@ The following resources can still teach useful concepts, but they reference olde
 * [Learn PowerShell Core 6.0](https://www.packtpub.com/free-ebooks/learn-powershell-core-60) - PowerShell 6-era resource; use current Microsoft Learn docs for installation and version-specific guidance.
 * [Layman's Guide to PowerShell 2.0 Remoting](https://ravichaganti.com/ebooks/AlaymansguidetoPowerShell2remotingv2.pdf)
 * [Mastering PowerShell v2](http://community.idera.com/powershell/powertips/b/ebookv2#pi619PostSortOrder=Ascending)
-* [PowerShell 2.0 - One CMDLET At A Time](http://www.jonathanmedd.net/wp-content/uploads/2010/09/PowerShell_2_One_Cmdlet_at_a_Time.pdf)
 * [Pythonidae](https://github.com/svaksha/pythonidae) - Archived Python resource collection.

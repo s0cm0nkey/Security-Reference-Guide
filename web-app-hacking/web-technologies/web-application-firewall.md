@@ -47,7 +47,6 @@
 * [Bypass WAF BurpSuite Plugin](https://portswigger.net/bappstore/ae2611da3bbc4687953a1f4ba6a4e04c) - A plugin for Burp Suite which adds some request headers so that the requests seem from the internal network
 * Bypass Payloads
   * [https://github.com/waf-bypass-maker/waf-community-bypasses](https://github.com/waf-bypass-maker/waf-community-bypasses)
-  * [https://github.com/Walidhossain010/WAF-bypass-xss-payloads](https://github.com/Walidhossain010/WAF-bypass-xss-payloads)
 
 </details>
 
@@ -61,8 +60,7 @@
 * [Web Application Firewall (WAF) Evasion Techniques #2](https://medium.com/secjuice/web-application-firewall-waf-evasion-techniques-2-125995f3e7b0) - By [@Secjuice](https://www.secjuice.com).
 * [Web Application Firewall (WAF) Evasion Techniques #3](https://www.secjuice.com/web-application-firewall-waf-evasion/) - By [@Secjuice](https://www.secjuice.com).
 * [How To Exploit PHP Remotely To Bypass Filters & WAF Rules](https://www.secjuice.com/php-rce-bypass-filters-sanitization-waf/)- By [@Secjuice](https://secjuice.com)
-* [ModSecurity SQL Injection Challenge: Lessons Learned](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-sql-injection-challenge-lessons-learned/) - By [@SpiderLabs](https://trustwave.com).
-* [XXE that can Bypass WAF](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0) - By [@WallArm](https://labs.wallarm.com).
+* ModSecurity SQL Injection Challenge: Lessons Learned - By [@SpiderLabs](https://trustwave.com).
 * [SQL Injection Bypassing WAF](https://owasp.org/www-community/attacks/SQL_Injection_Bypassing_WAF) - By [OWASP](https://owasp.org).
 * [How To Reverse Engineer A Web Application Firewall Using Regular Expression Reversing](https://www.sunnyhoi.com/reverse-engineer-web-application-firewall-using-regular-expression-reversing/) - By [@SunnyHoi](https://twitter.com/sunnyhoi).
 * [Bypassing Web-Application Firewalls by abusing SSL/TLS](https://0x09al.github.io/waf/bypass/ssl/2018/07/02/web-application-firewall-bypass.html) - By [@0x09AL](https://twitter.com/0x09al).
@@ -70,16 +68,16 @@
 {% endtab %}
 
 {% tab title="Presentations" %}
-* [Methods to Bypass a Web Application Firewall](https://github.com/0xInfection/Awesome-WAF/blob/master/presentrations/Methods%20To%20Bypass%20A%20Web%20Application%20Firewall.pdf) - A presentation from [PT Security](https://www.ptsecurity.com) about bypassing WAF filters and evasion.
-* [Web Application Firewall Bypassing (How to Defeat the Blue Team)](https://github.com/0xInfection/Awesome-WAF/blob/master/presentation/Web%20Application%20Firewall%20Bypassing%20\(How%20to%20Defeat%20the%20Blue%20Team\).pdf) - A presentation about bypassing WAF filtering and ruleset fuzzing for evasion by [@OWASP](https://owasp.org).
+* Methods to Bypass a Web Application Firewall - A presentation from [PT Security](https://www.ptsecurity.com) about bypassing WAF filters and evasion.
+* Web Application Firewall Bypassing (How to Defeat the Blue Team) - A presentation about bypassing WAF filtering and ruleset fuzzing for evasion by [@OWASP](https://owasp.org).
 * [WAF Profiling & Evasion Techniques](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/OWASP%20WAF%20Profiling%20&%20Evasion.pdf) - A WAF testing and evasion guide from [OWASP](https://www.owasp.org).
 * [Protocol Level WAF Evasion Techniques](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/BlackHat%20US%2012%20-%20Protocol%20Level%20WAF%20Evasion%20\(Slides\).pdf) - A presentation at about efficiently evading WAFs at protocol level from [BlackHat US 12](https://www.blackhat.com/html/bh-us-12/).
 * [Analysing Attacking Detection Logic Mechanisms](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/BlackHat%20US%2016%20-%20Analysis%20of%20Attack%20Detection%20Logic.pdf) - A presentation about WAF logic applied to detecting attacks from [BlackHat US 16](https://www.blackhat.com/html/bh-us-16/).
 * [WAF Bypasses and PHP Exploits](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/WAF%20Bypasses%20and%20PHP%20Exploits%20\(Slides\).pdf) - A presentation about evading WAFs and developing related PHP exploits.
 * [Side Channel Attacks for Fingerprinting WAF Filter Rules](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/Side%20Channel%20Attacks%20for%20Fingerprinting%20WAF%20Filter%20Rules.pdf) - A presentation about how side channel attacks can be utilised to fingerprint firewall filter rules from [UseNix Woot'12](https://www.usenix.org/conference/woot12).
 * [Our Favorite XSS Filters/IDS and how to Attack Them](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/Our%20Favourite%20XSS%20WAF%20Filters%20And%20How%20To%20Bypass%20Them.pdf) - A presentation about how to evade XSS filters set by WAF rules from [BlackHat USA 09](https://www.blackhat.com/html/bh-us-09/).
-* [Playing Around with WAFs](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/Playing%20Around%20with%20WAFs.pdf) - A small presentation about WAF profiling and playing around with them from [Defcon 16](http://www.defcon.org/html/defcon-16/dc-16-post.html).
-* [A Forgotten HTTP Invisibility Cloak](https://github.com/0xInfection/Awesome-WAF/blob/master/presentation/A%20Forgotten%20HTTP%20Invisibility%20Cloak.pdf) - A presentation about techniques that can be used to bypass common WAFs from [BSides Manchester](https://www.bsidesmcr.org.uk/).
+* [Playing Around with WAFs](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/Playing%20Around%20with%20WAFs.pdf) - A small presentation about WAF profiling and playing around with them from [Defcon 16](https://www.defcon.org/html/defcon-16/dc-16-post.html).
+* A Forgotten HTTP Invisibility Cloak - A presentation about techniques that can be used to bypass common WAFs from [BSides Manchester](https://www.bsidesmcr.org.uk/).
 * [Building Your Own WAF as a Service and Forgetting about False Positives](https://github.com/0xInfection/Awesome-WAF/blob/master/presentations/Building%20Your%20Own%20WAF%20as%20a%20Service%20and%20Forgetting%20about%20False%20Positives.pdf) - A presentation about how to build a hybrid mode waf that can work both in an out-of-band manner as well as inline to reduce false positives and latency [Auscert2019](https://conference.auscert.org.au/).
 {% endtab %}
 
@@ -88,7 +86,6 @@
 * [Confessions of a WAF Developer: Protocol-Level Evasion of Web App Firewalls](https://www.youtube.com/watch?v=PVVG4rCFZGU) from [BlackHat USA 12](https://blackhat.com/html/bh-us-12).
 * [Web Application Firewall - Analysis of Detection Logic](https://www.youtube.com/watch?v=dMFJLicdaC0) from [BlackHat](https://blackhat.com).
 * [Bypassing Browser Security Policies for Fun & Profit](https://www.youtube.com/watch?v=P5R4KeCzO-Q) from [BlackHat](https://blackhat.com).
-* [Web Application Firewall Bypassing](https://www.youtube.com/watch?v=SD7ForrwUMY) from [Positive Technologies](https://ptsecurity.com).
 * [Fingerprinting Filter Rules of Web Application Firewalls - Side Channeling Attacks](https://www.usenix.org/conference/woot12/workshop-program/presentation/schmitt) from [@UseNix](https://www.usenix.com).
 * [Evading Deep Inspection Systems for Fun and Shell](https://www.youtube.com/watch?v=BkmPZhgLmRo) from [BlackHat US 13](https://blackhat.com/html/bh-us-13).
 * [Bypass OWASP CRS && CWAF (WAF Rule Testing - Unrestricted File Upload)](https://www.youtube.com/watch?v=lWoxAjvgiHs) from [Fools of Security](https://www.youtube.com/channel/UCEBHO0kD1WFvIhf9wBCU-VQ).

@@ -8,7 +8,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 {% tabs %}
 {% tab title="General" %}
-* [Threat Hunter Playbook](https://threathunterplaybook.com/introduction.html) - a community-based open source project developed to share threat hunting concepts and aid the development of techniques and hypothesis for hunting campaigns by leveraging security event logs from diverse operating systems.
+* [Threat Hunter Playbook](https://threathunterplaybook.com/intro.html) - a community-based open source project developed to share threat hunting concepts and aid the development of techniques and hypothesis for hunting campaigns by leveraging security event logs from diverse operating systems.
 * [huntpedia.pdf](https://www.threathunting.net/files/huntpedia.pdf)  - Book written by seasoned threat hunters on their techniques and theory.
 * [Open Threat Research Forge](https://github.com/OTRF) - Github repository of Threat Hunting articles, playbooks and tools.
 * [Sigma HQ](https://github.com/SigmaHQ/sigma) - Generic Signature Format for SIEM Systems.
@@ -19,7 +19,6 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 * [A Simple Hunting Maturity Model | Enterprise Detection & Response](https://detect-respond.blogspot.com/2015/10/a-simple-hunting-maturity-model.html)&#x20;
 * [ThreatHunting Home](https://www.threathunting.net/) - Links and Blog on popular threat hunting procedures
 * [Tool Analysis Result Sheet](https://jpcertcc.github.io/ToolAnalysisResultSheet/) - JP-CERT analysis on detecting the use of multiple popular tools within a network environment.
-* [Microsoft's Threat Hunting Survival Guide](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE5aC6y?culture=en-us\&country=US)
 * [Introduction to Threat Hunting part 1](https://drive.google.com/file/d/14DluguBRjlUt9GWTUpGIB802qnHD2Olp/view)
 {% endtab %}
 
@@ -53,7 +52,6 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 <summary>DNS Hunting</summary>
 
-* [SANS@MIC -Threat Hunting via DNS - SANS Institute](https://www.sans.org/webcasts/sansatmic-threat-hunting-dns-114180)&#x20;
 * [Alternative DNS Techniques - Active Countermeasures](https://www.activecountermeasures.com/alternative-dns-techniques/)
 
 </details>
@@ -157,7 +155,6 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 * [Splunk Security Essentials | Splunkbase](https://splunkbase.splunk.com/app/3435/)&#x20;
 * [SA-Investigator for Enterprise Security | Splunkbase](https://splunkbase.splunk.com/app/3749/)&#x20;
 * [DFUR-Splunk-App](https://github.com/fireeye/DFUR-Splunk-App) -  The "DFUR" Splunk application and data that was presented at the 2020 SANS DFIR Summit.&#x20;
-* [CyberMenace](https://github.com/PM0ney/CyberMenace) - A one stop shop hunting app in Splunk that can ingest Zeek, Suricata, Sysmon, and Windows event data to find malicious indicators of compromise relating to the MITRE ATT\&CK Matrix.
 
 
 
@@ -202,7 +199,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
   * Where will you find it?
   * How will you find it?
   * When will you find it?
-  * \*Ask these questions from each point in the [Diamond Model](http://www.activecampaign.com/media/diamond_model_intrusion_analysis.pdf). 
+  * \*Ask these questions from each point in the Diamond Model.
 * [A simple hunting maturity model](https://detect-respond.blogspot.com/2015/10/a-simple-hunting-maturity-model.html)
 * [The Pyramid of Pain](https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html)
   * _Threat Hunting with Elastic Stack - pg. 29_
@@ -216,7 +213,6 @@ These are hunt theories and searches that can and should be performed on the reg
 * [ThreatHuntingProject's Hunts List](https://github.com/ThreatHuntingProject/ThreatHunting/tree/master/hunts)
 * [Windows Commands Abused by Attackers - JPCERT](https://blogs.jpcert.or.jp/en/2016/01/windows-commands-abused-by-attackers.html)
 * [Cisco Talos Intelligence Group - Comprehensive Threat Intelligence: Hunting for LoLBins](https://blog.talosintelligence.com/2019/11/hunting-for-lolbins.html)&#x20;
-* [ThreatHunting.se Hunt Posts](https://www.threathunting.se/detection-rules/)
 * [ThreatHunting Repo](https://github.com/paladin316/ThreatHunting)
 
 ### **Stacking (Frequency Analysis)**

@@ -41,7 +41,6 @@ This page collects defensive tools that do not fit cleanly into a narrower Blue 
 
 ## Small Utilities
 
-* [Network Tools](https://network-tools.com/) - Web-based network toolset.
 * [Google Admin Toolbox](https://toolbox.googleapps.com/apps/main/) - Miscellaneous Google administration and diagnostic utilities.
 * [Google Charts](https://developers.google.com/chart) - Charting library for visualizations.
 * [Gnuplot](http://www.gnuplot.info/) - Command-line graphing utility.

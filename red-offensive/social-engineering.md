@@ -58,11 +58,10 @@
   * [https://www.fireeye.com/blog/threat-research/2018/02/reelphish-real-time-two-factor-phishing-tool.html](https://www.fireeye.com/blog/threat-research/2018/02/reelphish-real-time-two-factor-phishing-tool.html)
 * [FiercePhish](https://github.com/Raikia/FiercePhish) - FiercePhish is a full-fledged phishing framework to manage all phishing engagements. It allows you to track separate phishing campaigns, schedule sending of emails, and much more.
 * [CredSniper](https://github.com/ustayready/CredSniper) - CredSniper is a phishing framework written with the Python micro-framework Flask and Jinja2 templating which supports capturing 2FA tokens.
-* [TigerShark](https://github.com/s1l3nt78/TigerShark) - Bilingual PhishingKit. TigerShark integrates a vast array of various phishing tools and frameworks, from C2 servers, backdoors and delivery methods in multiple scripting languages in order to suit whatever your deployment needs may be.
 * [Zphisher](https://github.com/htr-tech/zphisher) - An automated phishing tool with 30+ templates.
 * [SharpPhish](https://github.com/Yaxser/SharpPhish) - Using outlook COM objects to create convincing phishing emails without the user noticing. This project is meant for internal phishing.
 * [SocialFish](https://github.com/UndeadSec/SocialFish) - Educational Phishing Tool & Information Collector
-* [shellphish](https://github.com/suljot/shellphish) - Phishing Tool for Instagram, Facebook, Twitter, Snapchat, Github
+* shellphish - Phishing Tool for Instagram, Facebook, Twitter, Snapchat, Github
   * [https://www.hackingarticles.in/shellphish-a-phishing-tool/](https://www.hackingarticles.in/shellphish-a-phishing-tool/)
 * [saycheese](https://github.com/hangetzzu/saycheese) - Webcam-capture proof-of-concept. High-abuse potential; only use in tightly scoped, written-authorized social engineering tests.
 {% endtab %}
@@ -74,7 +73,6 @@
 * [https://xapax.github.io/security/#initial\_access/social\_engineering\_-\_phishing/](https://xapax.github.io/security/#initial\_access/social\_engineering\_-\_phishing/)
 * Understanding Phishing Defenses for Engagement Planning
   * [https://www.blackhillsinfosec.com/offensive-spf-how-to-automate-anti-phishing-reconnaissance-using-sender-policy-framework/](https://www.blackhillsinfosec.com/offensive-spf-how-to-automate-anti-phishing-reconnaissance-using-sender-policy-framework/)
-  * [https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/the-attack-of-the-chameleon-phishing-page/](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/the-attack-of-the-chameleon-phishing-page/)
 * Auth attacks
   * [https://curtbraz.medium.com/you-aint-got-no-problem-jules-i-m-on-the-multifactor-e05d5e2a6ade](https://curtbraz.medium.com/you-aint-got-no-problem-jules-i-m-on-the-multifactor-e05d5e2a6ade)
   * [https://www.ired.team/offensive-security/initial-access/t1187-forced-authentication](https://www.ired.team/offensive-security/initial-access/t1187-forced-authentication)
@@ -102,7 +100,6 @@
 * [https://iplogger.org/](https://iplogger.org/)
 * [http://canarytokens.org/generate](http://canarytokens.org/generate)
   * Canarytokens are primarily defensive deception tools. In this context, use them only to understand how a client may detect engagement activity.
-* [http://www.urlbiggy.com/](http://www.urlbiggy.com/)
 * [https://getnotify.com/](https://getnotify.com/)
 * User tracking with Wireshark and Google Maps -[https://youtu.be/xuNuy8n8u-Y](https://youtu.be/xuNuy8n8u-Y)
 {% endtab %}
@@ -120,7 +117,6 @@
 
 {% tab title="Tools" %}
 * [Lucky Strike](https://github.com/curi0usJack/luckystrike) - create excel docs with payloads within the worksheets
-  * [https://www.shellintel.com/blog/2016/9/13/luckystrike-a-database-backed-evil-macro-generator](https://www.shellintel.com/blog/2016/9/13/luckystrike-a-database-backed-evil-macro-generator)
 * [Vbad](https://github.com/Pepitoh/VBad) - Heavily obscures vba payloads within word documents\
   \- destroys references to module containing effective payload in order to mave invisible from VBA dev tools
 * &#x20;[demiguise](https://github.com/nccgroup/demiguise) - HTA encryption tool for RedTeams
@@ -132,7 +128,6 @@
   * [https://msdn.microsoft.com/en-us/library/windows/desktop/ms648774(v=vs.85).aspx](https://msdn.microsoft.com/en-us/library/windows/desktop/ms648774\(v=vs.85\).aspx)
   * [https://sensepost.com/blog/2017/macro-less-code-exec-in-msword](https://sensepost.com/blog/2017/macro-less-code-exec-in-msword)
 * Sub-doc attacks
-  * [https://rhinosecuritylabs.com/research/abusing-microsoft-word-features-phishing-subdoc](https://rhinosecuritylabs.com/research/abusing-microsoft-word-features-phishing-subdoc)
   * Sub-doc injection [http://bit.ly/2qxOuiA](http://bit.ly/2qxOuiA)
 * _The Hacker Playbook 3: Maldocs - pg. 178_
 * [https://blog.f-secure.com/dechaining-macros-and-evading-edr/](https://blog.f-secure.com/dechaining-macros-and-evading-edr/)

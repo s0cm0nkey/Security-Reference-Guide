@@ -39,7 +39,6 @@ Snort is a widely deployed open-source network intrusion prevention system (NIPS
 ### **Writing a SNORT Rule**
 
 * [Snort Rule Docs](https://docs.snort.org/rules/)
-* [Understanding and Configuring Snort Rules (Rapid7)](https://blog.rapid7.com/2016/12/09/understanding-and-configuring-snort-rules/)
 
 A standard rule is broken down as follows:
 

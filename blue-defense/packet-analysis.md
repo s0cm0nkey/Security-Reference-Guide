@@ -27,7 +27,6 @@ Raw packet captures are a staple for security analysis since they can be a compl
 * [Stenographer by Google](https://github.com/google/stenographer) - A full-packet-capture utility for buffering packets to disk for intrusion detection and incident response purposes. It provides a high-performance implementation of NIC-to-disk packet writing, handles deleting those files as disk fills up, and provides methods for reading back specific sets of packets quickly and easily.
 * [CapMe](https://github.com/Security-Onion-Solutions/security-onion/wiki/CapMe) - The Web Interface for easy interaction with packet captures, located within Security Onion.
 * [NTOP / ntopng](https://www.ntop.org/) - Handy and flexible tool stack that can create packet captures, netflow logs, and network probes for recording traffic of different types. `ntopng` is the modern, high-speed version of the original `ntop`.
-* [Fprobe](https://github.com/digitalocean/fprobe) - libpcap-based tool that collects network traffic and exports it as NetFlow.
 * [YAF](https://tools.netsa.cert.org/yaf/) - Yet Another Flowmeter; processes PCAP or live traffic into bidirectional IPFIX flows.
 * [SiLK](https://tools.netsa.cert.org/silk/) - CERT NetSA flow analysis toolkit for large-scale network traffic analysis.
   * [SiLK Analysis Handbook](https://tools.netsa.cert.org/silk/analysis-handbook.pdf)
@@ -86,7 +85,6 @@ The world’s foremost and widely-used network protocol analyzer. It lets you se
 * [https://unit42.paloaltonetworks.com/unit42-customizing-wireshark-changing-column-display/](https://unit42.paloaltonetworks.com/unit42-customizing-wireshark-changing-column-display/)
 * [General Wireshark Filter Reference](https://www.wireshark.org/docs/man-pages/wireshark-filter.html)
 * [Full Wireshark Display Filter Reference](https://www.wireshark.org/docs/dfref/)
-* [https://hunter.jorgetesta.tech/analisis-de-red/wireshark/filtros](https://hunter.jorgetesta.tech/analisis-de-red/wireshark/filtros)
 * [Customizing Wireshark – Changing Your Column Display](https://unit42.paloaltonetworks.com/unit42-customizing-wireshark-changing-column-display/)
 * [Using Wireshark – Display Filter Expressions](https://unit42.paloaltonetworks.com/using-wireshark-display-filter-expressions/)
 * [Using Wireshark: Identifying Hosts and Users](https://unit42.paloaltonetworks.com/using-wireshark-identifying-hosts-and-users/)
@@ -231,7 +229,6 @@ A command line packet analysis tool.
 * [https://www.tcpdump.org/manpages/tcpdump.1.html](https://www.tcpdump.org/manpages/tcpdump.1.html)
 * [http://alumni.cs.ucr.edu/\~marios/ethereal-tcpdump.pdf](http://alumni.cs.ucr.edu/\~marios/ethereal-tcpdump.pdf)
 * [https://github.com/SergK/cheatsheat-tcpdump/blob/master/tcpdump\_advanced\_filters.txt](https://github.com/SergK/cheatsheat-tcpdump/blob/master/tcpdump\_advanced\_filters.txt)
-* [https://www.andreafortuna.org/technology/networking/tcpdump-a-simple-cheatsheet/](https://www.andreafortuna.org/technology/networking/tcpdump-a-simple-cheatsheet/)
 * _TCPDump for NSM Analysis - Applied Network Security Monitoring, pg.355_
 {% endtab %}
 {% endtabs %}

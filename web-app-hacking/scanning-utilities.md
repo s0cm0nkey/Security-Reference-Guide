@@ -71,7 +71,6 @@ Target pages can provide a wealth of information, and screenshots are useful evi
 *   [Wapiti](https://wapiti.sourceforge.io/) - Wapiti allows you to audit the security of your websites or web applications.
 
     It performs "black-box" scans (it does not study the source code) of the web application by crawling the webpages of the deployed webapp, looking for scripts and forms where it can inject data.
-* [Vega Scanner](https://subgraph.com/vega/) - Legacy Subgraph web scanner. Project activity appears limited; verify maintenance before use.
 * [WAVE](https://github.com/adithyan-ak/WAVE) - Web Application Vulnerability Exploiter scanner.
 * [https://snyk.io/website-scanner/](https://snyk.io/website-scanner/) - Get a full website security check for known vulnerabilities and HTTP security headers
 
@@ -87,7 +86,6 @@ Target pages can provide a wealth of information, and screenshots are useful evi
 * [tlssled](https://www.kali.org/tools/tlssled/) - TLSSLed evaluates SSL/TLS configuration and is based on sslscan.
 * [sslyze](https://www.kali.org/tools/sslyze/) - SSLyze is a Python tool that can analyze the SSL configuration of a server by connecting to it. It is designed to be fast and comprehensive, and should help organizations and testers identify misconfigurations affecting their SSL servers.
 * [testssl.sh](https://www.kali.org/tools/testssl.sh/) - testssl.sh is a free command line tool which checks a server’s service on any port for the support of TLS/SSL ciphers, protocols as well as recent cryptographic flaws and more.
-* [o-saft](https://www.kali.org/tools/o-saft/) - O-Saft is an easy to use tool to show information about SSL certificates and tests the SSL connection according to a given list of ciphers and various SSL configurations.
 * [qsslcaudit](https://www.kali.org/tools/qsslcaudit/) - This tool can be used to determine if an application that uses TLS/SSL for its data transfers does this in a secure way.
 
 </details>

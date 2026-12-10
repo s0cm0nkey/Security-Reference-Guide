@@ -6,18 +6,15 @@
 
 * [Custom Google SE - Social Networks](https://bit.ly/2ma3ANe) - Custom Google Search Engine for searching across multiple social networking platforms.
 * [Social Searcher](https://www.social-searcher.com/) - Free social media search engine for real-time mentions and analytics across multiple platforms.
-* [Profil3r](https://github.com/Rog3rSm1th/Profil3r) - An [OSINT](https://en.wikipedia.org/wiki/Open-source\_intelligence) tool that identifies potential social media profiles and email addresses associated with a person. Also provides alerts for data leaks related to discovered email addresses.
 * [Social Media Hashtag Search](https://cipher387.github.io/hashtags\_and\_keywords\_social\_media\_quick\_search/) - Quick search tool for finding hashtags and keywords across 70+ social media platforms.
 * [social\_mapper](https://github.com/Greenwolf/social\_mapper) - Social media enumeration and correlation tool by Jacob Wilkin (Greenwolf) for mapping profiles across multiple platforms. **Note:** Last updated 2019; some features may not work with current platforms.
 * [https://www.osintcombine.com/world-social-media-platforms](https://www.osintcombine.com/world-social-media-platforms) - Tool from OSINT Combine for discovering popular social media platforms by country.
-* [https://www.osintcombine.com/alt-tech-social-search](https://www.osintcombine.com/alt-tech-social-search) - A Google CSE from OSINT Combine that searches across alternative and "non-mainstream" social platforms and boards including Parler, Gab, Minds, BitChute, DLive.tv, Rumble, JustPaste.it, WrongThink.net & 8kun.
+* [https://www.osintcombine.com/alt-tech-social-search](https://www.osintcombine.com/alt-tech-social-search) - A Google CSE from OSINT Combine that searches across alternative and "non-mainstream" social platforms and boards including Parler, Gab, Minds, BitChute, Rumble, JustPaste.it, WrongThink.net & 8kun.
 * [https://one-plus.github.io/access.html](https://one-plus.github.io/access.html) - Collection of easy-to-use OSINT tools for Facebook, Instagram, X/Twitter, Reddit, Snapchat, YouTube, Twitch, LinkedIn, and other platforms.
 * [https://www.smat-app.com](https://www.smat-app.com) - The Social Media Analysis Toolkit (SMAT) enables activists, journalists, researchers, and social good organizations to analyze and visualize harmful online trends including hate speech, misinformation, and disinformation across platforms such as Reddit, Gab, Parler, 4chan, 8kun, Telegram, Gettr, and more.
 * [https://app.skylens.io](https://app.skylens.io) - Geolocation visualization tool that displays geotagged posts from five social networks (Twitter, YouTube, Instagram, Flickr, and Vkontakte) on a single map.
 * [https://findmyfbid.in/](https://findmyfbid.in/) - Multi-platform toolkit for Facebook, Twitter, Instagram, Reddit, and YouTube. Features include finding user IDs, searching Reddit comments, and calculating YouTube channel earnings.
-* [Orion](https://github.com/Araekiel/orion) - Open-source search engine for social networking websites.
 * [Hashatit.com](https://www.hashatit.com/) - Hashtag search engine supporting Twitter, Instagram, Facebook, YouTube, and Pinterest.
-* [https://www.crowdtangle.com/features](https://www.crowdtangle.com/features) - **DEPRECATED:** CrowdTangle was shut down by Meta in August 2024. Replaced by Meta Content Library (requires academic/research access).
 * [Social-Analyzer](https://github.com/qeeqbox/social-analyzer) - API, CLI, and web app for analyzing and finding a person's profile across 1000+ social media/websites.
 
 </details>
@@ -122,7 +119,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 * [CrossLinked](https://github.com/m8r0wn/CrossLinked) - LinkedIn enumeration tool that extracts valid employee names from an organization through search engine scraping.
 * [inspy](https://www.kali.org/tools/inspy/) - Python-based LinkedIn enumeration tool requiring a Hunter.io API key.
 * [https://freepeoplesearchtool.com](https://freepeoplesearchtool.com) - Search LinkedIn profiles without requiring a LinkedIn account. **Note:** Results limited compared to authenticated LinkedIn access.
-* [https://www.intelligencewithsteve.com/post/a-guide-to-searching-linkedin-by-email-address](https://www.intelligencewithsteve.com/post/a-guide-to-searching-linkedin-by-email-address) - Detailed guide on techniques for searching LinkedIn profiles using email addresses.
 * [https://github.com/krlabs/linkedin-dorks](https://github.com/krlabs/linkedin-dorks) - Collection of Google dorks for finding information on LinkedIn.
 
 </details>
@@ -132,7 +128,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 <summary>Mastodon</summary>
 
 * [https://search.noc.social/](https://search.noc.social/) - Search for social accounts across multiple Mastodon/Fediverse instances. Discover content and users on this open-source social network.
-* [https://blog.defenders.town/mastodon/](https://blog.defenders.town/mastodon/) - Guide to using Mastodon for OSINT investigations.
 
     <figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
@@ -144,9 +139,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 **Note:** Parler experienced significant downtime and relaunched in 2023. Historical data may be more valuable than current content.
 
-* [https://parler.adatascienti.st](https://parler.adatascienti.st) - Searchable dataset of the Parler social network (January 2021 data archive).
-* [https://www.skopenow.com/news/the-new-digital-meeting-place-what-parler-means-for-osint-investigators](https://www.skopenow.com/news/the-new-digital-meeting-place-what-parler-means-for-osint-investigators) - Article discussing Parler's implications for OSINT investigations.
-* [https://mktg.skopenow.com/parler-whitepaper-webinar](https://mktg.skopenow.com/parler-whitepaper-webinar) - Whitepaper and webinar on investigating Parler for intelligence gathering.
 
 </details>
 
@@ -154,7 +146,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 <summary>Reddit</summary>
 
-* [https://camas.github.io/reddit-search/](https://camas.github.io/reddit-search/) - Powerful Reddit archive for searching deleted posts and comments. Supports filtering by username, subreddit, date range, keyword string, or any combination thereof.
 * [https://www.secjuice.com/reddit-osint-techniques/](https://www.secjuice.com/reddit-osint-techniques/) - Comprehensive guide on Reddit OSINT investigation techniques.
 
 </details>
@@ -180,7 +171,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 <summary>SnapChat</summary>
 
 * Geolocation
-  * [https://map.snapchat.com/](https://map.snapchat.com/) - Snapchat Snap Map for viewing geotagged public snaps and discovering location-based content.
 * Resources
   * [https://osintcurio.us/2020/04/13/using-snapchat-for-osint-10-minute-tip/](https://osintcurio.us/2020/04/13/using-snapchat-for-osint-10-minute-tip/) - Quick guide on using Snapchat for OSINT investigations.
 
@@ -239,7 +229,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
   * [https://twiangulate.com/search/](https://twiangulate.com/search/) - Cross-reference tool for analyzing relationships between multiple X/Twitter accounts.
   * [twtData X Trends Archive](https://twtdata.com/twitter-trends/) - Browse current and historical X trends by location and date. The public archive shows peak ranks and time on the trends list where available.
 * Geolocation
-  * [https://onemilliontweetmap.com/](https://onemilliontweetmap.com/) - Interactive map visualizing geotagged posts from around the world in real-time. **Note:** Limited by reduced geolocation data availability.
 
 </details>
 
@@ -250,7 +239,6 @@ Local helper copies on GitHub are available for the [current layout](https://git
 <summary>YouTube</summary>
 
 * [YouTube Advanced Search](https://www.youtube.com/) - YouTube's native search with advanced filters for upload date, duration, features, and sort options. Access filters through search results page.
-* [YouTube DataViewer](https://citizenevidence.amnestyusa.org/) - Amnesty International tool for extracting metadata from YouTube videos including upload time and thumbnail images for reverse image search.
 * [YouTube Comment Finder](https://ytcomment.kmcat.uk/) - Search for comments by specific users across YouTube.
 * [YouTube Geofind](https://mattw.io/youtube-geofind/) - Discover YouTube videos by location and upload date using geographic coordinates.
 * [YouTube Metadata](https://mattw.io/youtube-metadata/) - Extract detailed metadata from YouTube videos, channels, and playlists.
@@ -277,8 +265,6 @@ Local helper copies on GitHub are available for the [current layout](https://git
 
 * [VK Advanced Search](https://vk.com/search) - Native VKontakte search with filters for people, communities, videos, and more.
 * [https://vk.watch](https://vk.watch) - Tool for searching VK users, groups, and posts with advanced filtering options.
-* [VK5](https://github.com/skavngr/vk5) - Python tool for VKontakte OSINT including friend list extraction and profile analysis. **Note:** Repository archived; may not work with current VK API.
-* [https://reportvk.com](https://reportvk.com) - Analyze VK profiles and extract information including friend lists, groups, and activity history. **Note:** Verify current functionality.
 * [VK City4Me](https://city4me.ru/) - Geolocation tool for finding VKontakte users by location. **Note:** May require Russian language interface.
 * [Yasiv VK](http://yasiv.com/vk) - Visualize VKontakte friend networks and connections. **Note:** Service status uncertain; verify before use.
 
@@ -290,7 +276,6 @@ Local helper copies on GitHub are available for the [current layout](https://git
 
 * [Truth Social](https://truthsocial.com/) - Search directly on the platform. Limited third-party OSINT tools available.
 * [Gettr Search](https://gettr.com/search) - Native search functionality for the Gettr platform.
-* [Rumble](https://rumble.com/search) - Video platform search for alternative content creators.
 * [Odysee](https://odysee.com/) - Decentralized video platform built on LBRY blockchain. Search available natively.
 * [Bluesky Search](https://bsky.app/) - AT Protocol-based decentralized social network. Search via native interface.
 * [Threads](https://www.threads.net/) - Meta's microblogging platform. Limited OSINT capabilities; primarily accessible through Instagram accounts.
@@ -357,13 +342,10 @@ For Tor, VPN, privacy, and persona OPSEC guidance, use the privacy section.
 **The following tools are no longer functional, have severely limited capabilities, or have been discontinued. They are listed here for historical reference and awareness.**
 
 * **Twitter/X API-Dependent Tools (Limited/Broken)**
-  * [twint](https://github.com/twintproject/twint) - Advanced Twitter scraping tool. **Status:** No longer functional due to Twitter/X API changes and site structure updates. Last maintained 2021.
   * [https://nitter.net](https://nitter.net) - Privacy-focused Twitter front-end. **Status:** Most public instances are non-functional due to Twitter/X blocking. Self-hosted instances may still work with limitations.
-  * [https://foller.me/](https://foller.me/) - Twitter analytics tool. **Status:** Non-functional due to API restrictions.
   * **TweetBeaver** - Former Twitter account research toolkit. The old domain redirects to an unrelated site.
   * **Social Bearing** - Former Twitter search and analytics tool. See the [developer's shutdown notice](https://tomelliott.com/social-media/twitter-search-analytics-tool).
   * **Mentionmapp** - Former Twitter network visualizer. Its analytics hostname no longer resolves.
-  * [https://spoonbill.io/](https://spoonbill.io/) - Profile change tracker. **Status:** No longer functional due to API restrictions.
   * [Snap Bird](https://snapbird.org/) - Twitter archive search. **Status:** Discontinued due to Twitter API changes.
 
 * **Discontinued Platforms**
@@ -376,7 +358,6 @@ For Tor, VPN, privacy, and persona OPSEC guidance, use the privacy section.
   * Various Instagram viewer sites (imginn.com, urlebird.com alternatives) - **Note:** These sites frequently go offline, change domains, or become non-functional due to Instagram's anti-scraping measures. Verify functionality before relying on them.
 
 * **Limited by Platform Changes**
-  * [https://clubsearch.io](https://clubsearch.io) - Clubhouse room search. **Status:** Limited value due to Clubhouse decline.
   * Third-party TikTok viewers - Many domains frequently change or become non-functional due to TikTok's anti-scraping measures.
 
 **Alternative Approaches:**

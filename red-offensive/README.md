@@ -81,7 +81,6 @@ Good offensive work depends on clean notes, reproducible commands, screenshots, 
 ### Report Writing
 
 * [TrustedSec Physical Security Assessment Documentation](https://www.trustedsec.com/tools/physical-security-assessment-documentation/)
-* [Black Hills Pentest Reports](https://www.blackhillsinfosec.com/tag/pentest-reports/)
 * [Zeltser: Writing Tips for IT Professionals](https://zeltser.com/writing-tips-for-it-professionals/)
 * [Zeltser: Security Assessment Report Cheat Sheet](https://zeltser.com/security-assessment-report-cheat-sheet/)
 * [Zeltser: Human Communications Cheat Sheet](https://zeltser.com/human-communications-cheat-sheet/)
