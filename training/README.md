@@ -26,7 +26,7 @@ description: Cyber security training resources, courses, certifications, books, 
 * [Networking Basics: Part 2](https://docs.google.com/presentation/d/1V1TstCSK8mh5NjoSUzcxXjZzzy-uHOUG6dKKnH6KzWc/edit#slide=id.p)
 * Seven Second Subnetting: [https://www.youtube.com/watch?v=ZxAwQB8TZsM](https://www.youtube.com/watch?v=ZxAwQB8TZsM)
 * Subnet Guide: [https://drive.google.com/file/d/1ETKH31-E7G-7ntEOlWGZcDZWuukmeHFe/view](https://drive.google.com/file/d/1ETKH31-E7G-7ntEOlWGZcDZWuukmeHFe/view)
-* [https://www.hackers-arise.com/post/2019/05/20/network-basics-for-hackers-domain-name-service-dns-and-bind-theory-vulnerabilities-and-im](https://www.hackers-arise.com/post/2019/05/20/network-basics-for-hackers-domain-name-service-dns-and-bind-theory-vulnerabilities-and-im)
+* [Network Basics for Hackers: DNS and BIND](https://hackers-arise.com/network-basics-for-hackers-domain-name-service-dns-and-bind-how-it-works-and-how-it-breaks/)
 * [https://tryhackme.com/room/introtonetworking](https://tryhackme.com/room/introtonetworking)
 
 ### Cryptography

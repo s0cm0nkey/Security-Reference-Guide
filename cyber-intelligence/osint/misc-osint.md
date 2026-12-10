@@ -42,7 +42,7 @@ Core blockchain explorers are also listed on Threat Data. This page keeps invest
 
 <summary>Cryptocurrency Search Tools</summary>
 
-* [https://www.blockchain.com/](https://www.blockchain.com/) - Queries blockchain.info to find the balance of identified Bitcoin wallet addresses.
+* [Blockchain.com Explorer](https://www.blockchain.com/explorer) - Look up Bitcoin addresses and transactions.
 * [https://bitcoinwhoswho.com/](https://bitcoinwhoswho.com/) - Bitcoin verification tool used to check Bitcoin addresses for malicious reputation.
 * [https://www.bitcoinabuse.com/](https://www.bitcoinabuse.com/) - Check Bitcoin addresses against the bitcoinabuse.com database of suspected or malicious addresses.
 * [https://zerodot1.gitlab.io/CoinBlockerListsWeb/](https://zerodot1.gitlab.io/CoinBlockerListsWeb/) - Cryptojacking IP address blocklists.
@@ -129,7 +129,7 @@ The following tools are listed for historical reference but are no longer operat
 * [goKML.net](http://gokml.net/) - **[OFFLINE]** KML content embedding service for geolocation data. No longer accessible.
 * [wificafespots.com](http://www.wificafespots.com/) - **[INACTIVE]** Directory of free WiFi cafe locations. Site is no longer maintained.
 * [wifispc.com](https://wifispc.com/) - **[INACTIVE]** WiFi password mapping service. No longer actively maintained.
-* [https://www.geocreepy.com/](https://www.geocreepy.com/) - **[OUTDATED]** Geolocation OSINT tool. No longer actively maintained and may not work with modern social media platforms due to API changes.
+* [Creepy source repository](https://github.com/ilektrojohn/creepy) - **[OUTDATED]** Geolocation OSINT tool. No longer actively maintained and may not work with modern social media platforms due to API changes.
 * [mylnikov.org](https://www.mylnikov.org/) - **[UNRELIABLE]** WiFi geolocation API. Service is frequently unavailable and no longer maintained.
 
 </details>

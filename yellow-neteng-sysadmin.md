@@ -57,7 +57,7 @@ Training platforms and labs are maintained in the Training section.
 
 ### Linux
 
-* [Linux Journey](https://linuxjourney.com/) - Introductory Linux learning path.
+* [Linux Journey](https://labex.io/linuxjourney) - Introductory Linux learning path.
 * [Linux Basics for Hackers](https://nostarch.com/linuxbasicsforhackers) - Offensive-security-focused Linux book.
 * [Cisco NDG Linux Unhatched](https://www.netacad.com/courses/os-it/ndg-linux-unhatched)
 * _Operator Handbook: Linux_Defend - pg. 122_

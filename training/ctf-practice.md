@@ -33,7 +33,7 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 ## CTF Events
 
 * [CTF Time Calendar](https://ctftime.org/calendar/) - Schedule of most of the major Cyber CTF events that are held throughout the year.
-* [NSA Codebreaker Challenge](https://codebreaker.ltsnet.net/challenge) - Super fun NSA CTF.
+* [NSA Codebreaker Challenge](https://nsa-codebreaker.org/home) - Super fun NSA CTF.
 * [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) - Seasonal cybersecurity challenges.
 * [Holiday Hack Challenge](https://www.sans.org/cyber-ranges/holiday-hack-challenge) - SANS Christmas themed hack challenges. Super fun.
 * [SANS Netwars](https://www.sans.org/cyber-ranges/netwars-tournaments/cyber-defense/) - SANS CTF that happens along with each of their in person courses. There is an offensive and defensive version.

@@ -4,7 +4,7 @@ This page tracks security notes and tools for common web platforms, frameworks, 
 
 <details>
 
-<summary><a href="https://www.adobe.com/marketing/experience-manager.html">Adobe AEM</a></summary>
+<summary><a href="https://business.adobe.com/products/experience-manager/adobe-experience-manager.html">Adobe AEM</a></summary>
 
 * [aem-hacker](https://github.com/0ang3el/aem-hacker) - Tools to identify vulnerable Adobe Experience Manager (AEM) webapps.
 * [aemscan](https://github.com/Raz0r/aemscan) - Adobe Experience Manager Vulnerability Scanner

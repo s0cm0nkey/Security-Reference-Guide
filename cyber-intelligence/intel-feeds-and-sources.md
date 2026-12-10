@@ -72,7 +72,7 @@ Threat Dragon is a threat modeling tool rather than a CTI feed platform, so it b
 
 ## Government, ISAC, and Sharing Sources
 
-* [InfraGard](https://www.infragard.org/) - FBI-affiliated public/private partnership.
+* [InfraGard](https://infragard.fbi.gov/) - FBI-affiliated public/private partnership.
 * [CISA Cybersecurity Resources](https://www.cisa.gov/cybersecurity)
 * [CISA Cybersecurity Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
 * [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
@@ -153,7 +153,7 @@ Malware sandboxes such as ANY.RUN, Hybrid Analysis, Joe Sandbox, Triage, Intezer
 Threat research groups:
 
 * [Mandiant Blog](https://www.mandiant.com/resources/blog)
-* [Sophos News](https://news.sophos.com/en-us/)
+* [Sophos News](https://www.sophos.com/en-us/blog)
 * [Elastic Security Labs](https://www.elastic.co/security-labs)
 * [Securelist](https://securelist.com/)
 * [Malwarebytes Labs](https://www.malwarebytes.com/blog)
@@ -175,7 +175,6 @@ Corporate security blogs:
 * [DomainTools Research](https://www.domaintools.com/resources/blog?category=domaintools-research&authors=)
 * [Proofpoint Blog](https://www.proofpoint.com/us/blog)
 * [Zscaler Research](https://www.zscaler.com/blogs/security-research)
-* [Secureworks Blog](https://www.secureworks.com/blog)
 * [Recorded Future Blog](https://www.recordedfuture.com/blog/)
 * [Imperva Blog](https://www.imperva.com/blog/)
 * [Tenable Blog](https://www.tenable.com/blog)
@@ -222,7 +221,7 @@ Podcasts and webcasts:
 * [Social-Engineer Podcast](https://www.social-engineer.org/category/podcast/)
 * [Beers with Talos](https://blog.talosintelligence.com/)
 * [Malicious Life](https://malicious.life/)
-* [Security Weekly](https://securityweekly.com/)
+* [Security Weekly](https://www.scworld.com/security-weekly)
 * [Black Hills Webcasts](https://www.blackhillsinfosec.com/blog/webcasts/)
 
 Training, YouTube channels, and labs are preserved in Training.

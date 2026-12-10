@@ -100,7 +100,6 @@
 * [https://iplogger.org/](https://iplogger.org/)
 * [http://canarytokens.org/generate](http://canarytokens.org/generate)
   * Canarytokens are primarily defensive deception tools. In this context, use them only to understand how a client may detect engagement activity.
-* [https://getnotify.com/](https://getnotify.com/)
 * User tracking with Wireshark and Google Maps -[https://youtu.be/xuNuy8n8u-Y](https://youtu.be/xuNuy8n8u-Y)
 {% endtab %}
 {% endtabs %}

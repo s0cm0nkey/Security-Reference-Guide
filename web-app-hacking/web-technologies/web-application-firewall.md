@@ -64,7 +64,7 @@
 * [SQL Injection Bypassing WAF](https://owasp.org/www-community/attacks/SQL_Injection_Bypassing_WAF) - By [OWASP](https://owasp.org).
 * [How To Reverse Engineer A Web Application Firewall Using Regular Expression Reversing](https://www.sunnyhoi.com/reverse-engineer-web-application-firewall-using-regular-expression-reversing/) - By [@SunnyHoi](https://twitter.com/sunnyhoi).
 * [Bypassing Web-Application Firewalls by abusing SSL/TLS](https://0x09al.github.io/waf/bypass/ssl/2018/07/02/web-application-firewall-bypass.html) - By [@0x09AL](https://twitter.com/0x09al).
-* [Request Encoding to Bypass WAFs](https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2017/august/request-encoding-to-bypass-web-application-firewalls/) - By [@Soroush Dalili](https://twitter.com/irsdl)
+* [Request Encoding to Bypass WAFs](https://soroush.me/downloadable/request-encoding-to-bypass-web-application-firewalls.pdf) - By [@Soroush Dalili](https://twitter.com/irsdl)
 {% endtab %}
 
 {% tab title="Presentations" %}

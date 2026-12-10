@@ -128,7 +128,7 @@ Domain-focused passive investigation workflows live in Domain OSINT.
 ## Certificate Transparency and SSL/TLS Analysis
 
 * [crt.sh](https://crt.sh/) - Certificate transparency log search.
-* [Censys Certificates](https://search.censys.io/certificates) - Certificate search with filtering.
+* [Censys Certificate Dataset](https://docs.censys.com/docs/platform-certificate-dataset) - Certificate search documentation.
 * [SSL Labs Server Test](https://www.ssllabs.com/ssltest/) - SSL/TLS configuration analysis.
 * [SSLShopper SSL Checker](https://www.sslshopper.com/ssl-checker.html) - Certificate verification and chain analysis.
 * [Certificate Search](https://certificatesearch.com/) - Multi-source certificate transparency search.

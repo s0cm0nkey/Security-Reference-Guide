@@ -64,8 +64,7 @@ Community sandbox availability can change quickly. Verify current status before 
 Local sandboxes are the preferred method when handling PII or highly sensitive targeted malware. They run on your own infrastructure, ensuring data does not leave your control.
 
 *   **[CAPE Sandbox](https://github.com/kevoreilly/CAPEv2)** - CAPE (Config And Payload Extraction) is a major fork of Cuckoo Sandbox designed to extract payloads and configurations from malware automatically. It is currently more actively maintained than the original Cuckoo v2.
-*   **[Cuckoo Sandbox](https://cuckoosandbox.org/)** - The classic standard for local automated malware analysis.
-    *   [cuckoo3](https://github.com/cert-ee/cuckoo3) - The next generation (Python 3) of Cuckoo.
+*   **[Cuckoo3](https://github.com/cert-ee/cuckoo3)** - The Python 3 successor to Cuckoo Sandbox.
 *   **[Mandiant Flare-VM](https://github.com/mandiant/flare-vm)** - (Previously FireEye) A fully customizable, Windows-based security distribution for malware analysis, incident response, and penetration testing. It runs as a virtual machine, allowing you to detonate malware without impacting your host OS.
 *   **[REMnux](https://remnux.org/)** - A Linux toolkit for reverse engineering and analyzing malicious software. Often used in tandem with Flare-VM to analyze Linux malware or to provide network services (DNS, HTTP) to the Windows malware victim.
 

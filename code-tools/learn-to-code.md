@@ -68,7 +68,7 @@ Use this page as the canonical learning index for programming and scripting reso
 
 ## Go
 
-* [Build Web Application with Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/)
+* [Build Web Application with Golang](https://github.com/astaxie/build-web-application-with-golang/tree/master/en)
 * [Building Web Apps with Go](https://codegangsta.gitbooks.io/building-web-apps-with-go/content/)
 * [Darker Corners of Go](https://rytisbiel.com/2021/03/06/darker-corners-of-go/)
 * [Effective Go](https://go.dev/doc/effective_go)

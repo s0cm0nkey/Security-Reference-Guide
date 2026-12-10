@@ -19,7 +19,6 @@ description: Password1234!
 {% tab title="Default Passwords" %}
 * [https://default-password.info/](https://default-password.info/)
 * [https://www.routerpasswords.com](https://www.routerpasswords.com)
-* [http://www.phenoelit.org/dpl/dpl.html](http://www.phenoelit.org/dpl/dpl.html)
 * [https://cirt.net/passwords](https://cirt.net/passwords)
 * [https://192-168-1-1ip.mobi/default-router-passwords-list](https://192-168-1-1ip.mobi/default-router-passwords-list)
 {% endtab %}

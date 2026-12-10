@@ -8,7 +8,7 @@ Use this page for Bash-specific quick references, security analyst command-line 
 
 ## Bash References
 
-* [Linux Journey](https://linuxjourney.com/) - Free guide for learning Linux fundamentals, command-line navigation, text manipulation, filesystems, and networking.
+* [Linux Journey](https://labex.io/linuxjourney) - Free guide for learning Linux fundamentals, command-line navigation, text manipulation, filesystems, and networking.
 * [Fullstack Academy Cyber OnRamp](https://prep.fullstackacademy.com) - Introductory command-line training with CTF-style practice.
 * [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) - Pure Bash alternatives to common external processes.
 * [pure-sh-bible](https://github.com/dylanaraps/pure-sh-bible) - Pure POSIX `sh` alternatives to common external processes.

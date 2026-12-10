@@ -13,7 +13,7 @@ As always, read the documentation. There are tons of helpful hints and suggestio
 * [https://www.offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/)
 * [https://www.offsec.com/offsec/oscp-exam-structure/](https://www.offsec.com/offsec/oscp-exam-structure/)
 * [https://www.offsec.com/metasploit-unleashed/](https://www.offsec.com/metasploit-unleashed/)
-* [https://help.offensive-security.com/hc/en-us](https://help.offensive-security.com/hc/en-us)
+* [OffSec Support Portal](https://help.offsec.com/hc/en-us)
 * [https://help.offensive-security.com/hc/en-us/articles/360050473812](https://help.offensive-security.com/hc/en-us/articles/360050473812)
 * [https://www.offsec.com/documentation/penetration-testing-with-kali.pdf](https://www.offsec.com/documentation/penetration-testing-with-kali.pdf)
 * [https://forums.offensive-security.com/](https://forums.offensive-security.com/)

@@ -9,7 +9,6 @@ Searching the Dark Web and Deep Web is a valuable intelligence activity that can
 <summary>Clearnet Search Engines</summary>
 
 * [Ahmia](https://ahmia.fi/) - Active clearnet and .onion search engine for Tor hidden services. Provides both clearnet access and direct .onion access via Tor Browser.
-* [Dark Search](https://darksearch.io/) - A clearnet search engine for searching the Dark Web. Actively maintained and functional.
 * Onion Land Search Engine - A search engine for the Deep Web. Official onion site available [here](http://3bbad7fauom4d6sgppalyqddsqbf5u5p56b5k5uk2zxsy3d6ey2jobad.onion/).
 * [TheDevilsEye](https://github.com/rlyonheart/thedevilseye) - Search darknet links (.onion domains) from the command line without connecting to the Tor network.
 * [Torch](http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/) - One of the oldest and largest .onion search engines. Requires Tor Browser to access.

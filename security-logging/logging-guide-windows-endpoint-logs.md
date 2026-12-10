@@ -109,7 +109,7 @@ Syslog metadata:
 ### Linux Audit and Command Logging
 
 * [auditd](https://linux.die.net/man/8/auditd) - Linux audit subsystem for system calls, file watches, and security-relevant activity.
-  * [Red Hat System Auditing Guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/security_guide/chap-system_auditing)
+  * [Red Hat System Auditing Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/html/security_guide/chap-system_auditing)
 * [Snoopy Logger](https://github.com/a2o/snoopy) - Logs command execution to syslog.
 * [SysmonForLinux](https://github.com/Sysinternals/SysmonForLinux) - Linux Sysmon implementation.
 

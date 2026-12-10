@@ -77,7 +77,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 <summary>Cloud Hunting - AWS</summary>
 
-* [CloudTrail: Digital Breadcrumbs for AWS](https://www.splunk.com/en_us/blog/security/cloudtrail-digital-breadcrumbs-for-aws.html)
+* [CloudTrail: Digital Breadcrumbs for AWS](https://www.splunk.com/en_us/blog/security/cloudtrail-data-security-operations.html)
 * [Go With the Flow: Network Telemetry & VPC Data in AWS](https://www.splunk.com/en_us/blog/security/go-with-the-flow-network-telemetry-vpc-data-in-aws.html)
 * [Privilege Escalation in AWS](https://bishopfox.com/blog/privilege-escalation-in-aws)
 * [5 Privilege Escalation Attack Vectors in AWS](https://bishopfox.com/blog/5-privesc-attack-vectors-in-aws)
@@ -163,7 +163,7 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 <summary>Splunk Hunting Resources</summary>
 
-* [Hunting with Splunk: The Basics](https://www.splunk.com/blog/2017/07/06/hunting-with-splunk-the-basics.html)&#x20;
+* [Hunting with Splunk: The Basics](https://www.splunk.com/en_us/blog/security/hunting-with-splunk-the-basics.html)&#x20;
 * [ATT\&CKized Splunk - Threat Hunting with MITRE’s ATT\&CK using SplunkSecurity Affairs](https://securityaffairs.co/wordpress/81288/security/hunting-mitres-attck-splunk.html)&#x20;
 * [Detecting malware beacons using Splunk | geekery](https://pleasefeedthegeek.wordpress.com/2012/12/20/detecting-malware-beacons-using-splunk/)&#x20;
 * [red|blue: Automating APT Scanning with Loki Scanner and Splunk](https://www.redblue.team/2017/04/automating-apt-scanning-with-loki.html?m=1)&#x20;

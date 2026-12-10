@@ -75,7 +75,7 @@ Training, CTFs, labs, and course links have moved to Training.
 * [Microsoft Safety Scanner](https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download) - On-demand malware removal scanner.
 * [hashlookup-forensic-analyser](https://github.com/hashlookup/hashlookup-forensic-analyser) - Analyze files against CIRCL hashlookup.
 * [CobaltStrikeScan](https://github.com/Apr4h/CobaltStrikeScan) - Cobalt Strike beacon scanning and config parsing.
-* [System Informer](https://systeminformer.sourceforge.io/) - Successor to Process Hacker for process, handle, service, and module investigation.
+* [System Informer](https://systeminformer.io/) - Successor to Process Hacker for process, handle, service, and module investigation.
 * [Windows Defender MpCmdRun](https://learn.microsoft.com/en-us/defender-endpoint/command-line-arguments-microsoft-defender-antivirus) - Defender command-line scanner.
 
 ```cmd
@@ -162,7 +162,7 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
 * [linux-explorer](https://github.com/intezer/linux-explorer) - Live forensics toolbox for Linux endpoints.
   * [Installation and Configuration Video](https://youtu.be/NAOtGYBG-QY)
 * [Eric Zimmerman's Tools](https://ericzimmerman.github.io/#!index.md) - Windows forensic artifact tools.
-  * [KAPE](https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape)
+  * [KAPE](https://www.kroll.com/en/services/cyber/reactive-services/kroll-artifact-parser-and-extractor-kape)
   * [KAPE Docs](https://ericzimmerman.github.io/KapeDocs/#!index.md)
 
 {% file src="../.gitbook/assets/EricZimmermanCommandLineToolsCheatSheet-v1.0 (1) (1).pdf" %}

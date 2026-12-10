@@ -35,7 +35,7 @@ Training rooms are maintained in Training.
   * [caldera](https://github.com/mitre/caldera) - Automated Adversary Emulation Platform by MITRE
     * [https://www.kali.org/tools/caldera/](https://www.kali.org/tools/caldera/)
   * [monkey](https://github.com/guardicore/monkey) - Infection Monkey - An automated pentest tool
-    * [https://www.guardicore.com/infectionmonkey/](https://www.guardicore.com/infectionmonkey/)
+    * [Akamai Infection Monkey](https://www.akamai.com/products/akamai-guardicore-segmentation/infection-monkey)
   * [leonidas](https://github.com/FSecureLABS/leonidas) - Automated Attack Simulation in the Cloud, complete with detection use cases.
   * [Metta](https://github.com/uber-common/metta) - An information security preparedness tool to do adversarial simulation.
   * [Red Team Automation (RTA)](https://github.com/endgameinc/RTA) - RTA provides a framework of scripts designed to allow blue teams to test their detection capabilities against malicious tradecraft, modeled after MITRE ATT\&CK.
@@ -47,7 +47,7 @@ Training rooms are maintained in Training.
   * [Why we love threat emulation exercises (and how to get started with one of your own)](https://expel.io/blog/why-we-love-threat-emulation-exercises/)
   * [MITRE ATT\&CKcon 2018: From Automation to Analytics: Simulating the Adversary to Create Better Detections, David Herrald and Ryan Kovar, Splunk](https://www.slideshare.net/attackcon2018/mitre-attckcon-2018-from-automation-to-analytics-simulating-the-adversary-to-create-better-detections-david-herrald-and-ryan-kovar-splunk)
   * [Living Off The Land Binaries and Scripts (and also Libraries)](https://lolbas-project.github.io/)
-  * [Purple Teaming with Vectr, Cobalt Strike, and MITRE ATT\&CK](https://www.digitalshadows.com/blog-and-research/purple-teaming-with-vectr-cobalt-strike-and-mitre-attck/)
+  * [Purple Teaming with Vectr, Cobalt Strike, and MITRE ATT\&CK](https://reliaquest.com/blog/purple-teaming-with-vectr-cobalt-strike-and-mitre-attck/)
   * [Red Team Use of MITRE ATT\&CK](https://medium.com/@malcomvetter/red-team-use-of-mitre-att-ck-f9ceac6b3be2)
   * [Purple Teaming with ATT\&CK - x33fcon 2018](https://www.slideshare.net/ChristopherKorban/purple-teaming-with-attck-x33fcon-2018)
   * [Live Adversary Simulation: Red and Blue Team Tactics](https://www.rsaconference.com/writable/presentations/file\_upload/hta-t06\_live\_adversary\_simulation-red\_and\_blue\_team\_tactics.pdf)

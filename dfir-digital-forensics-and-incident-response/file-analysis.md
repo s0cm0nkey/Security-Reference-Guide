@@ -59,7 +59,6 @@ description: Methodology and tools for analyzing suspicious files and binaries.
 
 Often the metadata surrounding a file can yield a trove of useful information. The below tools can be used to pull handy exif data from images or metadata from other files.
 
-* [https://www.extractmetadata.com/](https://www.extractmetadata.com/)
 * [https://exifinfo.org/](https://exifinfo.org/)
 * [https://www.metadata2go.com/](https://www.metadata2go.com/)
 * CLI Tools&#x20;

@@ -60,7 +60,7 @@ Apache Lucene query syntax appears in many security tools, including Elastic Sta
 * [Splunk Search Tutorial](https://docs.splunk.com/Documentation/Splunk/latest/SearchTutorial/Usethesearchlanguage)
 * [GoSplunk](https://gosplunk.com/) - A repository of Splunk queries.
 * [Splunk Search Reference](https://docs.splunk.com/Documentation/Splunk/latest/SearchReference/ListOfSearchCommands)
-* [Splunk Quick Reference Guide (PDF)](https://www.splunk.com/pdfs/solution-guides/splunk-quick-reference-guide.pdf)
+* [Splunk Quick Reference Guide (PDF)](https://www.splunk.com/en_us/resources/splunk-quick-reference-guide.html)
 * _Operator Handbook: Splunk - pg. 277_
 
 ## Graylog

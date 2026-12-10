@@ -114,7 +114,7 @@ Email authentication records help verify legitimate sending infrastructure and c
 * [crt.sh](https://crt.sh) - Certificate Transparency search.
 * [CertSpotter](https://sslmate.com/certspotter/) - Certificate monitoring.
 * [SynapsInt](https://synapsint.com/) - Unified OSINT research tool.
-* [Censys Certificates](https://search.censys.io/certificates)
+* [Censys Certificates](https://docs.censys.com/docs/platform-certificate-dataset)
 * [Google Certificate Transparency Report](https://transparencyreport.google.com/https/certificates)
 * [SSLMate CT Policy Analyzer](https://sslmate.com/labs/ct_policy_analyzer/)
 
@@ -213,14 +213,13 @@ Subdomain takeover testing with nuclei, Subjack, and related tools is offensive 
 * **omnisint.io / Project Crobat** - Rapid7 DNS dataset service discontinued.
 * **ThreatCrowd** - Offline/deprecated; data migrated to AlienVault OTX.
 * **tls.bufferover.run** - BufferOver services discontinued.
-* **Riddler.io** - Discontinued F-Secure network intelligence API.
 * **CheckShortURL** - Frequently offline/unreliable.
 * **W3DT** - Appears offline.
 * **DomainIQ** - Service unavailable.
 * **SubOver** - No longer maintained; use current takeover detection workflows in active recon.
 * **Spyse** - Rebranded/acquired and no longer the same free OSINT search engine.
 * **DomainFuzz** - Repository appears unavailable.
-* **Bolster CheckPhish at bolster.ai/checkphish** - Not specifically a typosquatting resource.
+* [Bolster CheckPhish](https://checkphish.bolster.ai/) - Phishing URL scanning and typosquat detection.
 
 ## Investigation Mind Maps
 

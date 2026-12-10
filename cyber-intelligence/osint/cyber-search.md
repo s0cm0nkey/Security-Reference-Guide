@@ -51,7 +51,7 @@ Asset search engines are powerful platforms that continuously scan the internet,
 * [ShadowServer](https://www.shadowserver.org/what-we-do/) - Free threat intelligence service aggregating data from honeypots, malware collection systems, and internet-wide scanning infrastructure. Valuable for tracking botnet activity and vulnerable systems.
 * [Trend Micro Threat Encyclopedia](https://www.trendmicro.com/vinfo/us/threat-encyclopedia/) - Comprehensive intelligence repository covering malware families, vulnerabilities (CVEs), and threat actor profiles.
 * [ThreatView.io](https://threatview.io/) - Curated directory of threat intelligence feeds and resources organized by use case and data type.
-* [Censys](https://search.censys.io/) - Internet-wide asset discovery platform focused on certificate transparency, scanning data, and continuous monitoring. Excellent for attack surface management and alerting on infrastructure changes.
+* [Censys](https://platform.censys.io/) - Internet-wide asset discovery platform focused on certificate transparency, scanning data, and continuous monitoring. Excellent for attack surface management and alerting on infrastructure changes.
 * [LeakIX](https://leakix.net/) - Search engine focused on finding publicly exposed databases, API keys, configuration files, and misconfigurations. Provides real-time scanning data and leak detection across the internet.
 
 </details>
@@ -91,9 +91,9 @@ These platforms offer similar capabilities to Shodan but with unique features, d
 
 ## Deprecated and Discontinued Services
 
+* **Spyse (`spyse.com`)** - Internet asset search engine acquired by SOCRadar in 2023. The original `Spyse.com` service was shut down and integrated into SOCRadar's commercial platform. Free public search capabilities are no longer available. Consider alternatives like FullHunt, Censys, or Netlas.io.
+
 These tools are no longer actively maintained or have shut down their services. They are listed here for historical reference:
 
-* **Spyse (spyse.com)** - Internet asset search engine acquired by SOCRadar in 2023. The original Spyse.com service was shut down and integrated into SOCRadar's commercial platform. Free public search capabilities are no longer available. Consider alternatives like FullHunt, Censys, or Netlas.io.
-* **Riddler.io** - Historical internet scanning data and DNS records search engine. Service shut down in 2022. Consider alternatives like Censys or SecurityTrails for historical DNS data.
 * **BestIcon** - Web service for extracting favicon files. The former Heroku-hosted instance is unavailable. The [open-source project](https://github.com/mat/besticon) can still be self-hosted.
 * **Guardicore Threat Intelligence** - Free public threat intelligence portal. Discontinued after Akamai's acquisition of Guardicore in 2021. The platform was integrated into Akamai's commercial offerings.

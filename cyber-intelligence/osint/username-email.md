@@ -43,7 +43,6 @@ Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-
 * [IDCrawl](https://www.idcrawl.com/) - Free people search engine aggregating social network information, deep web data, phone numbers, and email addresses
 * [Lullar](https://com.lullar.com/) - Free web lookup for public profiles by username, email, or name.
 * [Instant Username Search](https://instantusername.com/) - Check username availability across multiple social media platforms instantly
-* [KnowEm](https://knowem.com/) - Check username or real name availability across 500+ popular and emerging social media platforms
 
 </details>
 
@@ -99,7 +98,7 @@ Use these tools when you have identified a target but need to discover their ema
 
 Verify whether an email address is valid and actively registered before conducting further investigation:
 
-* [Email Hippo](https://tools.verifyemailaddress.io/) - Connects to mail servers to verify whether an email address and mailbox actually exist
+* [Email Hippo](https://tools.emailhippo.com/) - Connects to mail servers to verify whether an email address and mailbox actually exist
 * [Verify Email](https://verify-email.org/) - Validates email addresses by connecting directly to mail servers and checking mailbox existence
 * [Email Checker](https://www.emailchecker.com/) - Real-time email validation that confirms address correctness and active status without sending messages
 * [NeverBounce](https://neverbounce.com/) - Enterprise-grade email verification service with real-time validation

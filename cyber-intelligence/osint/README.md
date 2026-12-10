@@ -21,7 +21,7 @@ This section intentionally avoids most active scanning and exploitation tooling.
 * [IntelTechniques OSINT Book and Tools](https://inteltechniques.com/book1) - Michael Bazzell's OSINT resources and search tools.
 * [OH SHINT](https://ohshint.gitbook.io/) - Detailed OSINT link collection.
 * [Security Sift: Passive Reconnaissance](http://www.securitysift.com/passive-reconnaissance/) - Passive recon workflow reference.
-* [Penetration Testing Execution Standard: Intelligence Gathering](http://www.pentest-standard.org/index.php/Intelligence_Gathering) - Reconnaissance process reference.
+* [Penetration Testing Execution Standard: Intelligence Gathering](https://pentest-standard.readthedocs.io/en/latest/intelligence_gathering.html) - Reconnaissance process reference.
 * [OSINT Handbook 2020](https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf) - Tools and techniques by I-Intelligence.
 * [Randhome OSINT Guide](https://maynier.eu/blog/2019/01/05/2019-osint-guide/) - OSINT workflow and tools.
 * [NixIntel: Gap Analysis for OSINT](https://nixintel.info/osint/using-gap-analysis-to-keep-osint-investigations-on-track/) - Investigation methodology.

@@ -12,7 +12,7 @@ Use this page for SIEM platforms and enrichment techniques used during alert tri
   * [Elastic Training](https://www.elastic.co/training/)
 * [Graylog](https://www.graylog.org/) - Graylog is a fantastically flexible logging solution that also has its own security correlation engine with Graylog Illuminate.
   * [Enhance Windows Security with Sysmon, Winlogbeat and Graylog | Graylog](https://www.graylog.org/post/back-to-basics-enhance-windows-security-with-sysmon-and-graylog)
-* [OSSIM: The Open Source SIEM | AlienVault](https://cybersecurity.att.com/products/ossim) - OSSIM is a super handy security platform that focuses less on the data mining and more of the security alerting. It has an incredibly easy to use security rule generation tool and also can perform cross correlation between data sources.
+* [AlienVault OSSIM licensing and downloads](https://success.levelblue.com/s/article/OSSIM-OSS-licensing) - OSSIM is a super handy security platform that focuses less on the data mining and more of the security alerting. It has an incredibly easy to use security rule generation tool and also can perform cross correlation between data sources.
 * [Wazuh](https://wazuh.com/) - A completely free and open source platform used for threat prevention, detection, and response. It is capable of endpoint security monitoring, incident response, and regulatory compliance. It is widely used and integrates well with the Elastic Stack.
 * [Security Onion](https://securityonionsolutions.com/) - A free and open Linux distribution for threat hunting, enterprise security monitoring, and log management. It includes Elasticsearch, Logstash, Kibana, Suricata, Zeek, Wazuh, and many other security tools pre-configured for immediate use.
 

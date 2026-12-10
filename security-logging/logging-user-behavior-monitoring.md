@@ -13,7 +13,7 @@ Do not start with UEBA if the environment does not have basic asset inventory, i
 
 ## UBA and UEBA Tools
 
-* SIEM-native UEBA features - Many SIEMs include behavior analytics, such as [Splunk UEBA](https://www.splunk.com/en_us/data-insider/user-behavior-analytics-ueba.html).
+* SIEM-native UEBA features - Many SIEMs include behavior analytics, such as [Splunk UEBA](https://www.splunk.com/en_us/blog/learn/user-entity-behavior-analytics-ueba.html).
 * [OpenUBA](https://github.com/GACWR/OpenUBA) - Open source user behavior analytics project. Appears unmaintained; validate before use. The project historically expected multiple weeks of activity before useful baselines.
 * [Microsoft Advanced Threat Analytics](https://learn.microsoft.com/en-us/advanced-threat-analytics/what-is-ata) - Deprecated Microsoft behavioral analytics product. Microsoft Defender for Identity is the replacement.
 * [Microsoft Defender for Identity](https://www.microsoft.com/en-us/security/business/threat-protection/identity-defender)

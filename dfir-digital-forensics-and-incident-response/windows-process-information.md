@@ -235,4 +235,4 @@ FOR /F %i IN ('wmic process where "ExecutablePath is not null" get ExecutablePat
 
 *   **[Sysinternals Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer)**: Advanced Task Manager replacement.
 *   **[Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon)**: Real-time file system, Registry, and process/thread activity.
-*   **[System Informer](https://systeminformer.sourceforge.io/)** (formerly Process Hacker): A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.
+*   **[System Informer](https://systeminformer.io/)** (formerly Process Hacker): A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.

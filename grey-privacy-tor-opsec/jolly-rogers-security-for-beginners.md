@@ -1011,7 +1011,7 @@ Believe it or not, there are a decent amount of people on Craigslist that you ca
 5\. Mine your own Bitcoins\
 I am not going to get into how to mine Bitcoins, or whether or not you should, but if you want to get Bitcoins without dealing with other people, this is one of the ways you can do it. Run your miners over Tor, stay anonymous and you will have yourself some untainted Bitcoins.\
 \
-Okay, so now you have yourself some Bitcoins, how can you get them to somebody else that you want to buy something off of or trade with? As you probably know by now, every single transaction is tracked on BlockChain.info. My wallet address that I have set up for donations for the hours I have spent working on this thread is 1PkJ928QWC5BuQAsHoNQzRV5wfnveJSRCp. You can check out the transactions related to it by going to the following address.\
+Okay, so now you have yourself some Bitcoins, how can you get them to somebody else that you want to buy something off of or trade with? As you probably know by now, every single transaction is tracked on `BlockChain.info`. My wallet address that I have set up for donations for the hours I have spent working on this thread is 1PkJ928QWC5BuQAsHoNQzRV5wfnveJSRCp. You can check out the transactions related to it by going to the following address.\
 \
 hxxp://blockchain.info/address/1PkJ928QWC5BuQAsHoNQzRV5wfnveJSRCp\
 \
@@ -1030,7 +1030,7 @@ BitcoinFog has been around for a while now and most people seem happy with the s
 \
 When you withdraw your coins from BitcoinFog, please make sure you send them to a new wallet, and not the same wallet that you used to deposit them into BitcoinFog. Another option you can have when withdrawing the coins from BitcoinFog, is to get BitcoinFog to withdraw the coins directly to the person you want to buy something from. This takes the step of creating a new wallet and then having to forward it on and will keep things again extremely hard to track. Just keep their transaction fees in mind to make sure your desired seller is going to receive the correct amount of Bitcoins needed for the purchase or exchange.\
 \
-Two other options you can use are provided by Blockchain.info and can be accessed by creating a wallet and logging in to it. Send Shared and Shared Coin. Send Shared is another way of mixing up coins, the way that it works is, you send your money into the giant pot and it gets matched up with somebody else who is sending the same amount. An example of this is let us say we have 4 people. A, B and X, Y. Person A is sending 1 Bitcoin to person B and person X is sending 1 Bitcoin to person Y. Send Shared will match these amounts together, and it will mix them so that person A sends their 1 Bitcoin to person Y and person X sends their Bitcoin to person B. This way you are breaking the chain that links person A to person B because there is no record of person A ever sending anything to person B. This is a very good option to use, and one that many people prefer. Of course, there are many people using Send Shared, so the likelihood of there just being 4 people mixing up transaction is going to be more like 10,000 or more, making it pretty much impossible to track.\
+Two other options you can use are provided by `Blockchain.info` and can be accessed by creating a wallet and logging in to it. Send Shared and Shared Coin. Send Shared is another way of mixing up coins, the way that it works is, you send your money into the giant pot and it gets matched up with somebody else who is sending the same amount. An example of this is let us say we have 4 people. A, B and X, Y. Person A is sending 1 Bitcoin to person B and person X is sending 1 Bitcoin to person Y. Send Shared will match these amounts together, and it will mix them so that person A sends their 1 Bitcoin to person Y and person X sends their Bitcoin to person B. This way you are breaking the chain that links person A to person B because there is no record of person A ever sending anything to person B. This is a very good option to use, and one that many people prefer. Of course, there are many people using Send Shared, so the likelihood of there just being 4 people mixing up transaction is going to be more like 10,000 or more, making it pretty much impossible to track.\
 \
 Shared coin uses a different method called coinjoin. Shared coin hosts a coinjoin server which acts as a meeting point for multiple people to join together in a single transaction. Having multiple people in a transaction improves privacy by making transactions more difficult to analyse. The important distinction between traditional mixing services is the server cannot confiscate or steal your coins. A sharedcoin transaction will look something like the following.\
 \
@@ -1425,7 +1425,7 @@ He has released a voip attack software.\
 Claims to have made mad loot on being an exploit broker (middleman).\
 hxxps://www.solidierx.com/hdb/Grugq\
 \
-Why are we talking about the Grugq? Who cares? Well, he has some of the best information on keeping yourself anonymous and maintaining privacy online and he is somebody who you should all familiarize yourselves with. He writes blog posts, and he has done video presentations at security and hacker conferences, with his most famous presentation, at least in the world of Silk Road being the one he did on OpSec. Since I know it is hard for Tails users to watch videos on YouTube, I decided to download it from YouTube and upload it to AnonFiles.com so you all can watch it. The presentation is about 1 hour long, and an essential to everyone who wishes to maintain their anonymity online. Remember, you only have to screw up once.\
+Why are we talking about the Grugq? Who cares? Well, he has some of the best information on keeping yourself anonymous and maintaining privacy online and he is somebody who you should all familiarize yourselves with. He writes blog posts, and he has done video presentations at security and hacker conferences, with his most famous presentation, at least in the world of Silk Road being the one he did on OpSec. Since I know it is hard for Tails users to watch videos on YouTube, I decided to download it from YouTube and upload it to `AnonFiles.com` so you all can watch it. The presentation is about 1 hour long, and an essential to everyone who wishes to maintain their anonymity online. Remember, you only have to screw up once.\
 \
 hxxps://anonfiles.com/file/b6de41da8d1fca2fabf725f79d2a90df\
 \
@@ -1929,7 +1929,7 @@ He talks about legitmate, confirmed capabilities of the NSA from FOIA leaked doc
 \
 The video can be watched on YouTube using HTML5 embedded instead of flash at the following page. hxxps://www.youtube.com/embed/vILAlhwUgIU\
 \
-I also uploaded it on AnonFiles.com in case you would prefer to download it and watch it in Tails.\
+I also uploaded it on `AnonFiles.com` in case you would prefer to download it and watch it in Tails.\
 \
 hxxps://anonfiles.com/file/eb07bbcc15ae5aeba1e1322d2995fdde\
 \

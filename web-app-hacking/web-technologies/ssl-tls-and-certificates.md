@@ -17,7 +17,7 @@ This page is for TLS configuration testing and certificate handling in a web con
 * [tls.bufferover.run](https://tls.bufferover.run/) - Quickly find certificates in IPv4 space
 * [CertSpotter](https://sslmate.com/certspotter/) - Monitors your domains for expiring, unauthorized, and invalid SSL certificates
 * [SynapsInt](https://synapsint.com/) - The unified OSINT research tool
-* [Censys - Certificates](https://search.censys.io/certificates) - Certificates Search
+* [Censys Certificate Dataset](https://docs.censys.com/docs/platform-certificate-dataset) - Certificate search documentation.
 * [Microsoft Defender Threat Intelligence](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-threat-intelligence) - RiskIQ PassiveTotal has been folded into Microsoft Defender Threat Intelligence.
 
 ## OpenSSL

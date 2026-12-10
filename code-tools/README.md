@@ -96,7 +96,6 @@ Use these tools for encoding, decoding, formatting, and quick data transformatio
 * [dCode](https://www.dcode.fr/tools-list) - Large toolkit for encoders, ciphers, puzzles, and data conversion.
 * [quipqiup](https://quipqiup.com/) - Cryptogram solver.
 * [RapidTables Hex to ASCII](https://www.rapidtables.com/convert/number/hex-to-ascii.html) - Hex/text conversion.
-* [DDecode](http://ddecode.com/hexdecoder/) - Hex, octal, and HTML decoder.
 * [AES Encryption](https://aesencryption.net/) - AES encryption/decryption utility.
 * [Google Encode/Decode](https://toolbox.googleapps.com/apps/encode_decode/) - Google encoding and decoding utility.
 * [Base64 Decode and Encode](https://www.base64decode.org/) - Base64 encoder and decoder.

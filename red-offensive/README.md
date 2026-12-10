@@ -46,7 +46,7 @@ Start with the engagement scope and rules of engagement. Then move through the p
 
 ## Methodology and Engagement References
 
-* [PTES Technical Guidelines](http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines) - Penetration Testing Execution Standard.
+* [PTES Technical Guidelines](https://pentest-standard.readthedocs.io/en/latest/technical_guidelines.html) - Penetration Testing Execution Standard.
 * [OSSTMM 3](https://www.isecom.org/OSSTMM.3.pdf) - Open Source Security Testing Methodology Manual.
 * [ISECOM](https://www.isecom.org/) - Community behind OSSTMM and related security methodology resources.
 * [NIST SP 800-115](https://csrc.nist.gov/publications/detail/sp/800-115/final) - Technical Guide to Information Security Testing and Assessment.

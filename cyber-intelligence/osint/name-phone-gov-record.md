@@ -167,7 +167,7 @@ Voter registration records are public in many states and can provide address his
 
 * [https://search.gleif.org/](https://search.gleif.org/) - Look up company information from Global Legal Entity Identifier Foundation (GLEIF).
 * [https://opencorporates.com](https://opencorporates.com) - Giant public database of corporate information.
-* [SEC EDGAR](https://www.sec.gov/edgar.shtml) - All companies, foreign and domestic, are required to file registration statements, periodic reports, and other forms electronically through EDGAR. Anyone can access and download this information for free. Here you'll find links to a complete list of filings available through EDGAR and instructions for searching the EDGAR database.
+* [SEC EDGAR](https://www.sec.gov/search-filings) - All companies, foreign and domestic, are required to file registration statements, periodic reports, and other forms electronically through EDGAR. Anyone can access and download this information for free. Here you'll find links to a complete list of filings available through EDGAR and instructions for searching the EDGAR database.
 * [IRS Form 990 Search](https://www.irs.gov/charities-non-profits/form-990-series-downloads) - Search tax-exempt organization filings (non-profits). Also available through [ProPublica Nonprofit Explorer](https://projects.propublica.org/nonprofits/).
 * [D&B Hoovers](https://www.dnb.com/products/marketing-sales/dnb-hoovers.html) - Comprehensive business intelligence platform with company profiles, financials, and contacts (requires subscription).
 * [Crunchbase](https://www.crunchbase.com/) - Database of startups, funding rounds, investors, and key personnel in the technology sector.

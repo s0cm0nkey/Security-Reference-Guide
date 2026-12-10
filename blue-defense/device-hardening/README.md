@@ -77,7 +77,7 @@ The best way to understand device hardening and how to perform it is to follow [
 
 ### Email Defense Hardening
 
-* [Cyber.gov.au: Combat Fake Emails](https://www.cyber.gov.au/sites/default/files/2020-05/PROTECT%20-%20How%20to%20Combat%20Fake%20Emails%20%28September%202019%29.pdf)
+* [Cyber.gov.au: Combat Fake Emails](https://www.cyber.gov.au/sites/default/files/2026-10/How%20to%20combat%20fake%20emails%20%28October%202021%29.pdf)
 * [M3AAWG: Parked Domains Best Practices](https://www.m3aawg.org/sites/default/files/m3aawg_parked_domains_bp-2015-12.pdf)
 * [M3AAWG: Email Authentication Best Practices](https://www.m3aawg.org/sites/default/files/m3aawg-email-authentication-recommended-best-practices-09-2020.pdf)
 * [M3AAWG: Malicious Domain Registrations](https://www.m3aawg.org/sites/default/files/m3aawg-maliciousdomainregistratinos-2018-06.pdf)

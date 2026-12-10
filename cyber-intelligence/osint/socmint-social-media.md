@@ -12,8 +12,6 @@
 * [https://www.osintcombine.com/alt-tech-social-search](https://www.osintcombine.com/alt-tech-social-search) - A Google CSE from OSINT Combine that searches across alternative and "non-mainstream" social platforms and boards including Parler, Gab, Minds, BitChute, Rumble, JustPaste.it, WrongThink.net & 8kun.
 * [https://one-plus.github.io/access.html](https://one-plus.github.io/access.html) - Collection of easy-to-use OSINT tools for Facebook, Instagram, X/Twitter, Reddit, Snapchat, YouTube, Twitch, LinkedIn, and other platforms.
 * [https://www.smat-app.com](https://www.smat-app.com) - The Social Media Analysis Toolkit (SMAT) enables activists, journalists, researchers, and social good organizations to analyze and visualize harmful online trends including hate speech, misinformation, and disinformation across platforms such as Reddit, Gab, Parler, 4chan, 8kun, Telegram, Gettr, and more.
-* [https://app.skylens.io](https://app.skylens.io) - Geolocation visualization tool that displays geotagged posts from five social networks (Twitter, YouTube, Instagram, Flickr, and Vkontakte) on a single map.
-* [https://findmyfbid.in/](https://findmyfbid.in/) - Multi-platform toolkit for Facebook, Twitter, Instagram, Reddit, and YouTube. Features include finding user IDs, searching Reddit comments, and calculating YouTube channel earnings.
 * [Hashatit.com](https://www.hashatit.com/) - Hashtag search engine supporting Twitter, Instagram, Facebook, YouTube, and Pinterest.
 * [Social-Analyzer](https://github.com/qeeqbox/social-analyzer) - API, CLI, and web app for analyzing and finding a person's profile across 1000+ social media/websites.
 
@@ -95,7 +93,6 @@ Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Refe
 * [instaloader](https://www.kali.org/tools/instaloader/) - Command-line tool for downloading Instagram content including public and private profiles, hashtags, user stories, feeds, saved media, comments, geotags, and captions. **Note:** Authentication required for most features; may encounter rate limiting.
 * [https://www.searchmy.bio/](https://www.searchmy.bio/) - Search engine for discovering Instagram users and influencers based on their profile biography text.
 * [https://codeofaninja.com/tools/find-instagram-user-id](https://codeofaninja.com/tools/find-instagram-user-id) - Tool for finding Instagram user IDs from usernames.
-* [https://searchusers.com](https://searchusers.com) - Instagram user search by name or username. **Note:** Functionality depends on Instagram's current restrictions.
 * [https://imginn.com](https://imginn.com) - Web-based Instagram viewer for anonymously browsing profiles, downloading photos and videos, and viewing stories without an account. **Note:** May experience downtime or domain changes due to Instagram's anti-scraping measures.
 
 </details>
@@ -193,7 +190,7 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 * [Tgstat](https://tgstat.com) - One of the largest Telegram channel directories featuring detailed analytics on audience growth, engagement metrics, and cross-platform channel mentions.
 * [@VoiceMsgBot](https://t.me/VoiceMsgBot) - Telegram bot that transcribes voice messages to text.
 * [@transcriber\_bot](https://t.me/transcriber\_bot) - Telegram bot that converts voice messages to text in 24 different languages.
-* [Telegramchannels.me](https://telegramchannels.me/list/biggest?language=en) - Rankings of the 100 largest Telegram channels by subscriber count across different categories and languages.
+* [Telegramchannels.me](https://telegramchannels.me/ranking) - Rankings of the 100 largest Telegram channels by subscriber count across different categories and languages.
 * [https://hatless1der.com/telegram-osint-basics-5-tips-anyone-can-do-right](https://hatless1der.com/telegram-osint-basics-5-tips-anyone-can-do-right) - Guide covering five basic Telegram OSINT techniques for investigators.
 
 </details>

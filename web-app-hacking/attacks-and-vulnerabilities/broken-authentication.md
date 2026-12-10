@@ -193,7 +193,7 @@ Source: [Harsh Bothra](https://twitter.com/harshbothra\_) and [https://github.co
   * This is especially important because the code is often a simple 4 or 6-digit number. Without adequate brute-force protection, cracking such a code is trivial.
   * Some websites attempt to prevent this by automatically logging a user out if they enter a certain number of incorrect verification codes. This is ineffective in practice because an advanced attacker can even automate this multi-step process by [creating macros](https://portswigger.net/burp/documentation/desktop/options/sessions#macros) for Burp Intruder. The [Turbo Intruder](https://portswigger.net/bappstore/9abaa233088242e8be252cd4ff534988) extension can also be used for this purpose.
 * Reference
-  * [https://www.perfecto.io/blog/two-factor-authentication](https://www.perfecto.io/blog/two-factor-authentication)
+  * [How to Test Two-Factor Authentication](https://www.perforce.com/blog/perfecto/two-factor-authentication)
   * [https://cheatsheetseries.owasp.org/cheatsheets/Logging\_Vocabulary\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Logging\_Vocabulary\_Cheat\_Sheet.html)
   * [Testing Two-Factor Authentication](https://www.nccgroup.com/research/testing-two-factor-authentication/)
 

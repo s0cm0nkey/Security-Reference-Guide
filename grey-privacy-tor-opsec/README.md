@@ -60,12 +60,12 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [Cover Your Tracks](https://coveryourtracks.eff.org/) - EFF browser tracking and fingerprinting test. Replaces the older Panopticlick branding.
 * [AmIUnique](https://amiunique.org/) - Browser fingerprint uniqueness check.
 * [Privacy Analyzer](https://privacy.net/analyzer/) - Browser data exposure check.
-* [Browser Mirror](https://centralops.net/asp/co/BrowserMirror.vbs.asp) - Shows browser headers and exposed client data.
+* [Browser Mirror](https://hexillion.com/co/BrowserMirror) - Shows browser headers and exposed client data.
 * [Webkay](https://webkay.robinlinus.com/) - Demonstrates what browser APIs expose.
 * [GRC ShieldsUP](https://www.grc.com/shieldsup) - Internet connection and router exposure check.
 * [ipleak.net](https://ipleak.net/) - IP, DNS, WebRTC, and user-agent leak checks.
 * [BrowserLeaks](https://browserleaks.com/) - Browser security and privacy testing tools.
-* [SOCRadar VPNRadar](https://socradar.io/labs/vpnradar/) - VPN privacy checker.
+* [SOCRadar VPNRadar](https://socradar.io/free-tools/soc-incident-toolkit/vpn-radar) - VPN privacy checker.
 * [Tenta browser test](https://tenta.com/test/) - Historical leak-check tool; verify current availability before relying on it.
 * [Shut Up Trackers browser tweaks](https://shutuptrackers.com/browser/tweaks.php) - Older Firefox tweak list. Prefer current Firefox/Mullvad/arkenfox guidance for maintained hardening.
 
