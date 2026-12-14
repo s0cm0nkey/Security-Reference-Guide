@@ -217,6 +217,7 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 <summary>X (Twitter)</summary>
 
+* [TwitterAPI.io free viewer](https://twitterapi.io/tools/twitter-viewer) - Third-party viewer for an account's public X posts and replies without signing in. See the [paid API docs](https://docs.twitterapi.io/api-reference/endpoint/tweet_advanced_search) for scripted searches by keyword and date.
 * Advanced Search - [https://twitter.com/search-advanced](https://twitter.com/search-advanced) - X's native advanced search interface.
 * User Reports
   * [https://tinfoleak.com/](https://tinfoleak.com/) - Tool for discovering X/Twitter user information leaks and metadata analysis. **Note:** Limited functionality due to API changes.
