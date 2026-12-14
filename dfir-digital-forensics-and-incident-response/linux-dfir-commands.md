@@ -31,7 +31,7 @@ dd if=/dev/sda1 of=/[outputlocation]
 
 ## Misc Useful Tools
 
-* [UAC Unix-like artifact collector](https://github.com/tclahr/uac) - Collect artifacts from Unix-like systems or mounted filesystems with scoped profiles and hashed output archives.
+* [UAC Unix-like artifact collector](https://github.com/tclahr/uac) - Use scoped profiles to collect artifacts and record hashes. Use `--mount-point` to collect from a mounted filesystem.
 
 [FastIR](https://github.com/SekoiaLab/Fastir\_Collector\_Linux)
 
