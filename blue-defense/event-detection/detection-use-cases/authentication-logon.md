@@ -104,3 +104,6 @@ For Windows Event ID references used by this page, see:
     * AND
     * Dest port=0 OR Dest IP=127.0.0.1
 
+## Reference
+
+* [Microsoft Entra sign-in logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins) - Explains sign-in types and the identity, authentication, and access details available in Microsoft Entra logs.

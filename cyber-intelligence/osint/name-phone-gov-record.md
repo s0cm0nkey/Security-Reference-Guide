@@ -67,6 +67,8 @@ Local helper copy: [Telephone.html](https://github.com/s0cm0nkey/Security-Refere
 
 ## Government and Business Records
 
+* [Beneficial Ownership Data Standard](https://standard.openownership.org/en/latest/) - Defines a common structure for comparing company ownership and control records across sources.
+
 The U.S. government maintains extensive documentation, and thanks to initiatives like the Freedom of Information Act (FOIA), much of this information is publicly accessible. The **Business.html** tool searches through multiple sources including public records, voter records, and court documents to consolidate business and government-related information.
 
 * [OH SHINT TRADINT Links](https://ohshint.gitbook.io/oh-shint-its-a-blog/osint-web-resources/business-research-and-trade-intelligence-tradint)

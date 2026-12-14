@@ -55,6 +55,7 @@ _For training on APIs and API hacking, please see_ [_https://github.com/jassics/
 
 ### [GraphQL](https://graphql.org/)
 
+* [OWASP Application Security Testing for GraphQL](https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html) - Explains controls and test criteria for GraphQL authorization, query limits, and input handling.
 * [InQL](https://github.com/doyensec/inql) - A Burp Extension for GraphQL Security Testing
 * [https://hackernoon.com/understanding-graphql-part-1-nxm3uv9](https://hackernoon.com/understanding-graphql-part-1-nxm3uv9)
 * [https://graphql.org/learn/introspection/](https://graphql.org/learn/introspection/)

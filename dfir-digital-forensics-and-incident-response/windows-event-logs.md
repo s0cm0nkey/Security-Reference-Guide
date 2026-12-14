@@ -226,6 +226,8 @@ From here you can analyse the CSV using Timeline explorer to view relevant infor
 
 ### Creating a Super Timeline <a href="#super-timeline-a-host" id="super-timeline-a-host"></a>
 
+* [evtx](https://github.com/omerbenamram/evtx) - Parse offline Windows EVTX files and export records as XML or JSON Lines with evtx_dump.
+
 This can be done using [Plaso (Log2Timeline)](https://plaso.readthedocs.io/en/latest/)
 
 ### Application and Server Logs

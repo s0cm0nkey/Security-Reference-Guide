@@ -223,3 +223,7 @@ For Sysmon configuration and Windows Event ID references, see:
 {% content-ref url="windows-event-id-logging-list.md" %}
 [windows-event-id-logging-list.md](windows-event-id-logging-list.md)
 {% endcontent-ref %}
+
+## Reference
+
+* [Microsoft Defender XDR DeviceProcessEvents schema](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-deviceprocessevents-table) - Defines fields for process creation and related endpoint events in Microsoft Defender XDR advanced hunting.

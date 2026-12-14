@@ -81,6 +81,7 @@ A peer-to-peer hypermedia protocol designed to preserve and grow humanity's know
 
 <summary>Reference</summary>
 
+* [Tor Project onion service overview](https://community.torproject.org/onion-services/overview/) - Explains how onion addresses, descriptors, and rendezvous circuits work.
 * [OSINT Combine - Dark Web Searching](https://www.osintcombine.com/post/dark-web-searching)
 * [OSINTme - Darknet Diving: Conducting OSINT on Onion Sites](https://www.osintme.com/index.php/2019/11/24/darknet-diving-conducting-osint-on-onion-sites/)
 * [OSINTme - List of Darknet Markets for Investigators](https://www.osintme.com/index.php/2020/11/21/list-of-darknet-markets-for-investigators/)

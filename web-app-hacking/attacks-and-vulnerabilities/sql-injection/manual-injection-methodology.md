@@ -68,3 +68,7 @@ SQL injection can be detected manually by using a systematic set of tests agains
   * Always true statements: OR 1=1, OR 2=2, 1 <> 2
 
 [https://portswigger.net/web-security/sql-injection/examining-the-database](https://portswigger.net/web-security/sql-injection/examining-the-database)
+
+## Reference
+
+* [SQLite parameter binding documentation](https://sqlite.org/c3ref/bind_blob.html) - Lists SQLite parameter-binding APIs and the supported placeholder syntax.

@@ -14,6 +14,7 @@ For a CSRF attack to be possible, three key conditions must be in place:
 
 ### **Resources**
 
+* [MDN Fetch Metadata request headers](https://developer.mozilla.org/en-US/docs/Glossary/Fetch_metadata_request_header) - Explains browser-supplied Fetch Metadata headers that can help servers reject unwanted cross-site requests.
 * [https://portswigger.net/web-security/csrf/xss-vs-csrf](https://portswigger.net/web-security/csrf/xss-vs-csrf)
 * [https://portswigger.net/web-security/csrf/tokens](https://portswigger.net/web-security/csrf/tokens)
 * [How to Exploit CSRF Vulnerabilities](http://tipstrickshack.blogspot.cl/2012/10/how-to-exploit-csfr-vulnerabilitycsrf.html) - Older tutorial; validate examples against current browser behavior.

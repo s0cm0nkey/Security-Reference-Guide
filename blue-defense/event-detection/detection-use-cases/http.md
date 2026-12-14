@@ -2,6 +2,7 @@
 
 ## **HTTP Detection Use Cases**
 
+* [Zeek HTTP log reference](https://docs.zeek.org/en/current/logs/http.html) - Explains Zeek HTTP log fields for methods, status codes, URIs, and connection correlation.
 * Unauthorized proxy detection and WPAD attacks
   * If the XFF field is present, a proxy is being used. We can look for the presence of the XFF field in HTTP logs where the source IP does not match approved Web Servers. This will discover policy violations, and WPAD based MITM attacks
 * Meterpreter over HTTP

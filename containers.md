@@ -104,6 +104,7 @@ Use these references only for environments where you have explicit authorization
 
 ### Basics and Reference
 
+* [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) - Lists the Kubernetes Privileged, Baseline, and Restricted profiles and the fields each profile checks.
 * [Docker 101 tutorial](https://www.docker.com/101-tutorial)
 * [Docker getting started image](https://hub.docker.com/r/docker/getting-started)
 * [Docker Handbook](https://docker-handbook.farhan.dev/)

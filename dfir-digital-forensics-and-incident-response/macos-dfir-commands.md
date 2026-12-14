@@ -310,3 +310,7 @@ mdls <file>
 sudo kextload MacPmem.kext
 sudo dd if=/dev/pmem of=memorydump.raw
 ```
+
+## Reference
+
+* [mac_apt plugin documentation](https://github.com/ydkhatri/mac_apt/wiki) - Lists mac_apt plugins and the macOS evidence sources each plugin can parse.

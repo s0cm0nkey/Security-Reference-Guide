@@ -91,3 +91,7 @@ Get-WinEvent -LogName Application -MaxEvents 100 |
 Reference:
 
 * [SANS Get-WinEvent Cheatsheet](https://wiki.sans.blue/Tools/pdfs/Get-WinEvent.pdf)
+
+## Reference
+
+* [PowerShell about_Error_Handling](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_error_handling) - Explains terminating and non-terminating errors and the controls for handling them in PowerShell scripts.

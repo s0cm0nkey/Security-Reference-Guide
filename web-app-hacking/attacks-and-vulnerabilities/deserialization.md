@@ -55,6 +55,7 @@
 
 ## **Resources**
 
+* [Oracle Java serialization filtering guide](https://docs.oracle.com/en/java/javase/21/core/serialization-filtering1.html) - Documents how Java serialization filters can restrict types, depth, references, and stream size.
 * [Java Deserialization CheatSheet](https://github.com/GrrrDog/Java-Deserialization-Cheat-Sheet)
 * [https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/](https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/)
 * [https://xapax.github.io/security/#attacking\_web\_applications/deserialization\_attacks/](https://xapax.github.io/security/#attacking\_web\_applications/deserialization\_attacks/)

@@ -61,6 +61,8 @@ Community sandbox availability can change quickly. Verify current status before 
 
 ## **Local Sandbox Tools**
 
+* [CAPE Sandbox documentation](https://capev2.readthedocs.io/en/latest/) - Upstream CAPE documentation for deployment, configuration, and operating an isolated sandbox.
+
 Local sandboxes are the preferred method when handling PII or highly sensitive targeted malware. They run on your own infrastructure, ensuring data does not leave your control.
 
 *   **[CAPE Sandbox](https://github.com/kevoreilly/CAPEv2)** - CAPE (Config And Payload Extraction) is a major fork of Cuckoo Sandbox designed to extract payloads and configurations from malware automatically. It is currently more actively maintained than the original Cuckoo v2.

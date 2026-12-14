@@ -154,6 +154,8 @@ Domain-focused passive investigation workflows live in Domain OSINT.
 
 ## Investigation Tools
 
+* [Shadowserver public reports](https://www.shadowserver.org/what-we-do/network-reporting/) - Describes Shadowserver’s network reports, including what the observations cover and who can receive them.
+
 {% hint style="info" %}
 Some tools require more complex URL structures than simple parameter appending. Additional functionality may be needed for full automation.
 {% endhint %}

@@ -72,3 +72,7 @@ For selecting collection priorities:
 The older September 2018 Windows ATT&CK logging cheat sheet is a historical reference. Prefer maintained ATT&CK mappings and Malware Archaeology resources for current work.
 
 {% embed url="https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/5b8f091c0ebbe8644d3a886c/1536100639356/Windows+ATT%26CK_Logging+Cheat+Sheet_ver_Sept_2018.pdf" %}
+
+## Reference
+
+* [OpenTelemetry semantic conventions for logs](https://opentelemetry.io/docs/specs/semconv/general/logs/) - Defines standard attributes for representing logs consistently across OpenTelemetry sources.

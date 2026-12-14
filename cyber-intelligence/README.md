@@ -59,6 +59,7 @@ The cycle is iterative. Analysis often exposes new collection gaps, and feedback
 
 ## Reference and Theory
 
+* [ODNI Intelligence Community Directive 203](https://archive.dni.gov/files/documents/ICD/ICD-203.pdf) - Defines analytic standards for assessing sources, expressing uncertainty, and distinguishing evidence from judgments.
 * [Intelligence.gov: How Intelligence Works](https://www.intel.gov/how-the-ic-works)
 * [Sergio Caltagirone: Intelligence Cycle](https://sroberts.io/posts/intelligence-concepts-the-intelligence-cycle/)
 * [Sergio Caltagirone: F3EAD](https://sroberts.io/posts/intelligence-concepts-f3ead/)

@@ -233,6 +233,7 @@ FOR /F %i IN ('wmic process where "ExecutablePath is not null" get ExecutablePat
 
 ## Recommended Functional Resources
 
+* [Microsoft Win32_Process schema](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-process) - Defines process properties, methods, and privilege requirements for the Win32_Process CIM class.
 *   **[Sysinternals Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer)**: Advanced Task Manager replacement.
 *   **[Sysinternals Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon)**: Real-time file system, Registry, and process/thread activity.
 *   **[System Informer](https://systeminformer.io/)** (formerly Process Hacker): A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.

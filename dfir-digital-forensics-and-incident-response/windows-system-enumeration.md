@@ -946,3 +946,7 @@ at
 netsh firewall show config
 netsh firewall show state
 ```
+
+## Reference
+
+* [Velociraptor Windows system artifacts](https://docs.velociraptor.app/artifact_references/) - Browse Velociraptor artifact definitions to identify what evidence each Windows collection can return.

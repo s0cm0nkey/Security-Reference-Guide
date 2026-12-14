@@ -2,6 +2,7 @@
 
 ## Tools and Resources
 
+* [OWASP Multifactor Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html) - Covers factor selection, account recovery, enrollment, and changes to multifactor authentication.
 * Burp Guide - [https://portswigger.net/web-security/authentication](https://portswigger.net/web-security/authentication)
 * [Comprehensive Guide on Broken Authentication & Session Management](https://www.hackingarticles.in/comprehensive-guide-on-broken-authentication-session-management/)
 * [https://cheatsheetseries.owasp.org/cheatsheets/Authentication\_Cheat\_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Authentication\_Cheat\_Sheet.html)

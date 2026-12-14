@@ -22,6 +22,7 @@ Cross-site WebSocket hijacking (also known as cross-origin WebSocket hijacking) 
 
 ### Reference
 
+* [OWASP WebSocket Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html) - Covers WebSocket origin validation, authentication, message limits, and logging.
 * [https://portswigger.net/burp/documentation/desktop/tools/proxy/options#intercepting-websocket-messages](https://portswigger.net/burp/documentation/desktop/tools/proxy/options#intercepting-websocket-messages)
 * [https://xapax.github.io/security/#attacking\_web\_applications/cross\_site\_web\_socket\_hijack/](https://xapax.github.io/security/#attacking\_web\_applications/cross\_site\_web\_socket\_hijack/)
 

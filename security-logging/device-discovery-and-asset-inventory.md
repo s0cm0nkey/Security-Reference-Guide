@@ -123,6 +123,7 @@ Get-WmiObject -Class Win32_UserAccount -Filter "LocalAccount='True'"
 
 ## Baseline Tools
 
+* [NIST IR 8011 Vol. 2 Hardware Asset Management](https://csrc.nist.gov/pubs/ir/8011/v2/final) - Defines hardware inventory criteria and assessment procedures for asset-management controls.
 * [Log Campaign](https://github.com/HASecuritySolutions/LogCampaign) - PowerShell framework for creating device baselines and logging them to Windows channels or syslog.
 * [Kansa](https://github.com/davehull/Kansa) - Incident-response collection framework. Useful for baselines in labs or IR workflows, but canonical DFIR coverage belongs in DFIR.
 

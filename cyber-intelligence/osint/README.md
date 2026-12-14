@@ -38,6 +38,7 @@ Training, CTFs, TryHackMe rooms, and OSINT practice labs are kept in Training.
 
 ## OSINT Communities and Resources
 
+* [Berkeley Protocol on Digital Open Source Investigations](https://digitallibrary.un.org/record/3973652/files/OHCHR_BerkeleyProtocol.pdf?ln=en) - Covers finding, verifying, preserving, and documenting digital open-source evidence in human rights investigations.
 * [OSINTCurious](https://osintcurio.us/) - Community, videos, and resource lists.
 * [OSINT Techniques](https://www.osinttechniques.com/) - Tool lists, videos, and OSINT blog.
 * [OSINT Dojo](https://www.osintdojo.com/) - Learning road map and OSINT challenges.

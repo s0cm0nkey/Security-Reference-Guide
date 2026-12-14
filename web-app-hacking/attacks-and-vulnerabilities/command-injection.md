@@ -25,6 +25,7 @@ We know that active command injection occurs when you can see the response from 
 
 ## **Tools and Resources**
 
+* [Semgrep command-injection prevention for Python](https://semgrep.dev/docs/cheat-sheets/python-command-injection) - Shows how Python code can pass arguments safely to subprocesses and where shell invocation creates injection risk.
 * [Commix](https://github.com/commixproject/commix) - Commix is an open source penetration testing tool that automates the detection and exploitation of [command injection](https://owasp.org/www-community/attacks/Command_Injection) vulnerabilities.
   * [https://www.kali.org/tools/commix/](https://www.kali.org/tools/commix/)
   * [Command Injection to Meterpreter using Commix](https://www.hackingarticles.in/command-injection-meterpreter-using-commix/)

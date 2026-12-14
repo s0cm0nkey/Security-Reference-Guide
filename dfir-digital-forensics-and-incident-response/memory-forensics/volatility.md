@@ -8,6 +8,8 @@ Volatility is a memory forensics framework for extracting and analyzing data fro
 * [Volatility samples](https://github.com/volatilityfoundation/volatility/wiki/Memory-Samples)
 
 ### Volatility 3 Resources
+
+* [Volatility 3 symbol tables](https://volatility3.readthedocs.io/en/latest/symbol-tables.html) - Explains Volatility 3 symbol tables and how to confirm the framework finds the correct symbols.
 * [Volatility 3 Source Code](https://github.com/volatilityfoundation/volatility3/)
 * [Volatility 3 Documentation](https://volatility3.readthedocs.io/en/latest/basics.html)
 * [Memory Forensics R Illustrated](https://volatility-labs.blogspot.com/2021/10/memory-forensics-r-illustrated.html)

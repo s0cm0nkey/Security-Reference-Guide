@@ -45,6 +45,8 @@
 
 ## Phishing
 
+* [NIST Phish Scale User Guide](https://csrc.nist.gov/pubs/tn/2276/final) - Explains how to rate the difficulty of simulated phishing messages when interpreting training results.
+
 {% tabs %}
 {% tab title="Tools" %}
 * [squarephish](https://github.com/secureworks/squarephish) - SquarePhish is an advanced phishing tool that uses a technique combining the OAuth Device code authentication flow and QR codes.

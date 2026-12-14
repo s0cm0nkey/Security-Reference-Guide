@@ -60,6 +60,7 @@ One of the best starting places for looking for logic flaws, is to navigate  thr
 
 ### **Links and Resources**
 
+* [OWASP ASVS: Validation and Business Logic](https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x11-V2-Validation-and-Business-Logic.md) - ASVS requirements for input validation, business-logic security, and anti-automation controls.
 * [https://portswigger.net/web-security/logic-flaws](https://portswigger.net/web-security/logic-flaws)
 * [https://portswigger.net/web-security/logic-flaws/examples](https://portswigger.net/web-security/logic-flaws/examples)
 * [@harshbothra\_](https://twitter.com/harshbothra\_)

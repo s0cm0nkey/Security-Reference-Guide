@@ -58,6 +58,7 @@ Capture The Flag competitions and challenges are the fun part of being a hacker.
 
 ## CTF-Style Learning Platforms
 
+* [pwn.college CTF Archive](https://pwn.college/ctf-archive/) - Archived public CTF exercises hosted in the pwn.college practice environment.
 * [TryHackMe | Learn Cybersecurity](https://tryhackme.com/) - Tryhackme is one of the best places to learn cyber. It has tons of free content set up in small bite sized modules to teach and train on specific cyber topics. Also has a big scoreboard for bragging rights.
 * [Home | Hacker101](https://www.hacker101.com/) - Great platform with tons of free tutorial videos and CTF challenges to practices your skills on.
 * [Web Security Academy: Free Online Training from PortSwigger](https://portswigger.net/web-security) - Replacing the Web application Hackers Handbook, PortSwigger Academy teaches you everything you need to know about web app pentesting and has hands on labs for each learning module.

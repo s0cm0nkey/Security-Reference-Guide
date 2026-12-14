@@ -246,6 +246,8 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
 
 ### AWS Tools
 
+* [AWS IAM Access Analyzer findings](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-findings.html) - Explains external, internal, and unused access findings and what they mean for AWS IAM review.
+
 #### Offensive
 
 * [Bucket_finder](https://digi.ninja/projects/bucket_finder.php) - Finds and tests Amazon buckets.

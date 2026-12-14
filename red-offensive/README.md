@@ -46,6 +46,7 @@ Start with the engagement scope and rules of engagement. Then move through the p
 
 ## Methodology and Engagement References
 
+* [CISA vulnerability disclosure policy template](https://www.cisa.gov/vulnerability-disclosure-policy-template) - A template for defining authorized scope, reporting channels, and disclosure expectations.
 * [PTES Technical Guidelines](https://pentest-standard.readthedocs.io/en/latest/technical_guidelines.html) - Penetration Testing Execution Standard.
 * [OSSTMM 3](https://www.isecom.org/OSSTMM.3.pdf) - Open Source Security Testing Methodology Manual.
 * [ISECOM](https://www.isecom.org/) - Community behind OSSTMM and related security methodology resources.

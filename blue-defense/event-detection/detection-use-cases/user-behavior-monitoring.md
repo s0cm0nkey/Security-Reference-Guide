@@ -28,6 +28,7 @@ Use this page for UEBA-style starter ideas: activity that may be individually le
 
 ## Notes
 
+* [Microsoft Sentinel UEBA enrichment reference](https://learn.microsoft.com/en-us/azure/sentinel/identify-threats-with-entity-behavior-analytics) - Describes how Microsoft Sentinel UEBA builds behavioral baselines and enriches identity and resource activity.
 * Brute force logins do not require behavioral analysis. They are either malicious or misconfigured, and either case needs a ticket.
 * Compromised accounts are likely to generate more denied access logs. Least privilege helps make this easier to spot.
 * A controlled jump box for all domain admin logins makes privileged sessions easier to track and makes off-path admin logons more visible.

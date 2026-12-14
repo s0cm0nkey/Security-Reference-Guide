@@ -35,6 +35,8 @@ Use this page for AI/ML learning, security research datasets, and free/open sour
 
 ## Machine Learning for Security
 
+* [NIST AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) - NIST guidance for identifying, measuring, and managing risks from generative AI systems.
+
 ### Research Data
 
 Good ML research starts with reliable data. Security datasets can also be useful for detection engineering, packet analysis, malware analysis, and training labs.

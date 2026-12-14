@@ -102,6 +102,8 @@ Use these pages for practical detection ideas by protocol, log type, and behavio
 
 ## Related Sections
 
+* [OWASP Incident Response and Detection Engineering](https://owasp.github.io/DevSecOpsGuideline/2-Process/2-7-Operate/2-7-10-Incident-Response-and-Detection-Engineering/) - Connects incident response stages to detection engineering practices in a DevSecOps workflow.
+
 Some resources are useful to detection teams but belong in other buckets:
 
 * Threat intelligence platforms, feeds, enrichment sources, and reputation lookups live in Cyber Intelligence.

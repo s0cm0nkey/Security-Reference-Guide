@@ -6,6 +6,7 @@
 
 ## **Linux**
 
+* [ss manual](https://man7.org/linux/man-pages/man8/ss.8.html) - Documents Linux socket states, protocol filters, and process information shown by the ss command.
 * &#x20;Open file you do not have permission for
   * In the folder, view owner, permissions and UUID
     * \# ls -la

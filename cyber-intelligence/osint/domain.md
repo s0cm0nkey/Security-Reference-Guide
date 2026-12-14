@@ -34,6 +34,8 @@ Local helper copy: [Domain.html](https://github.com/s0cm0nkey/Security-Reference
 
 ## Passive DNS and Historical Records
 
+* [DNSViz](https://dnsviz.net/) - Visualizes DNS delegation and DNSSEC validation chains for a domain.
+
 Passive DNS systems collect observed DNS resolution history. Use them to find past hosting, related subdomains, and infrastructure relationships without directly touching a target.
 
 * [SecurityTrails](https://securitytrails.com/) - Passive DNS, WHOIS history, and subdomains.

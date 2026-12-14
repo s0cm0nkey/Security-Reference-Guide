@@ -109,6 +109,7 @@ Port scanning identifies exposed services and helps prioritize enumeration. Tune
 
 ### Common Tools
 
+* [OWASP Amass user guide](https://owasp-amass.github.io/docs/) - Documents the Amass asset model and its discovery workflows for authorized assessments.
 * [Masscan](https://github.com/robertdavidgraham/masscan) - Internet-scale TCP port scanner.
 * [RustScan](https://github.com/RustScan/RustScan) - Fast port scanner that can hand results to Nmap.
 * [naabu](https://github.com/projectdiscovery/naabu) - Fast ProjectDiscovery port scanner.

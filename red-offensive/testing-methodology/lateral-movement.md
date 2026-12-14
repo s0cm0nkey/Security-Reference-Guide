@@ -278,3 +278,7 @@ rinetd&#x20;
 * _PTFM: Admin Shares - pg. 51_
 {% endtab %}
 {% endtabs %}
+
+## Reference
+
+* [CISA joint guidance for detecting and mitigating AD compromises](https://www.cisa.gov/resources-tools/resources/detecting-and-mitigating-active-directory-compromises) - Describes Active Directory compromise techniques and the associated mitigations and detection opportunities.

@@ -118,6 +118,7 @@ Web pages frequently become unavailable due to deletion, site restructuring, or 
 Additional specialized search engines and utilities for comprehensive OSINT research.
 
 * [Search Engine Colossus](https://www.searchenginecolossus.com/) - Comprehensive directory of search engines worldwide, organized by country and region
+* [Mwmbl](https://mwmbl.org/) - Open-source web search engine with a public search API for comparing results across indexes.
 * [Million Short](https://millionshort.com/) - Unique search engine that filters out the top 100, 1,000, 10,000, 100,000, or 1 million most popular websites, revealing lesser-known sources and obscure content
 * [LeakIX](https://leakix.net/) - Specialized search engine indexing publicly exposed systems and data leaks, combined with an open reporting platform for security findings
 

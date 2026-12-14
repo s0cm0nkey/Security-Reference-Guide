@@ -20,6 +20,7 @@ Blue Team
 * [GitHub - fabacab/awesome-cybersecurity-blueteam: 🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.](https://github.com/fabacab/awesome-cybersecurity-blueteam)&#x20;
 * [CTF-notes/awesome-mitre-attack at master · Shiva108/CTF-notes · GitHub](https://github.com/Shiva108/CTF-notes/tree/master/awesome-mitre-attack)&#x20;
 * [GitHub - caesar0301/awesome-pcaptools: A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.](https://github.com/caesar0301/awesome-pcaptools)&#x20;
+* [Forensic Focus DFIR Tool Release Tracker](https://www.forensicfocus.com/dfir-tool-release-tracker/) - Tracks releases and links to upstream notes for a range of forensic and incident response tools.
 
 OSINT
 

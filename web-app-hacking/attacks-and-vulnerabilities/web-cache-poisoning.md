@@ -11,6 +11,7 @@
 
 ### **Resources**
 
+* [RFC 9111: HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111.html) - Defines HTTP cache keys, response reuse, Vary, and cache-control directives.
 * [https://portswigger.net/research/practical-web-cache-poisoning](https://portswigger.net/research/practical-web-cache-poisoning)
 * [https://portswigger.net/research/web-cache-entanglement](https://portswigger.net/research/web-cache-entanglement)
 * [https://owasp.org/www-community/attacks/Cache\_Poisoning](https://owasp.org/www-community/attacks/Cache\_Poisoning)

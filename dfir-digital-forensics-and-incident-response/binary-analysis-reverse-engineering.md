@@ -37,6 +37,7 @@ There are different types of tools that can be used for this. While generalized 
 
 ### Resources
 
+* [Ghidra debugger course](https://ghidra.re/ghidra_docs/GhidraClass/Debugger/README.html) - Ghidra’s walkthrough of debugger setup, program state, breakpoints, and tracing.
 * [Introduction - The Official Radare2 Book](https://book.rada.re/)
 * [https://r2wiki.readthedocs.io/en/latest/](https://r2wiki.readthedocs.io/en/latest/)
 * [The Official Radare2 Book reference card](https://book.rada.re/refcard/intro.html)

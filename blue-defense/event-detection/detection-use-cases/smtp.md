@@ -6,6 +6,7 @@ description: Detection, Enrichment, and Use cases
 
 ## **Email Server/Security Application - Use Cases**
 
+* [Microsoft Defender for Office 365 EmailEvents schema](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-emailevents-table) - Defines fields exposed by Microsoft Defender for Office 365 mail telemetry in advanced hunting.
 * Built-in tool alerts - These typically include responses for detection of malicious attachments, known malicious senders, and potentially malicious sender domains or URLs within the email itself. Please refer to the tool itself for documentation on its alerting capabilities.
 
 ## **SMTP - Use Cases**

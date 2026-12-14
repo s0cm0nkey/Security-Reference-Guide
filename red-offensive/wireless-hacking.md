@@ -38,3 +38,7 @@ Bettercap wireless and MITM usage overlaps with the network attacks page.
 ### Rogue Access Point
 
 * [https://github.com/P0cL4bs/wifipumpkin3](https://github.com/P0cL4bs/wifipumpkin3) - Powerful framework for rogue access point attack.
+
+## Reference
+
+* [NIST SP 800-153 WLAN security guideline](https://csrc.nist.gov/pubs/sp/800/153/final) - A NIST reference on WLAN security planning, configuration management, and monitoring across the deployment lifecycle.

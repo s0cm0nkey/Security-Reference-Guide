@@ -107,3 +107,7 @@ For Windows Event ID references used by this page, see:
 * Logic -&#x20;
   * Descending count by cmdlet over X time
 * Reference
+
+## Reference
+
+* [Microsoft Event 4688 command-line process auditing](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing) - Explains how Windows Event 4688 can capture command-line arguments and which policy settings control it.

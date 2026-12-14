@@ -2,6 +2,7 @@
 
 ## Tools and Resources
 
+* [RFC 9112: HTTP/1.1 Message Syntax and Routing](https://www.rfc-editor.org/rfc/rfc9112.html) - The HTTP/1.1 specification for message framing, transfer coding, and handling invalid requests.
 * [smuggler](https://github.com/defparam/smuggler) - An HTTP Request Smuggling / Desync testing tool written in Python 3.
 
 ```

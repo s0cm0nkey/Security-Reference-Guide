@@ -133,4 +133,5 @@ The leading web application testing tool on the market. Burp has a free Communit
 
 ### Portswigger's Web Security Academy
 
+* [Burp Suite BChecks documentation](https://portswigger.net/burp/documentation/scanner/bchecks) - Documents Burp’s format for writing custom scanner checks for authorized assessments.
 * [https://portswigger.net/web-security](https://portswigger.net/web-security) - The big training platform for Web Security Testing by the makers of Burp Suite.

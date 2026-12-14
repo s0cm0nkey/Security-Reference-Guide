@@ -4,6 +4,8 @@ Use this page for install notes that are useful when setting up command-line too
 
 ## PowerShell on Linux
 
+* [APT source configuration manual](https://manpages.debian.org/stable/apt/sources.list.5.en.html) - Documents APT source formats and options for scoping repositories and signing keys.
+
 The old PowerShell 6.0.2 Ubuntu 16.04 install snippet that used `libssl1.0.0` and `libicu55` is now obsolete. Use Microsoft's current installation documentation instead.
 
 * [Install PowerShell on Linux](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux)

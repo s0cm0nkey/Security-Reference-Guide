@@ -4,6 +4,7 @@ Use this page as the canonical learning index for programming and scripting reso
 
 ## General Learning Platforms
 
+* [Exercism language tracks](https://exercism.org/tracks) - Practice programming through language-specific exercises and feedback.
 * [Codecademy](https://www.codecademy.com/) - Interactive programming courses.
 * [edX](https://www.edx.org/) - Free and paid courses from universities and training providers.
 * [Coursera](https://www.coursera.org/) - Online courses, certificates, and degrees.

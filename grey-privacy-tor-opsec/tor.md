@@ -8,6 +8,7 @@ Tor privacy work should start with the official Tor Browser, Tails, or Whonix do
 
 ## Official References
 
+* [Tor Project unblocking guide](https://support.torproject.org/tor-browser/circumvention/unblocking-tor/) - The Tor Project’s guide to bridges and connection options when direct Tor connections are blocked.
 * [Tor Project](https://www.torproject.org/)
 * [Tor Browser](https://www.torproject.org/download/)
 * [Check Tor](https://check.torproject.org/) - Verify that your browser is using Tor.

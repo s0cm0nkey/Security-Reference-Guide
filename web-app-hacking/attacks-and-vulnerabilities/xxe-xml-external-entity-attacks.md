@@ -143,3 +143,7 @@
   * If the application tolerates requests containing XML in the message body, and parses the body content as XML, then you can reach the hidden XXE attack surface simply by reformatting requests to use the XML format.
 
 </details>
+
+## Reference
+
+* [Python XML security notes](https://docs.python.org/3/library/xml.html#xml-vulnerabilities) - Documents resource exhaustion and external-entity risks across Python’s XML parsers.

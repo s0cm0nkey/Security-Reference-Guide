@@ -151,3 +151,7 @@ Only use these tools for explicitly authorized load, resilience, or lab testing.
 {% content-ref url="utility-commands.md" %}
 [utility-commands.md](utility-commands.md)
 {% endcontent-ref %}
+
+## Reference
+
+* [Kali metapackages documentation](https://www.kali.org/docs/general-use/metapackages/) - Maps Kali package groups to their intended use and explains how to install a specific group.

@@ -104,6 +104,7 @@ While these tools were historically significant or useful, they are often unmain
 
 ## **Resources and Collections**
 
+* [Canarytokens documentation](https://docs.canarytokens.org/) - Documents token types, setup options, and the alert each defensive token is intended to produce.
 * [**Awesome Lists: Active Defense**](https://github.com/adhdproject/awesome-active-defense)
 * [**ADHD - Active Defense Harbinger Distribution**](https://adhdproject.github.io/#!index.md) - Born from the work of Black Hills Information Security and Active Countermeasures, ADHD is an Ubuntu-based distribution pre-loaded with a comprehensive suite of active defense tools. It also includes extensive learning content.
   * [Source Repo](https://github.com/adhdproject/adhdproject.github.io/blob/master/index.md)

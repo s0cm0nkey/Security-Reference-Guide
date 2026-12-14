@@ -84,6 +84,7 @@ A common and reasonably popular format, though it lacks some granular classifica
 
 ### Other Standards
 
+* [NIST CSF 2.0 Reference Tool](https://csrc.nist.gov/projects/cybersecurity-framework/filters) - Browse and filter the NIST Cybersecurity Framework 2.0 outcomes by function, category, and subcategory.
 * [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/) - The open industry standard for assessing the severity of computer system security vulnerabilities.
 * [STIX/TAXII](https://oasis-open.github.io/cti-documentation/) - Structured Threat Information Expression (STIX) is a language for describing cyber threat intelligence. Trusted Automated Exchange of Intelligence Information (TAXII) defines how STIX information is shared.
 * [STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) - A threat modeling methodology. The acronym stands for Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege.

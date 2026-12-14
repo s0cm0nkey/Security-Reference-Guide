@@ -290,6 +290,7 @@ Check these every day for new tools and tactics for offensive and defensive secu
 
 ### Useful Links
 
+* [NICE free and low-cost learning catalog](https://www.nist.gov/itl/applied-cybersecurity/nice/free-and-low-cost-online-cybersecurity-learning-content) - A NIST catalog of free and low-cost training resources organized for cybersecurity learners.
 * [https://book.hacktricks.xyz/](https://book.hacktricks.xyz/)
 * [https://www.explainshell.com/](https://www.explainshell.com/)
 * [https://isc.sans.edu/links.html](https://isc.sans.edu/links.html)

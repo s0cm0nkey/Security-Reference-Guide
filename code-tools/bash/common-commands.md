@@ -31,6 +31,8 @@ Show status of wireless interfaces
 
 ## Services&#x20;
 
+* [systemctl manual](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) - Documents how systemctl reports systemd unit status, dependencies, and service state.
+
 ```
 Show All
 # systemctl list-unit-files 

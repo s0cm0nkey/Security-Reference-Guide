@@ -390,3 +390,6 @@ Security misconfigurations include:\
 [owasp-7-xss-cross-site-scripting.md](owasp-7-xss-cross-site-scripting.md)
 {% endcontent-ref %}
 
+## Reference
+
+* [OWASP Top 10 2025](https://owasp.org/Top10/2025/) - The 2025 edition of OWASP’s overview of common web application security risks.

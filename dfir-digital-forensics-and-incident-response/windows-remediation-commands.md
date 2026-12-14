@@ -247,3 +247,7 @@ wmic process where processid=[PID] delete
 ```
 bitsadmin /reset /allusers
 ```
+
+## Reference
+
+* [Microsoft auditpol command reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol) - Documents the auditpol commands for reading, modifying, and validating Windows audit policy.

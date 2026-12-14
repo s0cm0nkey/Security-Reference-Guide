@@ -2,6 +2,8 @@
 
 ## **Links and Resources**
 
+* [Nmap XML output documentation](https://nmap.org/book/output-formats-xml-output.html) - Explains how to save Nmap results as XML and parse the output with the documented schema.
+
 {% tabs %}
 {% tab title="Documentation and Reference" %}
 * [https://nmap.org/book/toc.html](https://nmap.org/book/toc.html)&#x20;

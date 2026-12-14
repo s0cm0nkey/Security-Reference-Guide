@@ -711,3 +711,6 @@ gci -path C:\Windows\WinSxS -recurse -include *.dll | Get-AuthenticodeSignature 
 gci -path C:\Windows\WinSxS -recurse -include *.ocx | Get-AuthenticodeSignature | Where-Object Status -NE "Valid" | Select Path | gi -ea SilentlyContinue | filehash | sort -u
 ```
 
+## Reference
+
+* [MITRE ATT&CK Data Components](https://attack.mitre.org/datacomponents/) - Maps ATT&CK data components to specific properties and events that can be collected as detection evidence.

@@ -20,6 +20,7 @@ PGP/OpenPGP is still useful for signing, encryption, file verification, and key 
 
 ## References
 
+* [OpenPGP RFC 9580](https://www.rfc-editor.org/rfc/rfc9580.html) - The current OpenPGP message-format specification for interoperability and compatibility checks.
 * [GnuPG manual](https://gnupg.org/documentation/manuals/gnupg/)
 * [GnuPG getting started](https://gnupg.org/gph/en/manual.html)
 * [Tails OpenPGP and encryption documentation](https://tails.net/doc/encryption_and_privacy/)

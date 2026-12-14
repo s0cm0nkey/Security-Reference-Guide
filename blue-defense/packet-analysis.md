@@ -306,6 +306,7 @@ PowerShell.exe -ExecutionPolicy bypass .\raw-socket-sniffer.ps1 `
 
 ## **Resources**
 
+* [Wireshark Sample Captures](https://wiki.wireshark.org/SampleCaptures) - Public protocol captures for practicing packet analysis and checking dissector behavior offline.
 * Sans cheatsheets for analyzing packet captures - [https://wiki.sans.blue/#!Packets.md](https://wiki.sans.blue/#!Packets.md)
 * [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - A comprehensive source for traffic analysis exercises and tutorials.
 * [https://www.sans.org/reading-room/whitepapers/tools/extracting-files-network-packet-captures-36562](https://www.sans.org/reading-room/whitepapers/tools/extracting-files-network-packet-captures-36562)

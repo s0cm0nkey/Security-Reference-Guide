@@ -18,3 +18,7 @@ For Nmap scanning methodology and scan options, use Scanning and Active Recon.
 {% content-ref url="../../red-offensive/scanning-active-recon/" %}
 [scanning-active-recon](../../red-offensive/scanning-active-recon/)
 {% endcontent-ref %}
+
+## Reference
+
+* [Nmap Ndiff reference](https://nmap.org/book/ndiff-man.html) - Explains what Ndiff compares in Nmap XML output and how it represents scan changes.

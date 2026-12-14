@@ -33,6 +33,7 @@ Cloud logging should capture identity activity, control-plane API calls, workloa
 
 ## Google Cloud
 
+* [Google Cloud Logging query language](https://cloud.google.com/logging/docs/view/logging-query-language) - Documents query operators and field syntax for filtering Google Cloud Logging records.
 * [Cloud Audit Logs](https://cloud.google.com/logging/docs/audit) - Admin activity, data access, system event, and policy denied logs.
 * [VPC Flow Logs](https://cloud.google.com/vpc/docs/flow-logs) - Network flow metadata.
 * [Cloud Logging](https://cloud.google.com/logging/docs) - Centralized logging platform.

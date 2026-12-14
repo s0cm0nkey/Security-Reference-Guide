@@ -32,6 +32,7 @@ This page collects defensive tools that do not fit cleanly into a narrower Blue 
 
 ## Security Infrastructure Tools
 
+* [osquery configuration and query packs](https://osquery.readthedocs.io/en/stable/deployment/configuration/) - Explains how osquery loads configuration and runs scheduled query packs.
 * [Zuul](https://github.com/Netflix/zuul) - L7 application gateway for dynamic routing, monitoring, resiliency, and security.
 * [IPFire](https://www.ipfire.org/) - Open-source firewall distribution.
 * [pfSense](https://www.pfsense.org/) - Open-source firewall and router platform.

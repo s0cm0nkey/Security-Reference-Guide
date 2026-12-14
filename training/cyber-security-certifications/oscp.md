@@ -8,6 +8,8 @@ The OSCP has become a major certification goal for aspiring penetration testers.
 
 ## **Official Documentation** &#x20;
 
+* [OffSec OSCP exam guide](https://www.offsec.com/blog/oscp-exam-guide/) - OffSec’s overview of OSCP exam preparation, format, and expectations.
+
 As always, read the documentation. There are tons of helpful hints and suggestions in the official docs. It also clearly defines the rules of engagement for the exam. Do not use a tool that will invalidate your exam. They give you everything you need in the official course material, use it and stay within bounds.
 
 * [https://www.offsec.com/courses/pen-200/](https://www.offsec.com/courses/pen-200/)

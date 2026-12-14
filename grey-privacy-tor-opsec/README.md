@@ -28,6 +28,8 @@ The Jolly Roger page is preserved as a historical archive and should not be mode
 
 ## Privacy Guides and Reference
 
+* [EFF Surveillance Self-Defense security planning](https://ssd.eff.org/module/your-security-plan) - EFF’s threat-modeling guide for choosing security controls based on assets, risks, and constraints.
+
 <details>
 
 <summary>General Guides</summary>

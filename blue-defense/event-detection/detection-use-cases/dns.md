@@ -41,3 +41,7 @@ For domain investigation, passive DNS, and enrichment tools such as dnstwist and
 {% content-ref url="../../../cyber-intelligence/threat-data.md" %}
 [threat-data.md](../../../cyber-intelligence/threat-data.md)
 {% endcontent-ref %}
+
+## Reference
+
+* [Zeek DNS log reference](https://docs.zeek.org/en/current/logs/dns.html) - Explains Zeek DNS fields for queries, answers, response codes, and transaction context.

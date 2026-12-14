@@ -4,6 +4,8 @@ Regular expressions search for text patterns. They are useful for log analysis, 
 
 ## Regex Tools and Reference
 
+* [Rust regex crate documentation](https://docs.rs/regex/latest/regex/) - Documents Rust regex syntax, Unicode handling, and performance limits.
+
 ### Testers
 
 * [Regex101](https://regex101.com/) - Regex tester and debugger for PCRE, PHP, Python, Go, JavaScript, and more.

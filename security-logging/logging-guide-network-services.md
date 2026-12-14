@@ -42,6 +42,7 @@ Common flow formats:
 
 ## Flow Export and Collection Tools
 
+* [IETF IP Flow Information Export protocol](https://www.rfc-editor.org/rfc/rfc7011.html) - Defines IPFIX templates, data records, and transport between flow exporters and collectors.
 * [YAF](https://tools.netsa.cert.org/yaf/) - Processes PCAP or live traffic into bidirectional IPFIX flows.
 * [OpenArgus](https://openargus.org/) - Real-time flow monitor for traffic auditing.
 * [NTOP / ntopng](https://www.ntop.org/) - Network visibility stack that can create packet captures, NetFlow logs, and traffic probes.

@@ -104,3 +104,6 @@ For packet capture, beaconing, and protocol analysis references, use Packet Anal
 [packet-analysis.md](../../packet-analysis.md)
 {% endcontent-ref %}
 
+## Reference
+
+* [Zeek connection log reference](https://docs.zeek.org/en/current/logs/conn.html) - Explains Zeek connection fields such as connection state, byte counts, and timestamps.

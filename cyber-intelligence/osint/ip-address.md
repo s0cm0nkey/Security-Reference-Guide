@@ -82,6 +82,7 @@ IP geolocation is approximate. Results can reflect ISP registration, VPN/proxy e
 
 ## Additional IP Intelligence Tools
 
+* [RIPEstat Data API](https://stat.ripe.net/docs/02.data-api/) - Query public routing, registration, and historical network data from the RIPE NCC.
 * [Focsec](https://focsec.com/) - IP reputation API for VPN, proxy, Tor, and bot detection.
 
 ## Deprecated or Unreliable Tools

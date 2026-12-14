@@ -6,6 +6,8 @@ description: Password1234!
 
 ## **Guides and Resources**
 
+* [NIST SP 800-63B-4 Authentication and Authenticator Management](https://pages.nist.gov/800-63-4/sp800-63b.html) - Current NIST guidance on authenticator requirements, password policy, and verifier behavior.
+
 {% tabs %}
 {% tab title="General Guides" %}
 * [https://alexandreborgesbrazil.files.wordpress.com/2013/08/introduction\_to\_password\_cracking\_part\_1.pdf](https://alexandreborgesbrazil.files.wordpress.com/2013/08/introduction\_to\_password\_cracking\_part\_1.pdf)

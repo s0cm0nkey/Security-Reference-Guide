@@ -143,6 +143,7 @@ Detecting Reflected XSS
 
 ### Reference
 
+* [MDN Trusted Types API](https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API) - Documents using Trusted Types to constrain values passed to DOM injection sinks.
 * [https://xapax.github.io/security/#attacking\_web\_applications/dom\_based\_xss/](https://xapax.github.io/security/#attacking\_web\_applications/dom\_based\_xss/)
 * [https://github.com/wisec/domxsswiki/wiki/location,-documentURI-and-URL-sources](https://github.com/wisec/domxsswiki/wiki/location,-documentURI-and-URL-sources)
 

@@ -30,6 +30,8 @@ Shodan "dorks" are specialized search queries designed to find specific types of
 
 ## Additional Cyber Search Tools
 
+* [Censys Platform Search Language](https://docs.censys.com/docs/censys-query-language) - Documents current Censys query fields, operators, and syntax for authorized asset research.
+
 Asset search engines are powerful platforms that continuously scan the internet, cataloging every detectable entity and their characteristics. Using distributed networks of sensors and scanners, these tools collect comprehensive data including domain registration information, open ports, running services, SSL certificates, vulnerabilities, and network traffic patterns. This data is invaluable for attack surface management, threat intelligence, and security research.
 
 <details>

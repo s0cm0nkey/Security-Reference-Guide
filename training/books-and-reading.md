@@ -13,6 +13,7 @@
 
 ## Essential Desk Reference
 
+* [The Practice of Network Security Monitoring](https://nostarch.com/nsm) - Chris Sanders and Jason Smith’s analyst-focused introduction to network visibility and investigation.
 * RTFM: Red Team Field Manual - Ben Clark
   * One of the few books that stay on my desk and never go back to the bookshelf. Absolute gold if you are like me and cannot remember every single command ever written.
 * BFTM: Blue Team Field Manual - Ben Clark

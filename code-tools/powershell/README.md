@@ -26,3 +26,7 @@ These resources may still explain useful concepts, but they reference older Powe
 
 * [Layman's Guide to PowerShell 2.0 Remoting](https://ravichaganti.com/ebooks/AlaymansguidetoPowerShell2remotingv2.pdf)
 * [Mastering PowerShell v2](http://community.idera.com/powershell/powertips/b/ebookv2#pi619PostSortOrder=Ascending)
+
+## Reference
+
+* [PSScriptAnalyzer overview](https://learn.microsoft.com/en-us/powershell/utility-modules/psscriptanalyzer/overview) - Static analyzer for PowerShell scripts and modules with configurable rules and CI integration.

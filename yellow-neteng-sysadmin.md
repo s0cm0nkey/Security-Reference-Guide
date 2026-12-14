@@ -10,6 +10,7 @@ This page is for the fundamentals behind security work: networking, protocols, o
 
 ### Core Learning
 
+* [OpenTofu documentation](https://opentofu.org/docs/) - Documentation for OpenTofu project initialization, validation, and infrastructure-as-code planning.
 * [GeeksforGeeks computer network tutorials](https://www.geeksforgeeks.org/computer-network-tutorials/) - Broad networking tutorial collection.
 * [The TCP/IP Guide](http://www.tcpipguide.com/free/t_toc.htm) - Free online version of the No Starch Press book.
 * [An Introduction to Computer Networks](http://intronetworks.cs.luc.edu) - Free networking textbook.

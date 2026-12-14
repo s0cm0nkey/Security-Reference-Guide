@@ -2,6 +2,8 @@
 
 ## WAF Testing Resources
 
+* [OWASP Core Rule Set documentation](https://coreruleset.org/docs/) - Explains how OWASP Core Rule Set rules, anomaly scoring, and exclusions work in a WAF.
+
 [Awesome-WAF](https://github.com/0xInfection/Awesome-WAF) - The Definitive Guide.
 
 ## WAF and HTTP Defense Tools

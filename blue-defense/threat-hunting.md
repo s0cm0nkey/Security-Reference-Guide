@@ -6,6 +6,8 @@ Threat hunting doesn’t have to be complex, but it isn't for everyone. Knowing 
 
 ## Guides and Reference
 
+* [Splunk Threat Research Team detections](https://research.splunk.com/) - Browse Splunk Threat Research detections by technique, log source, and analytic type.
+
 {% tabs %}
 {% tab title="General" %}
 * [Threat Hunter Playbook](https://threathunterplaybook.com/intro.html) - a community-based open source project developed to share threat hunting concepts and aid the development of techniques and hypothesis for hunting campaigns by leveraging security event logs from diverse operating systems.

@@ -4,6 +4,7 @@ This page is for TLS configuration testing and certificate handling in a web con
 
 ## Tools
 
+* [TLSRef Configurator](https://configurator.tlsref.org/) - Generates TLS configuration examples for supported servers and compatibility profiles.
 * [SSL Cipher Suite Enum](https://github.com/portcullislabs/ssl-cipher-suite-enum) - ssl-cipher-suite enum is a Perl script to enumerate supported SSL cipher suites supported by network services (principally HTTPS)
   * &#x20;[https://labs.portcullis.co.uk/tools/ssl-cipher-suite-enum/](https://labs.portcullis.co.uk/tools/ssl-cipher-suite-enum/)
 * [testssl.sh](https://github.com/drwetter/testssl.sh) - Audits ciphers, protocols, certificate details, and common TLS vulnerabilities.

@@ -202,6 +202,7 @@ move mshtml.dll mshtml2.dll
 
 ## References
 
+* [Microsoft Security Compliance Toolkit Guide](https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10) - Explains Microsoft’s Windows security baselines and the tools used to compare and apply policy settings.
 * **Windows**
   * _BTFM: Windows Hardening_ - pg. 22
   * _Operator Handbook: Windows\_Defend_ - pg. 334

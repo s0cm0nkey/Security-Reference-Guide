@@ -66,6 +66,8 @@ Retention should be driven by investigation needs, legal requirements, and budge
 
 ## Log Collection Methodology
 
+* [CISA Best Practices for Event Logging and Threat Detection](https://www.cisa.gov/resources-tools/resources/best-practices-event-logging-and-threat-detection) - Joint guidance for choosing event sources, centralizing logging, and monitoring for threats.
+
 Collection depends on the source.
 
 * **Application and device logs** - Usually collected by native forwarding, syslog, agents, APIs, or file pickup.

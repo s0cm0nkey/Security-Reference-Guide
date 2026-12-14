@@ -17,6 +17,7 @@ Training rooms are maintained in Training.
 
 ### Tools
 
+* [MITRE Center for Threat-Informed Defense Adversary Emulation Library](https://github.com/center-for-threat-informed-defense/adversary_emulation_library) - A public catalog of adversary emulation plans for testing defensive coverage in scoped exercises.
 * [RedELK](https://github.com/outflanknl/RedELK) - Red Team's SIEM - tool for Red Teams used for tracking and alarming about Blue Team activities as well as better usability in long term operations.
   * [https://outflank.nl/blog/2019/02/14/introducing-redelk-part-1-why-we-need-it/](https://outflank.nl/blog/2019/02/14/introducing-redelk-part-1-why-we-need-it/)
   * [https://outflank.nl/blog/2020/02/28/redelk-part-2-getting-you-up-and-running/](https://outflank.nl/blog/2020/02/28/redelk-part-2-getting-you-up-and-running/)

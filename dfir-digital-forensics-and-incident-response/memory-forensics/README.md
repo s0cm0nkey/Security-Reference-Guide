@@ -2,6 +2,8 @@
 
 ## Guides and Theory
 
+* [Microsoft WinDbg crash dump documentation](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/varieties-of-kernel-mode-dump-files) - Explains what evidence can be present in complete, kernel, active, and small Windows crash dumps.
+
 ### Key Concepts
 
 * **VAD (Virtual Address Descriptor)**: Data structure used by the Windows Memory Manager to describe memory ranges used by a process as they are allocated. Critical for spotting injected code affecting memory permissions (e.g., PAGE_EXECUTE_READWRITE).

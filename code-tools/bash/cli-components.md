@@ -29,6 +29,7 @@ Use this page as a quick reference for shell operators, streams, and redirection
 
 ## Stream Redirection
 
+* [POSIX shell redirection](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#tag_19_07) - Specifies POSIX shell redirection order, descriptor duplication, and file-opening behavior.
 * `2>` - Redirect errors to a file.
   * Example: `grep needle missing.txt 2> errors.log`
 * `2>&1` - Send errors to the same place as standard output.

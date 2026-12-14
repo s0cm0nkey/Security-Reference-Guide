@@ -130,3 +130,7 @@ klist purge -li 0x2e079217
 query user
 logoff <session id>
 ```
+
+## Reference
+
+* [PowerShell about_Remote_Requirements](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_remote_requirements) - Describes PowerShell remoting versions, permissions, platform requirements, and connections.

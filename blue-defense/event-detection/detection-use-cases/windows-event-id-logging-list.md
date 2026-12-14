@@ -87,6 +87,7 @@
 
 ## Reference
 
+* [Microsoft advanced security auditing FAQ](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/advanced-security-auditing-faq) - Explains Windows audit-policy categories and the prerequisites for logging selected event types.
 * [Microsoft: Events to Monitor](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)
 
 #### AD Attack Detection

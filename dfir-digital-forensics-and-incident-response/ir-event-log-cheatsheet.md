@@ -212,3 +212,7 @@ These tools or commands are largely deprecated or found only on older systems (X
   ```cmd
   eventquery.vbs /L security
   ```
+
+## Reference
+
+* [Microsoft Get-WinEvent examples](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent) - Shows how to query event logs, filter by field, and read saved event files with Get-WinEvent.

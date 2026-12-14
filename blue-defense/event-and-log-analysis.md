@@ -36,6 +36,8 @@ While tools provide alerts, analysts often need to hunt through data manually. H
 
 ## **Understanding Log results and their contents**
 
+* [OpenTelemetry Logs Data Model](https://opentelemetry.io/docs/specs/otel/logs/data-model/) - Defines portable fields for log timestamps, severity, trace correlation, bodies, and attributes.
+
 Logging formats change depending on the source, application, operating system, and vendor. Most are dense with information and can be difficult to parse without a reference. The resources below help explain fields, event IDs, tool outputs, and artifacts you may encounter during an investigation.
 
 For SIEM search languages and detection rule syntax, use the Query Languages page.

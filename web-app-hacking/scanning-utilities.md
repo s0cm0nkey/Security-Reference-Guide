@@ -132,6 +132,8 @@ Target pages can provide a wealth of information, and screenshots are useful evi
 
 ## Misc Tools
 
+* [Wappalyzer technology lookup API documentation](https://www.wappalyzer.com/docs/) - Describes Wappalyzer’s technology lookup requests, response format, and API key requirements.
+
 <details>
 
 <summary>Misc Tools</summary>

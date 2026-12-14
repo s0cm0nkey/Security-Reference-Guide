@@ -213,6 +213,8 @@ These operators have been officially removed by Google and will not return resul
 * **Automation concerns**: Excessive automated queries may trigger Google's CAPTCHA or rate limiting
 
 ### Best Practices
+
+* [Google Search operator debugging guide](https://developers.google.com/search/docs/monitor-debug/search-operators) - Explains supported Google search operators and how indexing limits affect the results they return.
 * **Document your findings**: Keep detailed logs of your queries and results for reporting
 * **Use VPN/proxies for sensitive searches**: Protect your identity when researching threat actors
 * **Combine with other OSINT tools**: Google dorking is most effective as part of a comprehensive reconnaissance strategy

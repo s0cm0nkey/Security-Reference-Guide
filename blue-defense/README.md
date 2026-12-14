@@ -14,6 +14,8 @@ This section focuses on defensive operations: security program foundations, logs
 
 ## Foundational Defensive References
 
+* [CISA Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) - A prioritized baseline of practices that organizations can use to assess essential cybersecurity outcomes.
+
 These are broad references that help defenders understand programs, controls, adversary behavior, detection strategy, and SOC maturity.
 
 * [NIST Cybersecurity Framework (CSF 2.0)](https://www.nist.gov/cyberframework) - A practical structure for organizing, measuring, and improving a security program.

@@ -264,6 +264,7 @@ Local helper copies on GitHub are available for the [current layout](https://git
 * [Gettr Search](https://gettr.com/search) - Native search functionality for the Gettr platform.
 * [Odysee](https://odysee.com/) - Decentralized video platform built on LBRY blockchain. Search available natively.
 * [Bluesky Search](https://bsky.app/) - AT Protocol-based decentralized social network. Search via native interface.
+* [Bluesky's search guide](https://bsky.social/about/blog/05-31-2024-search) - Documents searching posts by author, date, domain, exact phrase, and hashtag.
 * [Threads](https://www.threads.net/) - Meta's microblogging platform. Limited OSINT capabilities; primarily accessible through Instagram accounts.
 
 </details>

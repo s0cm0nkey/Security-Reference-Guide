@@ -8,6 +8,8 @@ Use this page when you know the role, workflow, or learning goal you care about,
 
 ## New to Cyber Security
 
+* [NICE Cybersecurity Workforce Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/about) - Maps cybersecurity work roles to the tasks, knowledge, and skills used to build study plans.
+
 Start with fundamentals, then branch into the color-coded sections as your interests sharpen.
 
 {% content-ref url="training/" %}

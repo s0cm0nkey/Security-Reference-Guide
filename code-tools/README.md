@@ -43,6 +43,7 @@ Deep security tool categories live in their own sections. Code scanning and depe
 
 ## Code Reference Tools
 
+* [SLSA specification](https://slsa.dev/spec/) - Defines supply-chain security levels and how to evaluate build provenance for software artifacts.
 * [Stack Overflow](https://stackoverflow.com/) - Programming Q&A community.
 * [ASCII Table](https://theasciicode.com.ar/) - ASCII characters, codes, symbols, and signs.
 * [Devhints](https://devhints.io/) - Coding cheatsheets and guides.

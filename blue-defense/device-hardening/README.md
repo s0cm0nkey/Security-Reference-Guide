@@ -49,6 +49,7 @@ The best way to understand device hardening and how to perform it is to follow [
 
 ## Hardening Resources
 
+* [CIS Controls Assessment Specification](https://www.cisecurity.org/controls/cis-controls-assessment-specification) - Defines measurements and assessment criteria for evaluating implementation of CIS Controls.
 * [Awesome Lists Collection: Security Hardening](https://github.com/decalage2/awesome-security-hardening)
 * [Awesome Lists Collection: Windows Domain Hardening](https://github.com/PaulSec/awesome-windows-domain-hardening)
 * [TechNet: Security Hardening Tips and Recommendations](https://social.technet.microsoft.com/wiki/contents/articles/18931.security-hardening-tips-and-recommendations.aspx)

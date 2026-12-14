@@ -18,6 +18,7 @@ For detection engineering, SIEM rules, and Sysmon configuration, use Event Detec
 
 ## DFIR Resource Collections
 
+* [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) - Maps incident response recommendations to the functions and outcomes in NIST CSF 2.0.
 * [DFIR Compendium](https://aboutdfir.com/) - Broad DFIR tool and reference collection.
 * [Infosec Reference: DFIR](https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/DFIR.md) - Large collection of DFIR guides, articles, and tools.
 * [DFIR start.me](https://start.me/p/jj0B26/dfir) - Curated DFIR bookmark collection.

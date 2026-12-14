@@ -558,3 +558,6 @@ Get-WinEvent -FilterHashtable @{ LogName='Microsoft-Windows-WinRM/Operational'; 
 Get-ChildItem C:\Windows\Prefetch\wsmprovhost.exe*.pf
 ```
 
+## Reference
+
+* [DFIR Windows Event Log analysis guide](https://docs.velociraptor.app/docs/forensic/event_logs/) - Explains how to collect and query Windows Event Logs, including offline EVTX evidence.

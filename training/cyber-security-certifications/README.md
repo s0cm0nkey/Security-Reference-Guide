@@ -185,6 +185,7 @@
 
 ## Tool Specific Certifications and Training
 
+* [DoD 8140 workforce qualification overview](https://dl.dod.cyber.mil/wp-content/uploads/8140/pdf/%28U%29%202025-12-01_CWFMgtIntro%20%2826-T-0295_clearance_20251202%29.pdf) - Explains the DoD 8140 qualification program and shows a sample matrix organized by work role and proficiency level.
 * [Splunk](https://www.splunk.com/en\_us/training.html?sort=Newest)
 * [Elastic Stack](https://www.elastic.co/training/free)
 * [Tenable/Nessus](https://www.tenable.com/education)

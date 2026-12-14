@@ -44,6 +44,7 @@ DFIR-specific news and case studies are preserved in the DFIR section.
 
 ## CTI Resource Collections
 
+* [CERT Polska Warning List](https://cert.pl/en/warning-list/) - Poland’s national CERT publishes a warning list with documented text, JSON, and other feed formats.
 * [Awesome Threat Intelligence](https://github.com/hslatman/awesome-threat-intelligence)
 * [Awesome IOCs](https://github.com/sroberts/awesome-iocs)
 * [Awesome Security Feeds](https://github.com/mrtouch93/awesome-security-feed)
