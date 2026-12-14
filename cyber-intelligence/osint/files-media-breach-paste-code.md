@@ -17,6 +17,7 @@ Documents.html is a tool that enables you to search for various file types assoc
 * [goofile](https://www.kali.org/tools/goofile/) - Use this tool to search for a specific file type in a given domain.
 * [MetaFinder](https://github.com/Josue87/MetaFinder) - Search for documents in a domain through Search Engines (Google, Bing and Baidu). The objective is to extract metadata
 * [Archive.org Wayback Machine](https://web.archive.org/) - Access historical versions of websites and documents that may no longer be publicly available. Essential for finding deleted or modified content.
+* [Browsertrix Crawler](https://github.com/webrecorder/browsertrix-crawler) - Browser-based crawler that captures JavaScript-rendered pages and their resources in WARC or WACZ archives. See the [Crawler user guide](https://crawler.docs.browsertrix.com/user-guide/).
 * [FOCA](https://github.com/ElevenPaths/FOCA) - Fingerprinting Organizations with Collected Archives. Extracts metadata and hidden information from documents.
 
 </details>

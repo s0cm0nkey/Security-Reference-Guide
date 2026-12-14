@@ -24,6 +24,7 @@ Remember two things:
 * Some platform-to-platform conversions require an intermediate step. For example, LogRhythm to Sigma to Splunk may work better than trying to translate LogRhythm directly to Splunk.
 
 * [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) - Generic signature format for SIEM systems.
+* [RSigma](https://github.com/timescale/rsigma) - Validate Sigma rules and test them against sample JSON or NDJSON logs. See the [event evaluation guide](https://rsigma.io/cli/engine/eval/).
 * [How to Write Sigma Rules - Nextron Systems](https://www.nextron-systems.com/2018/02/10/write-sigma-rules/)
 * [GitHub - LogRhythm-Labs/Sigma: Convert Sigma rules to LogRhythm searches](https://github.com/LogRhythm-Labs/Sigma)&#x20;
 * [Importing Sigma Rules to Microsoft Sentinel](https://techcommunity.microsoft.com/t5/Azure-Sentinel/Importing-Sigma-Rules-to-Azure-Sentinel/ba-p/657097)
