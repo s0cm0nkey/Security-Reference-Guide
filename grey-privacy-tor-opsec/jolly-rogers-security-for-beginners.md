@@ -8,7 +8,7 @@ description: INTRODUCTION TO SECURE COMMUNICATION - TOR, HTTPS, SSL
 
 Last Updated 2014
 
-The original text describes LocalBitcoins as an active marketplace. Its operator has [closed the service](https://localbitcoins.com/service_closure/webview/).
+The original text describes LocalBitcoins as an active marketplace. Its operator closed the trading service in 2023.
 
 #### By: Jolly Roger
 

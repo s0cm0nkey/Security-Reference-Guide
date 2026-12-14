@@ -12,7 +12,7 @@ With over a dozen tactics and hundreds of techniques, MITRE ATT\&CK has become t
 * [ATT\&CK Navigator](https://mitre-attack.github.io/attack-navigator/) - A web-based tool for annotating and exploring ATT\&CK matrices. It can be used to visualize defensive coverage, red/blue team planning, the frequency of detected techniques, and more.
 * [C.A.R. Cyber Analytics Repository](https://car.mitre.org/) - A knowledge base of analytics developed by [MITRE](https://www.mitre.org), based on the [MITRE ATT\&CK](https://attack.mitre.org/) adversary model.
 * [Malware Archaeology Windows Logging Cheat Sheets](https://github.com/MalwareArchaeology/ATTACK) - The gold standard for mapping Windows Event Logs to MITRE ATT\&CK techniques.
-* [ATT\&CK® EVALUATIONS](https://attackevals.mitre.org/) - Evaluations of security tools based on MITRE technique coverage.
+* [ATT\&CK® EVALUATIONS](https://evals.mitre.org/) - Evaluations of security tools based on MITRE technique coverage.
 * [ATT\&CK Flow](https://github.com/center-for-threat-informed-defense/attack-flow) - Helps executives, SOC managers, and defenders understand how attackers compose techniques into attacks by modeling suspicious flows.
   * [Center for Threat-Informed Defense Work](https://ctid.mitre.org/projects/attack-flow)
   * [Attack Flow Tools](https://github.com/vz-risk/flow) - Tools related to working with Attack Flow.

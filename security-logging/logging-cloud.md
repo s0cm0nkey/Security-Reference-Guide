@@ -14,7 +14,6 @@ Cloud logging should capture identity activity, control-plane API calls, workloa
 
 * [Microsoft Purview: Search the audit log](https://learn.microsoft.com/en-us/purview/audit-log-search)
 * [Office 365 Management Activity API schema](https://learn.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema)
-* [Enable Unified Audit Log for delegated Microsoft 365 tenants](https://gcits.com/knowledge-base/enabling-unified-audit-log-delegated-office-365-tenants-via-powershell/)
 * [Everything you wanted to know about security and audit logging in Office 365](https://thecloudtechnologist.com/2021/10/15/everything-you-wanted-to-know-about-security-and-audit-logging-in-office-365/amp/)
 * [Microsoft-365-Extractor-Suite](https://github.com/invictus-ir/Microsoft-365-Extractor-Suite) - Collection tooling for Microsoft 365 investigation and audit data.
 * [Unified Audit Logs in Microsoft 365](https://www.youtube.com/watch?v=c1kId_esv0k)

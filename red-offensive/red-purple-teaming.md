@@ -47,7 +47,6 @@ Training rooms are maintained in Training.
   * [Why we love threat emulation exercises (and how to get started with one of your own)](https://expel.io/blog/why-we-love-threat-emulation-exercises/)
   * [MITRE ATT\&CKcon 2018: From Automation to Analytics: Simulating the Adversary to Create Better Detections, David Herrald and Ryan Kovar, Splunk](https://www.slideshare.net/attackcon2018/mitre-attckcon-2018-from-automation-to-analytics-simulating-the-adversary-to-create-better-detections-david-herrald-and-ryan-kovar-splunk)
   * [Living Off The Land Binaries and Scripts (and also Libraries)](https://lolbas-project.github.io/)
-  * [Purple Teaming with Vectr, Cobalt Strike, and MITRE ATT\&CK](https://reliaquest.com/blog/purple-teaming-with-vectr-cobalt-strike-and-mitre-attck/)
   * [Red Team Use of MITRE ATT\&CK](https://medium.com/@malcomvetter/red-team-use-of-mitre-att-ck-f9ceac6b3be2)
   * [Purple Teaming with ATT\&CK - x33fcon 2018](https://www.slideshare.net/ChristopherKorban/purple-teaming-with-attck-x33fcon-2018)
   * [Live Adversary Simulation: Red and Blue Team Tactics](https://www.rsaconference.com/writable/presentations/file\_upload/hta-t06\_live\_adversary\_simulation-red\_and\_blue\_team\_tactics.pdf)

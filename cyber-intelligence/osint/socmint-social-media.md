@@ -70,7 +70,6 @@ Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Refe
 * [https://www.osintcombine.com/facebook-search-tools](https://www.osintcombine.com/facebook-search-tools) - Efficient batch search tool for Facebook that opens multiple keyword searches or mutual friend lists simultaneously in separate tabs. Designed for efficiency when working with lists of search terms or profile IDs without automation.
 * [http://4wbwa6vcpvcr3vvf4qkhppgy56urmjcj2vagu2iqgp3z656xcmfdbiqd.onion/](http://4wbwa6vcpvcr3vvf4qkhppgy56urmjcj2vagu2iqgp3z656xcmfdbiqd.onion/) - Tor hidden service providing searchable access to the 2019 Facebook data breach dataset.
 * [https://whopostedwhat.com](https://whopostedwhat.com) - Facebook keyword search tool with advanced filtering by specific dates, date ranges, and location. **Note:** Functionality varies based on Facebook's privacy settings and API changes.
-* [https://plessas.net/facebookmatrix](https://plessas.net/facebookmatrix) - Comprehensive collection of search techniques and query formulas for effective Facebook investigations.
 * [https://searchisback.com/](https://searchisback.com/) - Facebook people and event search engine with filters for name, location, relationship status, gender, language, and additional parameters. **Note:** Results depend on target's privacy settings.
 * [Facebook's list of dangerous groups and individuals](https://theintercept.com/document/2021/10/12/facebook-dangerous-individuals-and-organizations-list-reproduced-snapshot/) - Leaked internal Facebook document containing the platform's list of dangerous individuals and organizations. Valuable reference for threat intelligence research.
 * [Facebook law enforcement guide](https://www.facebook.com/safety/groups/law/guidelines/?\_fb\_noscript=1) - Guidelines and resources for law enforcement officials seeking records from Facebook and/or Instagram.
@@ -102,8 +101,7 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 <summary>kik</summary>
 
-* [https://ws2.kik.com/user/%3Cusername\_goes\_here%3E](https://ws2.kik.com/user/%3Cusername\_goes\_here%3E) - Kik API endpoint that returns account information in JSON format including full name, profile picture, and UNIX timestamp of the last profile picture change. Example: `https://ws2.kik.com/user/<username_goes_here>`. **Note:** May have intermittent availability.
-* [https://kik.me/%3Cusername\_goes\_here%3E](https://kik.me/%3Cusername\_goes\_here%3E) - Verify if a Kik username exists and view basic profile information including full name, username, and profile picture. Example: `https://kik.me/<username_goes_here>`.
+* Kik profile sharing uses `https://kik.me/<username>`. Replace `<username>` with the account name.
 
 </details>
 

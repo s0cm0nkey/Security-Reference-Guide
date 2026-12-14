@@ -38,7 +38,7 @@ Cloud training and certification resources belong in Training.
 
 * [Cloud Computing for Science and Engineering](https://cloud4scieng.org/chapters/) - Ian Foster and Dennis B. Gannon.
 * [Cloud Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/) - Microsoft architecture guidance for resilient cloud systems.
-* [Designing Distributed Systems](https://azure.microsoft.com/en-us/resources/designing-distributed-systems/) - Free Microsoft ebook; account may be required.
+* [Designing Distributed Systems](https://azure.microsoft.com/mediahandler/files/resourcefiles/designing-distributed-systems/Designing_Distributed_Systems.pdf) - Free ebook by Brendan Burns, hosted by Microsoft.
 * [Multi-tenant Applications for the Cloud, 3rd Edition](https://www.microsoft.com/en-us/download/details.aspx?id=29263) - Microsoft guide to multi-tenant application design.
 * [CloudSecDocs](https://cloudsecdocs.com/) - Detailed references for cloud and container security.
 * [CloudSecWiki](https://cloudsecwiki.com/) - Curated cloud security notes and hardening tips.
@@ -92,7 +92,7 @@ Cloud training and certification resources belong in Training.
 
 ### Azure Training
 
-* [The Developer's Guide to Azure](https://azure.microsoft.com/en-us/campaigns/developer-guide/) - Free Microsoft Azure training.
+* [The Developer's Guide to Azure](https://azure.microsoft.com/en-us/resources/research/developer-guide-to-azure/) - Free Microsoft Azure training.
 * [Awesome Azure Learning](https://github.com/ddneves/awesome-azure-learning) - Azure learning and certification resources.
 * [Azure AZ-500 Study Guide](https://github.com/AzureMentor/Azure-AZ-500-Study-Guide)
 * [Breaking and Pwning Apps and Servers on AWS and Azure](https://github.com/appsecco/breaking-and-pwning-apps-and-servers-aws-azure-training)

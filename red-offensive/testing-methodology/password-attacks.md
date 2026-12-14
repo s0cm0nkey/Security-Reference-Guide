@@ -140,7 +140,6 @@ World's fastest and most advanced password recovery utility
 * HashCat Utilities - [https://github.com/hashcat/hashcat-utils](https://github.com/hashcat/hashcat-utils)
   * [https://www.kali.org/tools/hashcat-utils/](https://www.kali.org/tools/hashcat-utils/)
 * HashCat Wiki - [https://hashcat.net/wiki/](https://hashcat.net/wiki/)
-* [HAT- Hashcat Automation Tool](password-attacks.md#password-attack-tools) - An Automated Hashcat Tool for common wordlists and rules to speed up the process of cracking hashes during engagements.
 * [crackerjack](https://www.contextis.com/en/resources/tools/crackerjack) - Web GUI for HashCat
 * [hcxtools](https://www.kali.org/tools/hcxtools/) - Portable solution for capturing wlan traffic and conversion to hashcat formats (recommended by hashcat) and to John the Ripper formats.
 * [https://www.blackhillsinfosec.com/hashcat-4-10-cheat-sheet-v-1-2018-1/](https://www.blackhillsinfosec.com/hashcat-4-10-cheat-sheet-v-1-2018-1/)

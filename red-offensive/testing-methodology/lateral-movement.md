@@ -97,7 +97,7 @@ Plink.exe&#x20;
 {% tab title="Proxy Chains" %}
 * \#cat /etc/proxychains.conf&#x20;
 * \#sudo proxychains nmap --top-ports=20 -sT -Pn 192.168.1.110
-* [How to set up ProxyChains - Stay Anonymous](lateral-movement.md#linux-ssh-tunneling)
+* [SSH tunneling and port forwarding](#ssh-tunnel-and-port-fwd)
 * [How to set up ProxyChains - Change IP](https://youtu.be/FtFTh-KVjsA)
 * [Kalitorify](https://github.com/brainfuckSec/kalitorify) - Kali-focused transparent proxying through Tor for authorized lab/pentest routing.
 * [multitor](https://github.com/trimstray/multitor) - Creates multiple Tor instances with load balancing. Useful for lab routing tests, not a substitute for OPSEC planning.
