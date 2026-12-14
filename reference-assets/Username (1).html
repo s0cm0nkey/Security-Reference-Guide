@@ -99,21 +99,15 @@ function doSearch05(Search05)
 <input type="submit" style="width:140px" value="KnowEm Advanced" /><br /></form>
 
 <script type="text/javascript">
-function doSearch06(Search06){
-window.open('https://usersearch.org/results_normal.php?URL_username=' + Search06, 'Search06awindow');
-window.open('https://usersearch.org/results_advanced.php?URL_username=' + Search06, 'Search06bwindow');
-window.open('https://usersearch.org/results_advanced1.php?URL_username=' + Search06, 'Search06cwindow');
-window.open('https://usersearch.org/results_advanced2.php?URL_username=' + Search06, 'Search06dwindow');
-window.open('https://usersearch.org/results_advanced4.php?URL_username=' + Search06, 'Search06ewindow');
-window.open('https://usersearch.org/results_advanced5.php?URL_username=' + Search06, 'Search06fwindow');
-window.open('https://usersearch.org/results_advanced6.php?URL_username=' + Search06, 'Search06gwindow');
-window.open('https://usersearch.org/results_advanced7.php?URL_username=' + Search06, 'Search06hwindow');
-window.open('https://usersearch.org/results_dating.php?URL_username=' + Search06 + '.html', 'Search06iwindow');
-window.open('https://usersearch.org/results_forums.php?URL_username=' + Search06, 'Search06jwindow');
-window.open('https://usersearch.org/results_crypto.php?URL_username=' + Search06, 'Search06kwindow');}
+function doSearch06(username) {
+    const encodedUsername = encodeURIComponent(username);
+    for (const type of ['social', 'dating', 'forums', 'crypto']) {
+        window.open('https://www.usersearch.org/results.php?type=' + type + '&URL_username=' + encodedUsername, 'UserSearch-' + type);
+    }
+}
 </script>
  <form onsubmit="doSearch06(this.Search06.value); return false;">
- <input type="text" id="Search06" name="all" size="30" placeholder="Username (Allow Popups)" value="" />
+ <input type="text" id="Search06" name="Search06" size="30" placeholder="Username (Allow Popups)" value="" />
  <input type="submit" style="width:140px" value="UserSearch" />
  </form>
 
@@ -268,17 +262,7 @@ window.open('https://www.bing.com/search?q=%22' + all + '%22', 'Search02window')
 window.open('https://yandex.com/search/?text="' + all +'"', 'Search03window');
 window.open('https://knowem.com/checkusernames.php?u=' + all, 'Search04window');
 window.open('https://knowem.com/checksocialnames.php?u=' + all, 'Search05window');
-window.open('https://usersearch.org/results_normal.php?URL_username=' + all, 'Search06awindow');
-window.open('https://usersearch.org/results_advanced.php?URL_username=' + all, 'Search06bwindow');
-window.open('https://usersearch.org/results_advanced1.php?URL_username=' + all, 'Search06cwindow');
-window.open('https://usersearch.org/results_advanced2.php?URL_username=' + all, 'Search06dwindow');
-window.open('https://usersearch.org/results_advanced4.php?URL_username=' + all, 'Search06ewindow');
-window.open('https://usersearch.org/results_advanced5.php?URL_username=' + all, 'Search06fwindow');
-window.open('https://usersearch.org/results_advanced6.php?URL_username=' + all, 'Search06gwindow');
-window.open('https://usersearch.org/results_advanced7.php?URL_username=' + all, 'Search06hwindow');
-window.open('https://usersearch.org/results_dating.php?URL_username=' + all + '.html', 'Search06iwindow');
-window.open('https://usersearch.org/results_forums.php?URL_username=' + all, 'Search06jwindow');
-window.open('https://usersearch.org/results_crypto.php?URL_username=' + all, 'Search06kwindow');
+doSearch06(all);
 window.open('https://namevine.com/#/' + all, 'Search07window');
 window.open('https://www.social-searcher.com/search-users/?ntw=&q6=' + all, 'Search08window');
 window.open('https://haveibeenpwned.com/unifiedsearch/' + all, 'Search09window');

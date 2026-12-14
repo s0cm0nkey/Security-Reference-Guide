@@ -136,8 +136,9 @@ function doSearch06(Search06)
 <input type="submit" style="width:120px" value="KnowEm" /><br /></form>
 
 <script type="text/javascript">
-function doSearch07(Search07)
-{window.open('https://usersearch.org/results_advanced.php?URL_username=' + Search07, 'Search07window');}
+function doSearch07(username) {
+    window.open('https://www.usersearch.org/results.php?type=social&URL_username=' + encodeURIComponent(username), 'Search07window');
+}
 </script>
 <form onsubmit="doSearch07(this.Search07.value); return false;">
 <input type="text" id="Search07" name="Search07" size="30" placeholder="Username" value="" />
@@ -271,7 +272,7 @@ window.open('https://weleakinfo.com/search?type=username&query=' + all, 'Search0
 window.open('https://leakprobe.net/ajax.php?query=searchLeaks&username=' + all, 'Search04window');
 window.open('https://psbdmp.ws/api/search/' + all, 'Search05window');
 window.open('https://knowem.com/checksocialnames.php?u=' + all, 'Search06window');
-window.open('https://usersearch.org/results_advanced.php?URL_username=' + all, 'Search07window');
+doSearch07(all);
 window.open('https://namevine.com/#/' + all, 'Search08window');
 window.open('http://www.usersherlock.com/usersearch/' + all + '.html', 'Search09window');
 window.open('https://www.social-searcher.com/search-users/?ntw=&q6=' + all, 'Search10window');

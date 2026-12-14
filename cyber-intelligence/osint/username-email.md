@@ -30,7 +30,7 @@ Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-
 
 * [WhatsMyName](https://whatsmyname.app/) - Enumerate usernames across multiple websites and platforms
   * [GitHub Repository](https://github.com/WebBreacher/WhatsMyName)
-* [UserSearch.org](https://usersearch.org/) - Dedicated search engine for username discovery
+* [UserSearch.org](https://usersearch.org/) - Free username lookup across public sites without an account.
 * [NameChk](https://namechk.com/) - Check username availability across multiple platforms simultaneously
 * [Namecheckr](https://www.namecheckr.com/) - Check username and domain availability across social media and web
 * [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across [supported sites](https://sherlockproject.xyz/sites/)
