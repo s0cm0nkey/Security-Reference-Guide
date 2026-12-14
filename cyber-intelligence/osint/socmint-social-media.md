@@ -12,7 +12,6 @@
 * [https://www.osintcombine.com/alt-tech-social-search](https://www.osintcombine.com/alt-tech-social-search) - A Google CSE from OSINT Combine that searches across alternative and "non-mainstream" social platforms and boards including Parler, Gab, Minds, BitChute, Rumble, JustPaste.it, WrongThink.net & 8kun.
 * [https://one-plus.github.io/access.html](https://one-plus.github.io/access.html) - Collection of easy-to-use OSINT tools for Facebook, Instagram, X/Twitter, Reddit, Snapchat, YouTube, Twitch, LinkedIn, and other platforms.
 * [https://www.smat-app.com](https://www.smat-app.com) - The Social Media Analysis Toolkit (SMAT) enables activists, journalists, researchers, and social good organizations to analyze and visualize harmful online trends including hate speech, misinformation, and disinformation across platforms such as Reddit, Gab, Parler, 4chan, 8kun, Telegram, Gettr, and more.
-* [Hashatit.com](https://www.hashatit.com/) - Hashtag search engine supporting Twitter, Instagram, Facebook, YouTube, and Pinterest.
 * [Social-Analyzer](https://github.com/qeeqbox/social-analyzer) - API, CLI, and web app for analyzing and finding a person's profile across 1000+ social media/websites.
 
 </details>
@@ -219,7 +218,6 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 * [TwitterAPI.io free viewer](https://twitterapi.io/tools/twitter-viewer) - Third-party viewer for an account's public X posts and replies without signing in. See the [paid API docs](https://docs.twitterapi.io/api-reference/endpoint/tweet_advanced_search) for scripted searches by keyword and date.
 * [X Advanced Search](https://x.com/search-advanced) - X's native advanced search interface. [Sign-in is required.](https://help.x.com/en/using-x/x-advanced-search)
-* [Tinfoleak](https://tinfoleak.com/) - Web form for requesting a Twitter account report by email. Report delivery is unverified.
 * [twtData X Trends Archive](https://twtdata.com/twitter-trends/) - Browse current and historical X trends by location and date. The public archive shows peak ranks and time on the trends list where available.
 
 </details>
