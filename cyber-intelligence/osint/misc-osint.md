@@ -6,7 +6,6 @@
 
 <summary>Bot Hunting Tools</summary>
 
-* [https://botsentinel.com/](https://botsentinel.com/) - Bot Sentinel is a free non-partisan platform developed to classify and track inauthentic accounts and toxic trolls.
 * [https://botometer.osome.iu.edu/](https://botometer.osome.iu.edu/) - Botometer (formerly BotOrNot) checks the activity of a Twitter/X account and gives it a score. Higher scores indicate more bot-like activity. Note: May have limitations due to Twitter API restrictions.
 * [https://hoaxy.osome.iu.edu/](https://hoaxy.osome.iu.edu/) - Visualize the spread of a tweet to determine if it is artificially propagated.
 * [https://csmr.umich.edu/projects/iffy-quotient/](https://csmr.umich.edu/projects/iffy-quotient/) - The Iffy Quotient is a metric for how much content from "Iffy" sites has been amplified on Facebook and Twitter/X.

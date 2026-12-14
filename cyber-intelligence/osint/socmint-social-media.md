@@ -218,14 +218,9 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 <summary>X (Twitter)</summary>
 
 * [TwitterAPI.io free viewer](https://twitterapi.io/tools/twitter-viewer) - Third-party viewer for an account's public X posts and replies without signing in. See the [paid API docs](https://docs.twitterapi.io/api-reference/endpoint/tweet_advanced_search) for scripted searches by keyword and date.
-* Advanced Search - [https://twitter.com/search-advanced](https://twitter.com/search-advanced) - X's native advanced search interface.
-* User Reports
-  * [https://tinfoleak.com/](https://tinfoleak.com/) - Tool for discovering X/Twitter user information leaks and metadata analysis. **Note:** Limited functionality due to API changes.
-* Analytics and Statistics
-  * [https://botsentinel.com](https://botsentinel.com) - Platform for classifying and tracking inauthentic X/Twitter accounts, bots, and toxic trolls using machine learning.
-  * [https://twiangulate.com/search/](https://twiangulate.com/search/) - Cross-reference tool for analyzing relationships between multiple X/Twitter accounts.
-  * [twtData X Trends Archive](https://twtdata.com/twitter-trends/) - Browse current and historical X trends by location and date. The public archive shows peak ranks and time on the trends list where available.
-* Geolocation
+* [X Advanced Search](https://x.com/search-advanced) - X's native advanced search interface. [Sign-in is required.](https://help.x.com/en/using-x/x-advanced-search)
+* [Tinfoleak](https://tinfoleak.com/) - Web form for requesting a Twitter account report by email. Report delivery is unverified.
+* [twtData X Trends Archive](https://twtdata.com/twitter-trends/) - Browse current and historical X trends by location and date. The public archive shows peak ranks and time on the trends list where available.
 
 </details>
 
@@ -284,7 +279,7 @@ Local helper copies on GitHub are available for the [current layout](https://git
 * [Wayback Machine](https://web.archive.org/) - Internet Archive's historical snapshots of social media profiles and posts.
 * [Archive.today](https://archive.today/) - Create and search permanent snapshots of social media content and websites.
 * [Cached Pages](http://www.cachedpages.com/) - Access cached versions of social media pages from multiple search engines.
-* [Politwoops](https://projects.propublica.org/politwoops/) - Archive of deleted tweets by politicians and public officials (US and international).
+* [Politwoops](https://projects.propublica.org/politwoops/) - Partial 2025 snapshot of ProPublica's archive of deleted tweets from public officials.
 
 </details>
 
@@ -335,13 +330,6 @@ For Tor, VPN, privacy, and persona OPSEC guidance, use the privacy section.
 <summary>Deprecated or Limited Functionality Tools</summary>
 
 **The following tools are no longer functional, have severely limited capabilities, or have been discontinued. They are listed here for historical reference and awareness.**
-
-* **Twitter/X API-Dependent Tools (Limited/Broken)**
-  * [https://nitter.net](https://nitter.net) - Privacy-focused Twitter front-end. **Status:** Most public instances are non-functional due to Twitter/X blocking. Self-hosted instances may still work with limitations.
-  * **TweetBeaver** - Former Twitter account research toolkit. The old domain redirects to an unrelated site.
-  * **Social Bearing** - Former Twitter search and analytics tool. See the [developer's shutdown notice](https://tomelliott.com/social-media/twitter-search-analytics-tool).
-  * **Mentionmapp** - Former Twitter network visualizer. Its analytics hostname no longer resolves.
-  * [Snap Bird](https://snapbird.org/) - Twitter archive search. **Status:** Discontinued due to Twitter API changes.
 
 * **Discontinued Platforms**
   * [Google+ OSINT tools] - Platform shut down in April 2019. All tools non-functional.
