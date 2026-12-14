@@ -69,6 +69,7 @@ When writing rules, look for unique artifacts that are unlikely to change or dis
 *   [YaraHunter](https://github.com/deepfence/YaraHunter) - Scans container images and filesystems for malware indicators.
 
 **Testing Tools**
+*   [YARA-X](https://virustotal.github.io/yara-x/) - Compile and test YARA rules against files with the `yr` CLI. Check the migration guide before switching an existing ruleset.
 *   [arya](https://github.com/claroty/arya) - Generates pseudo-malicious files to trigger specific YARA rules (Reverse YARA).
 *   [CyberChef](https://gchq.github.io/CyberChef/) - Useful for testing regex logic or extracting strings before writing rules.
 

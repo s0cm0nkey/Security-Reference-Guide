@@ -77,6 +77,7 @@ Packet capture and NFAT tooling are maintained on the Packet Analysis page.
 
 Collectors gather events from endpoints, servers, network devices, cloud platforms, and applications.
 
+* [OpenTelemetry Collector resiliency](https://opentelemetry.io/docs/collector/resiliency/) - Configure exporter retries and persistent sending queues to buffer telemetry during backend outages and Collector restarts.
 * **Log agents** - Installed on devices to collect, filter, buffer, parse, encrypt, and forward logs.
   * [Splunk Universal Forwarder](https://www.splunk.com/en_us/download/universal-forwarder.html)
   * [ArcSight Connectors](https://www.microfocus.com/documentation/arcsight/)

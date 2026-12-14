@@ -17,6 +17,7 @@ These are proxies, scanners, DAST tools, and web-focused assessment frameworks. 
 * [Fiddler](https://www.telerik.com/fiddler) - Powerful and flexible web debugging proxy.
 * [OWASP Zap](https://owasp.org/www-project-zap/) - Open Source Web Application testing tool made by the OWASP Foundation. Serves a similar function to Burp and even shares many extensions.
   * [https://tryhackme.com/room/learnowaspzap](https://tryhackme.com/room/learnowaspzap)
+* [Schemathesis](https://schemathesis.readthedocs.io/) - Generates tests from OpenAPI and GraphQL schemas and checks API responses. Use it in CI against APIs you control.
 * [Jaeles](https://github.com/jaeles-project/jaeles) - Jaeles is a powerful, flexible and easily extensible framework written in Go for building your own Web Application Scanner.
 * [REngine ](https://github.com/yogeshojha/rengine)- reNgine is an automated reconnaissance framework meant for information gathering during penetration testing of web applications. reNgine has customizable scan engines, which can be used to scan the domains, endpoints, or gather information. The beauty of reNgine is that it gathers everything in one place. It has a pipeline of reconnaissance, which is highly customizable.
 * [OpenBullet2](https://github.com/openbullet/OpenBullet2) - High-abuse automation suite often associated with credential stuffing. Do not treat it as a general web testing framework; only use in explicitly authorized lab contexts.
