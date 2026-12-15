@@ -56,6 +56,14 @@ After a successful scan and comparison, `latest/scan.xml` and `latest/diff.txt` 
 
 The script returns `0` when it creates the first baseline or finds no changes, `1` when it finds changes, and `2` for an error. Configure any scheduler or wrapper to recognize `1` as a successful comparison with differences.
 
+## Compare saved scans offline
+
+If you already have Nmap XML snapshots taken with the same target and options, compare their files directly. Pass the older snapshot first so the report shows additions and removals in the right direction.
+
+```bash
+ndiff previous.xml current.xml
+```
+
 For Nmap scanning methodology and scan options, use Scanning and Active Recon.
 
 {% content-ref url="../../red-offensive/scanning-active-recon/" %}
