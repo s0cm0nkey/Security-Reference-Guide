@@ -55,6 +55,19 @@ description: Methodology and tools for analyzing suspicious files and binaries.
 
 ## **File Analysis Tools**
 
+### Magika
+
+Magika identifies likely file types from their contents. Use its local CLI to check files with missing or misleading extensions and choose the appropriate parser for follow-up. [Install Magika](https://securityresearch.google/magika/getting-started/installation) · [Quick Start](https://securityresearch.google/magika/getting-started/quick-start)
+
+Run this example in an empty directory with `gzip` and Magika 1.0.3. It creates a compressed sample with a `.txt` extension.
+
+```sh
+printf '%s\n' 'Magika content-type fixture' | gzip -c > sample.txt
+magika sample.txt
+```
+
+Expect Magika to report GZIP for `sample.txt`. Add `--json` for machine-readable results. Use the classification to choose your next analysis tool and assess the file’s behavior separately. [Understanding Magika output](https://securityresearch.google/magika/core-concepts/understanding-the-output)
+
 ### Exif/Metadata viewers&#x20;
 
 Often the metadata surrounding a file can yield a trove of useful information. The below tools can be used to pull handy exif data from images or metadata from other files.
