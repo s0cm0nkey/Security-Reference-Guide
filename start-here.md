@@ -6,6 +6,14 @@ description: Guided cyber security learning paths for SOC analysts, pentesters, 
 
 Use this page when you know the role, workflow, or learning goal you care about, but not which section to open first.
 
+## Find a reference by task
+
+* [Validate a Sigma rule with sample events](blue-defense/validate-a-sigma-rule.md) to check whether a rule matches a known positive and rejects three controls.
+* [Analyze a packet capture](blue-defense/packet-analysis.md#pcap-analysis-tools) to choose a Wireshark or TShark workflow for an existing capture.
+* [Find cloud sign-in and audit logs](security-logging/logging-cloud.md) to locate identity and activity records for the platform you are investigating.
+* [Collect artifacts from a mounted Linux filesystem](dfir-digital-forensics-and-incident-response/linux-dfir-commands.md#misc-useful-tools) to select a collection profile and record hashes with UAC.
+* [Prioritize a known vulnerability](blue-defense/vulnerability-management.md#risk-scoring-and-prioritization) to find exploitation evidence and prioritization guidance.
+
 ## New to Cyber Security
 
 * [NICE Cybersecurity Workforce Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/about) - Maps cybersecurity work roles to the tasks, knowledge, and skills used to build study plans.

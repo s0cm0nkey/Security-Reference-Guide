@@ -78,6 +78,7 @@
 * [Blue - Defensive Operations](blue-defense/README.md)
   * [Standards, Frameworks, and Benchmarks](blue-defense/terminology-and-mapping.md)
   * [Query Languages](blue-defense/query-languages.md)
+    * [Validate a Sigma Rule](blue-defense/validate-a-sigma-rule.md)
   * [Event and Log analysis](blue-defense/event-and-log-analysis.md)
   * [Event Detection](blue-defense/event-detection/README.md)
     * [SIEM and Enrichment](blue-defense/event-detection/siem-and-enrichment.md)

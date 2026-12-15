@@ -25,6 +25,7 @@ Remember two things:
 
 * [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) - Generic signature format for SIEM systems.
 * [RSigma](https://github.com/timescale/rsigma) - Validate Sigma rules and test them against sample JSON or NDJSON logs. See the [event evaluation guide](https://rsigma.io/cli/engine/eval/).
+* [Validate a Sigma Rule](validate-a-sigma-rule.md) - Replay one expected match and three negative controls locally.
 * [How to Write Sigma Rules - Nextron Systems](https://www.nextron-systems.com/2018/02/10/write-sigma-rules/)
 * [GitHub - LogRhythm-Labs/Sigma: Convert Sigma rules to LogRhythm searches](https://github.com/LogRhythm-Labs/Sigma)&#x20;
 * [Importing Sigma Rules to Microsoft Sentinel](https://techcommunity.microsoft.com/t5/Azure-Sentinel/Importing-Sigma-Rules-to-Azure-Sentinel/ba-p/657097)
