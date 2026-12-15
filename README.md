@@ -43,6 +43,8 @@ If you are new or trying to jump into a specific role, start with the guided pat
 * **Grey** is for privacy, Tor, PGP, and OPSEC references.
 * **Training** is the home for courses, labs, books, CTFs, certifications, and Awesome lists.
 
+Suggest a resource or report a broken link through [Contributing](CONTRIBUTING.md).
+
 {% hint style="info" %}
 Note: These are my personal notes and links curated for public use. The notes and comments are not all of my own. If someone has written something better than I, I will use it and link to their work. I do not claim any copyright or creative content.
 {% endhint %}
