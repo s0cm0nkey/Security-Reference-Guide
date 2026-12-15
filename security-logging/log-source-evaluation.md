@@ -17,6 +17,8 @@ Not all log sources are equal. Evaluation should answer whether a source is pres
 * **Retention** - Is the data stored long enough for investigations?
 * **Cost** - Does the value justify ingestion, storage, and analyst time?
 
+Use the [Validate Detection Telemetry](validate-detection-telemetry.md) exercise to check whether a missing match starts at collection, parsing, or rule evaluation.
+
 ## Standards and Schemas
 
 * Splunk Common Information Model (CIM)

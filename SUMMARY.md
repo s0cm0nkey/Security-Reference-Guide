@@ -135,6 +135,7 @@
   * [Logging - Cloud](security-logging/logging-cloud.md)
   * [Device Discovery and Asset Monitoring](security-logging/device-discovery-and-asset-inventory.md)
   * [Log Source Evaluation](security-logging/log-source-evaluation.md)
+    * [Validate Detection Telemetry](security-logging/validate-detection-telemetry.md)
 * [Yellow - Cloud](cloud.md)
 * [Yellow - Containers](containers.md)
 * [Yellow - Code and CLI](code-tools/README.md)

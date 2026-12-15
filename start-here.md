@@ -9,6 +9,7 @@ Use this page when you know the role, workflow, or learning goal you care about,
 ## Find a reference by task
 
 * [Validate a Sigma rule with sample events](blue-defense/validate-a-sigma-rule.md) to check whether a rule matches a known positive and rejects three controls.
+* [Validate detection telemetry](security-logging/validate-detection-telemetry.md) to trace a missing log, a dropped field, or a rule miss to the stage where it occurred.
 * [Analyze a packet capture](blue-defense/packet-analysis.md#pcap-analysis-tools) to choose a Wireshark or TShark workflow for an existing capture.
 * [Investigate a user, service account, or cloud workload](blue-defense/event-detection/detection-use-cases/investigate-an-identity.md) to classify an identity and corroborate its activity across logs.
 * [Find cloud sign-in and audit logs](security-logging/logging-cloud.md) to locate identity and activity records for the platform you are investigating.
