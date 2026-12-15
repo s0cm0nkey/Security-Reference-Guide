@@ -1,5 +1,7 @@
 # Authentication/Logon
 
+* [Investigate an Identity](investigate-an-identity.md) - Distinguish human, service account, and workload principals across Windows, Microsoft 365, and AWS logs.
+
 **Network Cleartext Logon**
 
 * Theory

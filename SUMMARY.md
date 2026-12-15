@@ -91,6 +91,7 @@
       * [Endpoint](blue-defense/event-detection/detection-use-cases/endpoint.md)
       * [Command Line](blue-defense/event-detection/detection-use-cases/command-line.md)
       * [Authentication/Logon](blue-defense/event-detection/detection-use-cases/authentication-logon.md)
+        * [Investigate an Identity](blue-defense/event-detection/detection-use-cases/investigate-an-identity.md)
       * [General Network Traffic](blue-defense/event-detection/detection-use-cases/general-network-traffic.md)
       * [User Behavior monitoring](blue-defense/event-detection/detection-use-cases/user-behavior-monitoring.md)
       * [Detection Use Cases - Book Reference](blue-defense/event-detection/detection-use-cases/detection-use-cases.md)

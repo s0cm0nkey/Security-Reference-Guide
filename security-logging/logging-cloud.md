@@ -41,6 +41,7 @@ Cloud logging should capture identity activity, control-plane API calls, workloa
 
 ## Cross-Cloud Collection Notes
 
+* [Investigate an Identity](../blue-defense/event-detection/detection-use-cases/investigate-an-identity.md) - Correlate principal and session evidence across endpoint, SaaS, and cloud logs.
 * Centralize identity and control-plane logs first.
 * Enable network flow logs where investigations require cloud east-west visibility.
 * Normalize account, subscription, project, region, resource ID, principal, source IP, action, result, and user-agent fields.
