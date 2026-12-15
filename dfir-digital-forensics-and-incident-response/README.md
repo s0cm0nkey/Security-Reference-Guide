@@ -152,6 +152,7 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
   * [Tsurugi Tools Listing](https://tsurugi-linux.org/documentation_tsurugi_linux_tools_listing_2021.php)
 * [Autopsy](https://www.autopsy.com/community/) - Open-source forensic platform.
 * [Dissect](https://docs.dissect.tools/en/latest/overview/) - Fox-IT's DFIR framework for examining forensic artifacts across disk images and file formats.
+  * [Sample account query](#dissect-target-query)
 * [X-Ways Forensics](https://www.x-ways.net/forensics/) - Commercial forensic suite.
   * [X-Ways X-Tensions](https://www.x-ways.net/forensics/x-tensions/)
   * [CrowdStrike X-Ways YARA Scanner](https://github.com/CrowdStrike/xwf-yara-scanner)
@@ -168,6 +169,32 @@ Memory scanners such as `pe-sieve` are maintained with memory forensics.
   * [KAPE Docs](https://ericzimmerman.github.io/KapeDocs/#!index.md)
 
 {% file src="../.gitbook/assets/EricZimmermanCommandLineToolsCheatSheet-v1.0 (1) (1).pdf" %}
+
+### Dissect target-query
+
+Use `target-query` to extract records such as local accounts from a collected filesystem. This example uses Dissect 3.22 and a synthetic Linux directory. [Install Dissect](https://docs.dissect.tools/en/latest/install.html) · [target-query reference](https://docs.dissect.tools/en/latest/tools/target-query.html)
+
+Run the example in an empty working directory.
+
+```sh
+mkdir -p linux-fixture/etc linux-fixture/usr/bin linux-fixture/var/log \
+  linux-fixture/home/review-user linux-fixture/root linux-fixture/boot
+printf '%s\n' 'synthetic-dfir' > linux-fixture/etc/hostname
+cat > linux-fixture/etc/os-release <<'EOF'
+NAME="Debian GNU/Linux"
+ID=debian
+VERSION_ID="13"
+PRETTY_NAME="Debian GNU/Linux 13"
+EOF
+cat > linux-fixture/etc/passwd <<'EOF'
+root:x:0:0:root:/root:/bin/bash
+review-user:x:1000:1000:Fixture User:/home/review-user:/bin/bash
+EOF
+
+target-query --no-cache linux-fixture -f users -j
+```
+
+The JSON output includes a record descriptor and two account records from `/etc/passwd`, `root` (UID 0) and `review-user` (UID 1000). Remove the `review-user` line from the fixture’s `etc/passwd` and rerun just `target-query`. The output should contain only the `root` account record.
 
 ## File Systems, Imaging, and Recovery
 

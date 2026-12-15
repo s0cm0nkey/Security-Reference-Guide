@@ -24,6 +24,41 @@ Indicators also decay. IP addresses, domains, and infrastructure relationships c
 * [OpenIOC](https://github.com/mandiant/OpenIOC_1.1) - Mandiant framework for sharing threat intelligence in a machine-digestible format.
 * [CybOX](https://cyboxproject.github.io/) - Legacy cyber observable specification. CybOX concepts were folded into STIX 2.x observables.
 
+### STIX2 Validator
+
+The OASIS STIX2 Validator checks a bundle against the STIX specification, including required fields and indicator pattern syntax. [Installation](https://stix2-validator.readthedocs.io/en/latest/install.html) · [CLI usage](https://stix2-validator.readthedocs.io/en/latest/usage.html)
+
+Save this synthetic indicator bundle as `indicator.json` and try the example with `stix2-validator` 3.3.2 and `jq`.
+
+```json
+{
+  "type": "bundle",
+  "id": "bundle--92b2d7bd-0ca0-4b0a-811c-689f6326cdf7",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c2f0e6c-81f5-42a8-9708-8eae0b1b9e20",
+      "created": "2026-12-15T12:00:00.000Z",
+      "modified": "2026-12-15T12:00:00.000Z",
+      "name": "Synthetic documentation address",
+      "description": "Fixture using a reserved example IP address.",
+      "pattern_type": "stix",
+      "pattern": "[ipv4-addr:value = '192.0.2.23']",
+      "valid_from": "2026-12-15T12:00:00.000Z"
+    }
+  ]
+}
+```
+
+```sh
+stix2_validator --version=2.1 indicator.json
+jq 'del(.objects[0].pattern_type)' indicator.json > missing-pattern-type.json
+jq '.objects[0].pattern = "[ipv4-addr:value = ]"' indicator.json > bad-pattern.json
+```
+
+The original bundle returns `STIX JSON: Valid` and exits `0`. Run the same validator command on each generated JSON file. Both exit `2`. The first reports a missing `pattern_type`, and the second reports invalid pattern syntax.
+
 ## Daily Checkers and Roundups
 
 * [Feedly](https://feedly.com/) - RSS reader with cybersecurity collections.

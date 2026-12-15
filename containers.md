@@ -149,6 +149,34 @@ Use these references only for environments where you have explicit authorization
 * [rbac-police](https://github.com/PaloAltoNetworks/rbac-police) - Evaluates RBAC permissions with Rego policies.
   * [Kubernetes privilege escalation from excessive permissions](https://www.paloaltonetworks.com/resources/whitepapers/kubernetes-privilege-escalation-excessive-permissions-in-popular-platforms)
 
+#### KubeLinter
+
+KubeLinter checks local Kubernetes manifests for security and configuration issues. [Install KubeLinter](https://github.com/stackrox/kube-linter#installing-kubelinter) · [Configure checks](https://github.com/stackrox/kube-linter/blob/main/docs/configuring-kubelinter.md)
+
+Save this sample as `pod.yaml`. The example uses KubeLinter 0.8.3 to inspect the file locally.
+
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: review-fixture
+spec:
+  containers:
+    - name: sample
+      image: example.invalid/sample:1
+      securityContext:
+        privileged: true
+        runAsNonRoot: false
+        runAsUser: 0
+```
+
+```sh
+kube-linter lint --do-not-auto-add-defaults \
+  --include privileged-container,run-as-non-root pod.yaml
+```
+
+The two selected checks report `privileged-container` and `run-as-non-root`, and KubeLinter exits `1`. Set `privileged` to `false`, `runAsNonRoot` to `true`, and `runAsUser` to `1000`, then run the same command. These two checks should pass with exit `0`.
+
 ### Resources
 
 * [Kubernetes basics](https://xapax.github.io/security/#attacking_kubernetes/basics_of_kubernetes/)
