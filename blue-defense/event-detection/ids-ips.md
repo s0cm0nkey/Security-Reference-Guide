@@ -95,6 +95,14 @@ Zeek is a passive, open-source network traffic analyzer. Many operators use Zeek
 * **Scripting**: Zeek has a powerful scripting language to analyze traffic and create custom detection logic.
 * **Metadata**: Unlike Snort/Suricata which focus on alerts, Zeek focuses on rich metadata and visibility.
 
+The [Zeek Quick Start Guide](https://docs.zeek.org/en/current/quickstart.html) includes a `quickstart.pcap` sample for offline analysis. Save it in a clean directory and run the guide's JSON logging example there.
+
+```sh
+zeek -r quickstart.pcap LogAscii::use_json=T
+```
+
+With Zeek 9.0.2, the sample produced two records in `conn.log` and two requests in `http.log`, joined by `uid`. The `WEIRD` request also joined the `unknown_HTTP_method` record in `weird.log` by the same `uid`.
+
 ## [Security Onion](https://securityonionsolutions.com/)
 
 Security Onion is a free and open-source Linux distribution for threat hunting, enterprise security monitoring, and log management. It includes Suricata, Zeek, Wazuh, the Elastic Stack, and many other security tools in a comprehensive platform.

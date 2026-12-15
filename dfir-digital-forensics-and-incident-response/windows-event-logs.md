@@ -125,11 +125,21 @@ More information available on the [CrowdStrike Blog - Patrick Bennett](https://w
 .\DeepBlue.ps1 .\evtx\psattack-security.evtx | FL
 ```
 
-For faster analysis of large datasets, consider using Rust-based tools such as [Chainsaw](https://github.com/WithSecureLabs/chainsaw) or [Hayabusa](https://github.com/Yamato-Security/hayabusa). Broader detection-engineering context for these tools belongs in Event Detection.
+For faster analysis of large datasets, consider using Rust-based tools such as [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) or [Hayabusa](https://github.com/Yamato-Security/hayabusa). Broader detection-engineering context for these tools belongs in Event Detection.
 
 {% content-ref url="../blue-defense/event-detection/" %}
 [event-detection](../blue-defense/event-detection/)
 {% endcontent-ref %}
+
+### Chainsaw Quick Start
+
+The [Chainsaw Quick Start](https://github.com/WithSecureOpenSource/chainsaw/wiki/Usage#quick-start) covers setup, and its usage examples show how to search EVTX files, apply Sigma mappings, and export results. To try the Event ID search, use the project's [sample Security log](https://github.com/WithSecureOpenSource/chainsaw/blob/v2.18.1/tests/evtx/security_sample.evtx) and save it as `security_sample.evtx`.
+
+```sh
+chainsaw search -t 'Event.System.EventID: =4624' security_sample.evtx --json
+```
+
+With Chainsaw 2.18.1, this filter returned two Event ID 4624 records from the ten-record sample. Changing the filter to 4104 returned zero records from this fixture.
 
 ### Event Tracing for Windows (ETW) <a href="#event-tracing-for-windows-etw" id="event-tracing-for-windows-etw"></a>
 
