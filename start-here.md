@@ -11,8 +11,8 @@ Use this page when you know the role, workflow, or learning goal you care about,
 * [Validate a Sigma rule with sample events](blue-defense/validate-a-sigma-rule.md) to check whether a rule matches a known positive and rejects three controls.
 * [Analyze a packet capture](blue-defense/packet-analysis.md#pcap-analysis-tools) to choose a Wireshark or TShark workflow for an existing capture.
 * [Find cloud sign-in and audit logs](security-logging/logging-cloud.md) to locate identity and activity records for the platform you are investigating.
-* [Collect artifacts from a mounted Linux filesystem](dfir-digital-forensics-and-incident-response/linux-dfir-commands.md#misc-useful-tools) to select a collection profile and record hashes with UAC.
-* [Prioritize a known vulnerability](blue-defense/vulnerability-management.md#risk-scoring-and-prioritization) to find exploitation evidence and prioritization guidance.
+* [Collect artifacts from a mounted Linux filesystem](dfir-digital-forensics-and-incident-response/collect-linux-artifacts.md) to collect one log with UAC and verify its SHA-256.
+* [Prioritize a vulnerable dependency](blue-defense/prioritize-a-vulnerable-dependency.md) to match a package against an advisory and decide what to fix using deployment evidence.
 
 ## New to Cyber Security
 
