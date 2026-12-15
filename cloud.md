@@ -271,7 +271,23 @@ Azure Security Center and Azure Defender are now part of Microsoft Defender for 
   * [aws-security-toolbox](https://github.com/toniblyx/aws-security-toolbox)
   * [aws-forensic-tools](https://github.com/toniblyx/aws-forensic-tools)
 * [Cloudsplaining](https://github.com/salesforce/cloudsplaining) - AWS IAM least-privilege assessment.
-  * [Cloudsplaining documentation](https://cloudsplaining.readthedocs.io/en/latest/)
+  * [Cloudsplaining documentation](https://cloudsplaining.readthedocs.io/en/latest/) · [Scan a single IAM policy](https://cloudsplaining.readthedocs.io/en/latest/#scanning-a-single-iam-policy)
+
+  Save this fixture as `policy.json` for a local scan with Cloudsplaining 0.9.1.
+
+  ```json
+  {
+    "Version": "2012-10-17",
+    "Statement": [{"Effect": "Allow", "Action": "s3:GetObject", "Resource": "*"}]
+  }
+  ```
+
+  ```sh
+  cloudsplaining scan-policy-file --input-file policy.json
+  ```
+
+  Expect a Data Exfiltration finding for `s3:GetObject`. Replace `*` with `arn:aws:s3:::gitbook-fictional-review-bucket/reports/*` and rerun the scan to see the finding clear. Both scans exit `0`, so check the report output.
+
 * [Prowler](https://github.com/prowler-cloud/prowler) - AWS security best-practice assessment, audits, IR, continuous monitoring, and hardening.
 * [CloudSploit](https://github.com/aquasecurity/cloudsploit) - Cloud Security Posture Management checks.
 * [CloudMapper](https://github.com/duo-labs/cloudmapper) - AWS environment analysis.

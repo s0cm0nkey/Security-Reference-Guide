@@ -9,7 +9,24 @@ This page is for TLS configuration testing and certificate handling in a web con
   * &#x20;[https://labs.portcullis.co.uk/tools/ssl-cipher-suite-enum/](https://labs.portcullis.co.uk/tools/ssl-cipher-suite-enum/)
 * [testssl.sh](https://github.com/drwetter/testssl.sh) - Audits ciphers, protocols, certificate details, and common TLS vulnerabilities.
 * [sslScrape](https://github.com/cheetz/sslScrape) - strips hostnames form certs over port 443 connections
-* [SSLYZE ](https://github.com/nabla-c0d3/sslyze)- TLS/SSL config analyzer
+* [SSLyze](https://github.com/nabla-c0d3/sslyze) - Tests which TLS versions and cipher suites a server accepts. [Official scan reference](https://blog.adqt.fr/sslyze/documentation/available-scan-commands.html#cipher-suites)
+
+  In an empty working directory, create a temporary test certificate and start a TLS 1.2-only server on loopback.
+
+  ```sh
+  openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=localhost \
+    -keyout local.key -out local.crt
+  openssl s_server -accept 127.0.0.1:8443 -cert local.crt -key local.key -tls1_2 -www
+  ```
+
+  In a second terminal, scan the local listener with SSLyze 7.0.1.
+
+  ```sh
+  python -m sslyze --tlsv1_2 --tlsv1_3 --json_out tls.json 127.0.0.1:8443
+  ```
+
+  Under `server_scan_results[0].scan_result`, check that both cipher-suite scans completed. Compare each scan's `result.accepted_cipher_suites` list. The TLS 1.2 list has entries, and the TLS 1.3 list is empty. Stop the test server with Ctrl-C when finished.
+
 * [tls\_prober](https://github.com/WestpointLtd/tls\_prober) - A tool to fingerprint SSL/TLS servers
 
 #### Certificate search

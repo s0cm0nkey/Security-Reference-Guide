@@ -111,6 +111,33 @@ Aggregators receive logs, parse them, normalize fields, enrich events, and route
   * [HASecuritySolutions Logstash](https://github.com/HASecuritySolutions/logstash)
 * **Nagios** - Infrastructure monitoring and alerting platform used heavily by network and systems teams.
 
+#### Vector
+
+Vector can test log transforms against synthetic events. Save the example as `vector-test.yaml` and run `vector test vector-test.yaml` with Vector 0.64.0. [Vector configuration tests](https://vector.dev/docs/reference/configuration/unit-tests/)
+
+```yaml
+transforms:
+  remove_email:
+    type: remap
+    inputs: [fixture_source]
+    source: 'del(.email)'
+tests:
+  - name: Remove email while preserving event ID
+    inputs:
+      - type: log
+        insert_at: remove_email
+        log_fields: {email: person@example.test, EventID: 4624}
+    outputs:
+      - extract_from: remove_email
+        conditions:
+          - type: vrl
+            source: |
+              assert!(!exists(.email), "email was retained")
+              assert_eq!(.EventID, 4624)
+```
+
+The test passes when the transform removes `email` and keeps `EventID`. Replace `del(.email)` with `.email = .email` to make the redaction assertion fail.
+
 SIEM platforms, enrichment tools, and alerting engines are maintained in Blue Defense.
 
 {% content-ref url="../blue-defense/event-detection/siem-and-enrichment.md" %}
