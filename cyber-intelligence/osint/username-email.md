@@ -13,16 +13,16 @@ Username and email enumeration is a fundamental OSINT technique that can reveal 
 
 ## Username and Email Address Analysis Tools
 
-**Username.html and Email.html**
+**IntelTechniques search pages**
 
 These complementary tools often produce overlapping results, but it's best practice to search both the username and email address separately to capture any discrepancies. These tools perform two primary functions:
 
 1. **Presence Detection**: Verify if the username or email exists on various platforms
 2. **Exposure Analysis**: Identify any publicly available or leaked information associated with the credentials
 
-Local helper copy: [Username.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Username.html)
+[IntelTechniques Username Search](https://inteltechniques.com/tools/Username)
 
-Local helper copy: [Email.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Email.html)
+[IntelTechniques Email Address Search](https://inteltechniques.com/tools/Email)
 
 <details>
 

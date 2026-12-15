@@ -13,7 +13,7 @@ RDAP (Registration Data Access Protocol) is the modern successor. The core RFC 7
 
 ## Domain.html
 
-Domain.html is a multi-lookup helper for pivoting through domain investigation sources.
+The IntelTechniques domain search page groups lookups for pivoting through domain investigation sources.
 
 * **Registration Data** - WHOIS/RDAP-style ownership and registrar details.
 * **Hosting Data** - Hosting provider and related infrastructure.
@@ -22,7 +22,7 @@ Domain.html is a multi-lookup helper for pivoting through domain investigation s
 * **Threat Data** - Use the Threat Data page for reputation and enrichment.
 * **Shortened URL Metadata** - Shortener preview and redirect investigation.
 
-Local helper copy: [Domain.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Domain.html)
+[IntelTechniques Domain Search](https://inteltechniques.com/tools/Domain)
 
 ## Domain Toolboxes
 

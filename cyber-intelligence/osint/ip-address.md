@@ -12,7 +12,7 @@ Use this page for passive IP investigation: registration data, ASN ownership, BG
 
 ## IP.html Tool
 
-IP.html is a Michael Bazzell helper that opens multiple IP research sources from one input.
+The IntelTechniques IP address search page opens multiple research sources from one input.
 
 {% hint style="info" %}
 Some entries in older IP.html workflows may be stale or active recon oriented. Treat port scanning as active testing, and verify each external service before relying on it.
@@ -26,7 +26,7 @@ Current useful lookup categories include:
 * **Cyber search** - Shodan, ZoomEye, and similar indexed scan data.
 * **Public records** - Identity or breach pivots where legally appropriate.
 
-Local helper copy: [IP.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/IP.html)
+[IntelTechniques IP Address Search](https://inteltechniques.com/tools/IP)
 
 ## WHOIS vs. RDAP
 

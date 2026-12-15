@@ -31,7 +31,7 @@ Name search records can become ambiguous quickly when dealing with common names 
 
 </details>
 
-Local helper copy: [Name.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Name.html)
+[IntelTechniques Name Search](https://inteltechniques.com/tools/Name)
 
 Email and username OSINT has its own canonical page. Use this page when the investigation starts from a person, phone number, public record, business record, vehicle, property, or government source; pivot to Username/Email when the identifier becomes an email address or handle.
 
@@ -63,7 +63,7 @@ Email and username OSINT has its own canonical page. Use this page when the inve
 
 * [https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/](https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/)
 
-Local helper copy: [Telephone.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Telephone.html)
+[IntelTechniques Telephone Search](https://inteltechniques.com/tools/Telephone)
 
 ## Government and Business Records
 
@@ -182,7 +182,7 @@ Voter registration records are public in many states and can provide address his
 
 </details>
 
-Local helper copy: [Business.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Business.html)
+[IntelTechniques Business and Government Search](https://inteltechniques.com/tools/Business)
 
 ## Deprecated or Unreliable Tools
 

@@ -22,7 +22,7 @@ Documents.html is a tool that enables you to search for various file types assoc
 
 </details>
 
-Local helper copy: [Documents.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Documents.html)
+[IntelTechniques Document Search](https://inteltechniques.com/tools/Documents)
 
 <details>
 
@@ -108,9 +108,9 @@ Clothing/Shopping
 
 </details>
 
-Local helper copy: [Images.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Images.html)
+[IntelTechniques Image Search](https://inteltechniques.com/tools/Images)
 
-Local helper copy: [Videos.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Videos.html)
+[IntelTechniques Video Search](https://inteltechniques.com/tools/Videos)
 
 ## **Breach/Leak/Paste data**&#x20;
 
@@ -140,7 +140,7 @@ Paste sites like Pastebin have recently restricted their search capabilities. Pa
 
 </details>
 
-Local helper copy: [Breaches.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Breaches.html)
+[IntelTechniques Breaches and Leaks Search](https://inteltechniques.com/tools/Breaches)
 
 <details>
 

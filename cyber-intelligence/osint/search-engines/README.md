@@ -4,13 +4,11 @@ Cybersecurity-focused search engines are powerful tools that enable targeted res
 
 ## Search.html - Your OSINT Starting Point
 
-When beginning any OSINT investigation, consider starting with Search.html, a comprehensive HTML interface created by OSINT expert Michael Bazzell. This tool provides a unified interface for searching multiple sources simultaneously, allowing researchers to efficiently query various search engines and services with a single action. The tool's design facilitates manual analysis and enables investigators to follow multiple leads as they emerge during research.
-
-**Included Search Engines:** Google, Google Date, Bing, Yahoo, Searx, Yandex, Baidu, DuckDuckGo, Startpage, Newsgroups, Blogs, FTP Servers, Indexes, Scholars, Patents, Qwant, News, Wayback Machine, and Ahmia. Some older Search.html entries, such as Exalead, are no longer active public web search engines.
+The IntelTechniques search page provides a single interface for querying multiple search engines and following leads as they emerge.
 
 The resources listed below provide a solid foundation for search engine-based investigation techniques, though they represent only a starting point for comprehensive OSINT research.
 
-Local helper copy: [Search.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Search.html)
+[IntelTechniques Search Engines](https://inteltechniques.com/tools/Search)
 
 ## [**Google**](https://google.com)
 

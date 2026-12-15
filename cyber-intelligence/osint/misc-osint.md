@@ -31,8 +31,6 @@
 
 </details>
 
-Local helper copy: [License.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/License.html)
-
 ## **Cryptocurrencies**
 
 Core blockchain explorers are also listed on Threat Data. This page keeps investigation-oriented cryptocurrency OSINT tools, reputation lookups, and wallet-tracing helpers.
@@ -59,7 +57,7 @@ Core blockchain explorers are also listed on Threat Data. This page keeps invest
 
 </details>
 
-Local helper copy: [Currencies.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Currencies.html)
+[IntelTechniques Virtual Currency Search](https://inteltechniques.com/tools/Currencies)
 
 ## **Location**
 
@@ -76,7 +74,7 @@ Local helper copy: [Currencies.html](https://github.com/s0cm0nkey/Security-Refer
 
 </details>
 
-Local helper copy: [Location.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Location.html)
+[IntelTechniques Maps and Location Search](https://inteltechniques.com/tools/Location)
 
 ![](<../../.gitbook/assets/image (35).png>)
 

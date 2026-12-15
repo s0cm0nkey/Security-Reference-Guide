@@ -22,7 +22,7 @@ General username enumeration tools such as Sherlock, WhatsMyName, Maigret, and B
 [username-email.md](username-email.md)
 {% endcontent-ref %}
 
-Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Communities.html)
+[IntelTechniques Communities Search](https://inteltechniques.com/tools/Communities)
 
 <details>
 
@@ -95,7 +95,7 @@ Local helper copy: [Communities.html](https://github.com/s0cm0nkey/Security-Refe
 
 </details>
 
-Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/Instagram.html)
+[IntelTechniques Instagram Search](https://inteltechniques.com/tools/Instagram)
 
 <details>
 
@@ -220,7 +220,7 @@ Local helper copy: [Instagram.html](https://github.com/s0cm0nkey/Security-Refere
 
 </details>
 
-Local helper copies on GitHub are available for the [current layout](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/twitter.html) and the [legacy layout](https://github.com/s0cm0nkey/Security-Reference-Guide/blob/main/reference-assets/twitter-legacy.html).
+[IntelTechniques X Search](https://inteltechniques.com/tools/Twitter)
 
 <details>
 
