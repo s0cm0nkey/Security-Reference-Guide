@@ -39,6 +39,10 @@ DeTTECT resources:
 
 ## ATT&CK Data Mapping
 
+Start with a [Detection Strategy](https://attack.mitre.org/detectionstrategies/) and pick an [Analytic](https://attack.mitre.org/analytics/) that applies to your platform. Use its [Data Components](https://attack.mitre.org/datacomponents/) to identify the events and fields to validate. Record which assets send those events, whether the parser preserves the needed fields, and what happens when you test the analytic.
+
+MITRE [deprecated the Data Sources catalog in ATT&CK v18](https://attack.mitre.org/datasources/). The following references provide context for older mappings and event models.
+
 * [ATTACKdatamap](https://github.com/olafhartong/ATTACKdatamap) - Olaf Hartong's event-level data-source assessment project for ATT&CK coverage.
 * [Assess your data potential with ATT&CK Datamap](https://medium.com/@olafhartong/assess-your-data-potential-with-att-ck-datamap-f44884cfed11)
 * [OSSEM-DM](https://github.com/OTRF/OSSEM-DM)

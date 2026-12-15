@@ -18,7 +18,6 @@ For detection engineering, SIEM rules, and Sysmon configuration, use Event Detec
 
 ## DFIR Resource Collections
 
-* [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) - Maps incident response recommendations to the functions and outcomes in NIST CSF 2.0.
 * [DFIR Compendium](https://aboutdfir.com/) - Broad DFIR tool and reference collection.
 * [Infosec Reference: DFIR](https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/DFIR.md) - Large collection of DFIR guides, articles, and tools.
 * [DFIR start.me](https://start.me/p/jj0B26/dfir) - Curated DFIR bookmark collection.
@@ -36,12 +35,13 @@ Training, CTFs, labs, and course links have moved to Training.
 
 ## Incident Response Process
 
+* [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) - Integrates incident response recommendations with the functions and outcomes in NIST CSF 2.0.
+* [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/pubs/sp/800/61/r2/final) - Historical Computer Security Incident Handling Guide. NIST withdrew it in April 2025 and superseded it with Rev. 3.
 * [RE&CT Framework](https://atc-project.github.io/atc-react/) - Actionable incident response techniques and capability mapping.
   * [atc-react GitHub](https://github.com/atc-project/atc-react)
   * [atc-data GitHub](https://github.com/atc-project/atc-data)
 * [CERT Société Générale IRM](https://github.com/certsocietegenerale/IRM) - Public incident response methodologies.
 * [SANS Incident Handler's Handbook](https://www.sans.org/reading-room/whitepapers/incident/incident-handlers-handbook-33901)
-* [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) - Computer Security Incident Handling Guide.
 * [Exabeam Incident Response Guide](https://www.exabeam.com/incident-response/steps/)
 * [Zeltser DDoS Incident Cheat Sheet](https://zeltser.com/ddos-incident-cheat-sheet/)
 * [Syntax IR Playbooks](https://gitlab.com/syntax-ir/playbooks#ir-playbooks)

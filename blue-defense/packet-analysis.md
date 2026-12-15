@@ -205,16 +205,23 @@ A command line packet analysis tool.
 {% endtab %}
 
 {% tab title="Basic Commands" %}
-* Filter by host IP:
+* Display packets to or from a host in an existing capture. Replace `192.0.2.10` with the address you are investigating.
   ```bash
-  tcpdump -r [filename.pcapng] host [IPADDRESS]
+  tcpdump -nn -r input.pcap host 192.0.2.10
   ```
-  * Display all packets transferred to and from a specified IP address.
-* Write to file:
+* Save the filtered packets as a binary capture. `-w` writes packet data regardless of the filename extension.
   ```bash
-  tcpdump -r [filename.pcapng] -w [filename]
+  tcpdump -nn -r input.pcap -w filtered.pcap host 192.0.2.10
   ```
-  * Output your results into a specified file type such as pcap, csv, or txt.
+* Save the decoded packet summaries as plain text.
+  ```bash
+  tcpdump -nn -r filtered.pcap > packets.txt
+  ```
+* Use TShark to export selected fields as CSV. This example writes the frame number and the first IPv4 source and destination fields in each frame.
+  ```bash
+  tshark -n -r filtered.pcap -T fields -E header=y -E separator=, -E quote=d -E occurrence=f \
+    -e frame.number -e ip.src -e ip.dst > packets.csv
+  ```
 {% endtab %}
 
 {% tab title="Filtering Traffic" %}

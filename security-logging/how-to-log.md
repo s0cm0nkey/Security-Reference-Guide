@@ -24,9 +24,9 @@ Compliance can be a starting point, but it should not be the whole strategy.
 
 ## What Logs Should You Collect?
 
-Use a mix of compliance requirements, incident-response needs, detection coverage, and business context. ATT&CK data sources can help identify where coverage is strong or weak, but do not treat a mapped technique as proof of real detection.
+Use a mix of compliance requirements, incident-response needs, detection coverage, and business context. In ATT&CK, start with a [Detection Strategy](https://attack.mitre.org/detectionstrategies/) for the behavior you care about. Read its platform-specific [Analytics](https://attack.mitre.org/analytics/) and [Data Components](https://attack.mitre.org/datacomponents/) to identify the events and fields you need. Validate coverage by checking the logs you actually collect and testing the detection against representative events.
 
-The MITRE data-source statistics below were from a previous snapshot of ATT&CK and should be treated as directional, not current counts:
+MITRE [deprecated the Data Sources catalog in ATT&CK v18](https://attack.mitre.org/datasources/). The older analysis below gives historical context for collection priorities.
 
 * Command execution and process creation were among the highest-value data objects for coverage.
 * File modification, network traffic content, and network traffic flow also covered broad technique sets.
