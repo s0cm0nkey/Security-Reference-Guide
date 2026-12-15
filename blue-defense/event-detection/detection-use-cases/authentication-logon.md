@@ -5,7 +5,7 @@
 **Network Cleartext Logon**
 
 * Theory
-  * No login should be cleartext. Ever. No exceptions
+  * Logon type 8 means the password reached the authentication package unhashed. Use separate transport evidence before concluding that credentials crossed the network in plaintext.
 * Requirements
   * Logging of EventID 4624: Account was successfully logged on.
   * Logging of EventID 4625: An account failed to log in.
@@ -16,6 +16,7 @@
     * AND
     * Logon Type = 8 (NetworkCleartext)
 * Reference
+  * [Microsoft Windows Event 4624 and logon types](https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624)
   * [https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventID=4624](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventID=4624)
 
 **Successful login without connection from documented workstation**
