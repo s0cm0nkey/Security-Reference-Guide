@@ -198,6 +198,7 @@ Shortener preview tricks:
 
 * [DomainTools](https://www.domaintools.com/) - Domain research, WHOIS history, DNS records, and brand monitoring.
 * [ExpiredDomains.net](https://www.expireddomains.net/) - Expiring and deleted domains.
+* [NetAPI Domain Lists](https://netapi.com/lists-all-domains/) - Daily CSV lists of the registered, newly registered and deleted domains of 1,400+ TLDs, also by DNS provider or registrar. Paid, from EUR 49 per month, sample files can be downloaded without an account.
 * [WhoisXMLAPI Domain Availability API](https://whoisxmlapi.com/domain-availability-api) - Domain availability monitoring.
 
 Subdomain takeover testing with nuclei, Subjack, and related tools is offensive validation and belongs with active recon and web application testing.
