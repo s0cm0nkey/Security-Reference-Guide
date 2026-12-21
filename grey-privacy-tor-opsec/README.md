@@ -81,6 +81,7 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [Awesome Anti-Censorship](https://github.com/danoctavian/awesome-anti-censorship)
 * [Awesome Anti-Forensics](https://github.com/shadawck/awesome-anti-forensic) - Awesome list; duplicate allowed by the guide's Awesome List exception.
 * [OneRep](https://onerep.com/) - Data broker removal service.
+* [f\*ck_data_brokers](https://databrokers.dev/) - Free, MIT-licensed Python CLI and local MCP server that generates and tracks jurisdiction-specific data broker deletion and opt-out requests. No account is required; optional email sending needs a user-provided mailbox setup.
 * [SnowHaze Browser](https://www.snowhaze.com/en/browser.html) - iOS privacy browser.
 * [MySudo](https://mysudo.com/) - Creates alternate phone/email identities.
 * [Privacy.com](https://privacy.com/) - Virtual payment cards.
