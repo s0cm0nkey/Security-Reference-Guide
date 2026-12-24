@@ -66,6 +66,7 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [GRC ShieldsUP](https://www.grc.com/shieldsup) - Internet connection and router exposure check.
 * [ipleak.net](https://ipleak.net/) - IP, DNS, WebRTC, and user-agent leak checks.
 * [BrowserLeaks](https://browserleaks.com/) - Browser security and privacy testing tools.
+* [VPN Leak Guard](https://github.com/ricco020/vpn-leak-guard) - Open-source Chrome extension that compares your public IP with WebRTC candidates and checks DNS and timezone consistency while a VPN is on, with a toggle that sets Chrome's WebRTC policy to `disable_non_proxied_udp`.
 * [SOCRadar VPNRadar](https://socradar.io/free-tools/soc-incident-toolkit/vpn-radar) - VPN privacy checker.
 * [Tenta browser test](https://tenta.com/test/) - Historical leak-check tool; verify current availability before relying on it.
 * [Shut Up Trackers browser tweaks](https://shutuptrackers.com/browser/tweaks.php) - Older Firefox tweak list. Prefer current Firefox/Mullvad/arkenfox guidance for maintained hardening.
