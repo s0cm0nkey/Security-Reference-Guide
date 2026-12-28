@@ -66,6 +66,7 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 * [GRC ShieldsUP](https://www.grc.com/shieldsup) - Internet connection and router exposure check.
 * [ipleak.net](https://ipleak.net/) - IP, DNS, WebRTC, and user-agent leak checks.
 * [BrowserLeaks](https://browserleaks.com/) - Browser security and privacy testing tools.
+* [VPN Leak Guard](https://github.com/ricco020/vpn-leak-guard) - MIT-licensed Chrome extension with free IP and WebRTC checks, an optional DNS check, and a WebRTC routing toggle. VPN drop alerts require Pro. On dual-stack connections, review the per-check results and confirm from a browser test page. [Privacy and Pro features](https://github.com/ricco020/vpn-leak-guard/blob/main/PRIVACY.md)
 * [SOCRadar VPNRadar](https://socradar.io/free-tools/soc-incident-toolkit/vpn-radar) - VPN privacy checker.
 * [Tenta browser test](https://tenta.com/test/) - Historical leak-check tool; verify current availability before relying on it.
 * [Shut Up Trackers browser tweaks](https://shutuptrackers.com/browser/tweaks.php) - Older Firefox tweak list. Prefer current Firefox/Mullvad/arkenfox guidance for maintained hardening.
@@ -80,6 +81,7 @@ Use Tor Browser, Firefox, Mullvad Browser, or another privacy-focused browser wi
 
 * [Awesome Anti-Censorship](https://github.com/danoctavian/awesome-anti-censorship)
 * [Awesome Anti-Forensics](https://github.com/shadawck/awesome-anti-forensic) - Awesome list; duplicate allowed by the guide's Awesome List exception.
+* [f\*ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - Free, MIT-licensed Python CLI and local MCP server for drafting and tracking data broker opt-out and deletion requests. Optional sending uses your mailbox. [Project site](https://databrokers.dev/)
 * [OneRep](https://onerep.com/) - Data broker removal service.
 * [SnowHaze Browser](https://www.snowhaze.com/en/browser.html) - iOS privacy browser.
 * [MySudo](https://mysudo.com/) - Creates alternate phone/email identities.
